@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in North Carolina (2027)"
-description: "134 open nurse practitioner jobs in North Carolina, at Weatherby Healthcare, Allara Health, CarolinaEast Health System and others, with the pay each posting states. Updated every day."
+description: "134 open nurse practitioner jobs in North Carolina, at Weatherby Healthcare, CarolinaEast Health System, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in North Carolina (2027)

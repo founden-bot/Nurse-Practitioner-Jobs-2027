@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Nevada (2027)"
-description: "33 open nurse practitioner jobs in Nevada, at Keck Medicine of USC, Renown Health, Premise Health and others, with the pay each posting states. Updated every day."
+description: "33 open nurse practitioner jobs in Nevada, at Premise Health, Allara Health, Renown Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Nevada (2027)

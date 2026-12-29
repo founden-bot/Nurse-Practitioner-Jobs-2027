@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Wyoming (2027)"
-description: "6 open nurse practitioner jobs in Wyoming, at Talkiatry, Sound Physicians, Aspen Medical and others, with the pay each posting states. Updated every day."
+description: "6 open nurse practitioner jobs in Wyoming, at Sound Physicians, Cheyenne Regional Medical Center, Skin Clique and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Wyoming (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New Jersey (2027)"
-description: "165 open nurse practitioner jobs in New Jersey, at GHR Healthcare, Thriveworks, CVS Health and others, with the pay each posting states. Updated every day."
+description: "165 open nurse practitioner jobs in New Jersey, at GHR Healthcare, Thriveworks, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New Jersey (2027)

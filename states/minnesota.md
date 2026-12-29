@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Minnesota (2027)"
-description: "57 open nurse practitioner jobs in Minnesota, at Allina Health, Vohra Wound Physicians, Children's Minnesota and others, with the pay each posting states. Updated every day."
+description: "57 open nurse practitioner jobs in Minnesota, at Allina Health, Fairview Health Services, Vohra Wound Physicians and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Minnesota (2027)

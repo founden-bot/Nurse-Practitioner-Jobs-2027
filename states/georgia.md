@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Georgia (2027)"
-description: "95 open nurse practitioner jobs in Georgia, at Marathon Health, Weatherby Healthcare, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "95 open nurse practitioner jobs in Georgia, at UnitedHealth Group, Weatherby Healthcare, Marathon Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Georgia (2027)

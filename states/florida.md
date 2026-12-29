@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Florida (2027)"
-description: "332 open nurse practitioner jobs in Florida, at University of Miami, Aviata Health Group, Mount Sinai Medical Center (Miami Beach) and others, with the pay each posting states. Updated every day."
+description: "332 open nurse practitioner jobs in Florida, at Baptist Health South Florida, University of Miami, Mount Sinai Medical Center (Miami Beach) and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Florida (2027)
