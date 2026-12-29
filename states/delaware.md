@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Delaware (2027)"
-description: "32 open nurse practitioner jobs in Delaware, at Bayhealth, ChristianaCare, Allara Health and others, with the pay each posting states. Updated every day."
+description: "32 open nurse practitioner jobs in Delaware, at Bayhealth, AccentCare, ChristianaCare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Delaware (2027)

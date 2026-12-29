@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Maryland (2027)"
-description: "131 open nurse practitioner jobs in Maryland, at Johns Hopkins Medicine, Allara Health, Adventist HealthCare and others, with the pay each posting states. Updated every day."
+description: "131 open nurse practitioner jobs in Maryland, at Adventist HealthCare, GHR Healthcare, Johns Hopkins Medicine and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Maryland (2027)

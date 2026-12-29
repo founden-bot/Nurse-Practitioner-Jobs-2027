@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New Mexico (2027)"
-description: "85 open nurse practitioner jobs in New Mexico, at CHRISTUS Health, Ardent Health, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
+description: "85 open nurse practitioner jobs in New Mexico, at CHRISTUS Health, Thriveworks, UNM Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New Mexico (2027)
@@ -29,7 +29,7 @@ By city: [Albuquerque](../cities/albuquerque-nm.md) (18), [Alamogordo](../cities
 | CHRISTUS Health | [Nurse Practitioner - Endocrinology - Alamogordo, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-endocrinology-alamogordo-nm?utm_source=github&utm_medium=np-jobs-list) | Alamogordo, NM |  | Mar 19 |
 | CHRISTUS Health | [Nurse Practitioner - Family Medicine Albuquerque - Albuquerque, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-family-medicine-albuquerque-albuquerque-nm?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM |  | Mar 9 |
 | CHRISTUS Health | [Nurse Practitioner - Neurology (General) - Santa Fe, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-neurology-general-santa-fe-nm?utm_source=github&utm_medium=np-jobs-list) | Santa Fe, NM |  | Mar 9 |
-| CHRISTUS Health | [Nurse Practitioner - Entada Contenta - Santa Fe, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-entada-contenta-santa-fe-nm?utm_source=github&utm_medium=np-jobs-list) | Santa Fe, NM |  | Mar 4 |
+| CHRISTUS Health | [Nurse Practitioner - Entada Contenta - Santa Fe, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-entada-contenta-santa-fe-nm?utm_source=github&utm_medium=np-jobs-list) | Santa Fe, NM |  | Mar 4, 2026 |
 | CHRISTUS Health | [Nurse Practitioner - Nephrology - Alamogordo, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-nephrology-alamogordo-nm?utm_source=github&utm_medium=np-jobs-list) | Alamogordo, NM |  | Feb 3, 2026 |
 | CHRISTUS Health | [Nurse Practitioner - Emergency Medicine - Alamogordo, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-emergency-medicine-alamogordo-nm?utm_source=github&utm_medium=np-jobs-list) | Alamogordo, NM |  | Apr 11, 2025 |
 | CHRISTUS Health | [Nurse Practitioner - Urgent Care - Alamogordo, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-urgent-care-alamogordo-nm?utm_source=github&utm_medium=np-jobs-list) | Alamogordo, NM |  | Jan 14, 2025 |

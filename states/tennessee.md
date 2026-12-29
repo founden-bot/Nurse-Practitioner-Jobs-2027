@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Tennessee (2027)"
-description: "112 open nurse practitioner jobs in Tennessee, at Erlanger Health, Marathon Health, Segue Health and others, with the pay each posting states. Updated every day."
+description: "112 open nurse practitioner jobs in Tennessee, at Segue Health, Baptist Memorial Health Care, Erlanger Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Tennessee (2027)
