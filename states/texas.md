@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Texas (2027)"
-description: "381 open nurse practitioner jobs in Texas, at CHRISTUS Health, Vohra Wound Physicians, University Health System - San Antonio and others, with the pay each posting states. Updated every day."
+description: "381 open nurse practitioner jobs in Texas, at Vohra Wound Physicians, CHRISTUS Health, University Health System - San Antonio and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Texas (2027)
