@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in South Carolina (2027)"
-description: "64 open nurse practitioner jobs in South Carolina, at iTrust Wellness Group, McLeod Health, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
+description: "64 open nurse practitioner jobs in South Carolina, at McLeod Health, iTrust Wellness Group, Agape Care Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in South Carolina (2027)

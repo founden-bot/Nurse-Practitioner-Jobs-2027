@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Alabama (2027)"
-description: "64 open nurse practitioner jobs in Alabama, at UAB Medicine, Southeast Health, Infirmary Health and others, with the pay each posting states. Updated every day."
+description: "64 open nurse practitioner jobs in Alabama, at UAB Medicine, Infirmary Health, OptiMindHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Alabama (2027)

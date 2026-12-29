@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Hawaii (2027)"
-description: "21 open nurse practitioner jobs in Hawaii, at Hawaii Health Systems, CVS Health, DOCS Health and others, with the pay each posting states. Updated every day."
+description: "21 open nurse practitioner jobs in Hawaii, at Hawaii Health Systems, Kaiser Permanente, CVS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Hawaii (2027)

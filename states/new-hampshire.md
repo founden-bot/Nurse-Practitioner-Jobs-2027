@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New Hampshire (2027)"
-description: "48 open nurse practitioner jobs in New Hampshire, at CHE Behavioral, ConvenientMD, SolutionHealth and others, with the pay each posting states. Updated every day."
+description: "48 open nurse practitioner jobs in New Hampshire, at ConvenientMD, SolutionHealth, CHE Behavioral and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New Hampshire (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Ohio (2027)"
-description: "215 open nurse practitioner jobs in Ohio, at Weatherby Healthcare, OhioHealth, CVS Health and others, with the pay each posting states. Updated every day."
+description: "215 open nurse practitioner jobs in Ohio, at Weatherby Healthcare, CareMed, CVS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Ohio (2027)

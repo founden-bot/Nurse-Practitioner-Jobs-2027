@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Rhode Island (2027)"
-description: "42 open nurse practitioner jobs in Rhode Island, at Thundermist Health Center, Care New England, Brown University Health and others, with the pay each posting states. Updated every day."
+description: "42 open nurse practitioner jobs in Rhode Island, at Advantmed, Thundermist Health Center, Care New England and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Rhode Island (2027)
