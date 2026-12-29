@@ -1,0 +1,75 @@
+---
+title: "Nurse Practitioner Jobs in Texas (2027)"
+description: "381 open nurse practitioner jobs in Texas, at CHRISTUS Health, Vohra Wound Physicians, University Health System - San Antonio and others, with the pay each posting states. Updated every day."
+---
+
+# Nurse Practitioner Jobs in Texas (2027)
+
+Jobs whose page takes you straight to the application come first, then the newest.
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[New nurse practitioner jobs in Texas by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=TX&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Houston](../cities/houston-tx.md) (5)
+
+**381 open in Texas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $64.30 and $77.50, with $69.06 in the middle. The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/texas?utm_source=github&utm_medium=np-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| CHRISTUS Health | [Nurse Practitioner/NP or Physician/PA - PRN - Corpus Christi, TX](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-np-or-physician-pa-prn-corpus-christi-tx?utm_source=github&utm_medium=np-jobs-list) | Corpus Christi, TX |  | Dec 16 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Lufkin, TX](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-lufkin-tx?utm_source=github&utm_medium=np-jobs-list) | Lufkin, TX |  | Dec 14 |
+| University Health System - San Antonio | [Nurse Practitioner - Cardiovascular ICU](https://nursingjobs.now/jobs/university-health-system-san-antonio/nurse-practitioner-cardiovascular-icu?utm_source=github&utm_medium=np-jobs-list) | San Antonio, TX | $52.88-$79.33/hr | Dec 2 |
+| University Health System - San Antonio | [Nurse Practitioner, Women's Health](https://nursingjobs.now/jobs/university-health-system-san-antonio/nurse-practitioner-women-s-health?utm_source=github&utm_medium=np-jobs-list) | San Antonio, TX | $48.08-$74.52/hr | Nov 30 |
+| CHRISTUS Health | [Nurse Practitioner/NP, Full-time, Assisted Health - Corpus Christi, TX](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-np-full-time-assisted-health-corpus-christi-tx?utm_source=github&utm_medium=np-jobs-list) | Corpus Christi, TX |  | Nov 11 |
+| CHRISTUS Health | [PNP, Pediatric Nurse Practitioner - PRN - Beaumont, TX](https://nursingjobs.now/jobs/christus-health/pnp-pediatric-nurse-practitioner-prn-beaumont-tx?utm_source=github&utm_medium=np-jobs-list) | Beaumont, TX |  | Oct 27 |
+| CHRISTUS Health | [NNP, Neonatal Nurse Practitioner - NICU - Beaumont, TX](https://nursingjobs.now/jobs/christus-health/nnp-neonatal-nurse-practitioner-nicu-beaumont-tx?utm_source=github&utm_medium=np-jobs-list) | Beaumont, TX |  | Oct 12 |
+| Weatherby Healthcare | [Locum Tenens NP - Occupational Medicine Job in Texas - Fort Worth, TX](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-occupational-medicine-job-in-texas-fort-worth-tx?utm_source=github&utm_medium=np-jobs-list) | Fort Worth, TX | $70 - $90/hour | Oct 5 |
+| University Health System - San Antonio | [Nurse Practitioner](https://nursingjobs.now/jobs/university-health-system-san-antonio/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | San Antonio, TX | $48.08-$79.33/hr | Sep 30 |
+| University Health System - San Antonio | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/university-health-system-san-antonio/nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | San Antonio, TX | $50-$86.25/hr | Sep 14 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Wichita Falls, TX](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-wichita-falls-tx?utm_source=github&utm_medium=np-jobs-list) | Wichita Falls, TX |  | Jul 9 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Midland, TX](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-midland-tx?utm_source=github&utm_medium=np-jobs-list) | Midland, TX |  | Mar 17 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Lubbock, TX](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-lubbock-tx?utm_source=github&utm_medium=np-jobs-list) | Lubbock, TX |  | Mar 17 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Schulenburg, TX](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-schulenburg-tx?utm_source=github&utm_medium=np-jobs-list) | Schulenburg, TX |  | Sep 23, 2025 |
+| CHRISTUS Health | [NNP, Neonatal Nurse Practitioner - Neonatology - PRN - Beaumont, TX](https://nursingjobs.now/jobs/christus-health/nnp-neonatal-nurse-practitioner-neonatology-prn-beaumont-tx?utm_source=github&utm_medium=np-jobs-list) | Beaumont, TX |  | Aug 23, 2024 |
+| VITAS Healthcare | [Nurse Practitioner Non-Exempt](https://nursingjobs.now/jobs/vitas-healthcare/nurse-practitioner-non-exempt?utm_source=github&utm_medium=np-jobs-list) | Fort Worth, TX |  | Dec 28 |
+| Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Texas |  | Dec 28 |
+| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Houston and Pasadena, TX | $78,331-$224,952/yr | Dec 28 |
+| Houston Methodist | [Nurse Practitioner Acute Care PRN - Houston, TX](https://nursingjobs.now/jobs/houston-methodist/nurse-practitioner-acute-care-prn-houston-tx?utm_source=github&utm_medium=np-jobs-list) | Houston, TX |  | Dec 28 |
+| Humana | [Nurse Practitioner](https://nursingjobs.now/jobs/humana/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | El Paso, Rockport and 2 more, TX | $123,800-$206,100/yr | Dec 28 |
+| Proactive MD | [Part Time Family Nurse Practitioner](https://nursingjobs.now/jobs/proactive-md/part-time-family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Irving, TX | $65-$75/hr | Dec 28 |
+| UnitedHealth Group | [Full-time HouseCalls Full-time HouseCalls Nurse Practitioner - Henderson and Van Zandt Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-full-time-housecalls-nurse-practitioner-henderson-and-van-zandt?utm_source=github&utm_medium=np-jobs-list) | Athens, TX |  | Dec 28 |
+| UnitedHealth Group | [Full-time HouseCalls Nurse Practitioner - Bandera and Kerr Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-bandera-and-kerr-counties-tx?utm_source=github&utm_medium=np-jobs-list) | Kerrville, TX |  | Dec 28 |
+| UnitedHealth Group | [Full-time HouseCalls Nurse Practitioner - Bee, Goliad, Karnes, Victoria Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-bee-goliad-karnes-victoria-counties-tx?utm_source=github&utm_medium=np-jobs-list) | Beeville, TX |  | Dec 28 |
+| Avir at Memorial | [Nurse Practitioner (Skilled Nursing)](https://nursingjobs.now/jobs/avir-at-memorial/nurse-practitioner-skilled-nursing?utm_source=github&utm_medium=np-jobs-list) | Pecos, TX | $100000-$120000/yr | Dec 27 |
+| Avir at Pampa | [Nurse Practitioner (Skilled Nursing) Avir at Pampa](https://nursingjobs.now/jobs/avir-at-pampa/nurse-practitioner-skilled-nursing-avir-at-pampa?utm_source=github&utm_medium=np-jobs-list) | Pampa, TX | $100000-$120000/yr | Dec 27 |
+| Avir at Knox City | [Nurse Practitioner (Skilled Nursing) Avir at Knox City](https://nursingjobs.now/jobs/avir-at-knox-city/nurse-practitioner-skilled-nursing-avir-at-knox-city?utm_source=github&utm_medium=np-jobs-list) | Knox City, TX | $100000-$120000/yr | Dec 27 |
+| Avir at Johnson City | [Nurse Practitioner (Skilled Nursing) Avir at Johnson City](https://nursingjobs.now/jobs/avir-at-johnson-city/nurse-practitioner-skilled-nursing-avir-at-johnson-city?utm_source=github&utm_medium=np-jobs-list) | Johnson City, TX | $100000-$120000/yr | Dec 27 |
+| Avir at Western Hills | [Nurse Practitioner (Skilled Nursing) Avir at Western Hills](https://nursingjobs.now/jobs/avir-at-western-hills/nurse-practitioner-skilled-nursing-avir-at-western-hills?utm_source=github&utm_medium=np-jobs-list) | Temple, TX | $100000-$120000/yr | Dec 27 |
+| Avir at Temple West | [Nurse Practitioner (Skilled Nursing) Avir at Temple West](https://nursingjobs.now/jobs/avir-at-temple-west/nurse-practitioner-skilled-nursing-avir-at-temple-west?utm_source=github&utm_medium=np-jobs-list) | Temple, TX | $100000-$120000/yr | Dec 27 |
+| Avir at Giddings | [Nurse Practitioner (Skilled Nursing) Avir at Giddings](https://nursingjobs.now/jobs/avir-at-giddings/nurse-practitioner-skilled-nursing-avir-at-giddings?utm_source=github&utm_medium=np-jobs-list) | Giddings, TX | $100000-$120000/yr | Dec 27 |
+| Avir at Elkhart | [Nurse Practitioner (Skilled Nursing) Avir at Elkhart](https://nursingjobs.now/jobs/avir-at-elkhart/nurse-practitioner-skilled-nursing-avir-at-elkhart?utm_source=github&utm_medium=np-jobs-list) | Elkhart, TX | $100000-$120000/yr | Dec 27 |
+| Avir at Childress | [Nurse Practitioner (Skilled Nursing) Avir at Childress](https://nursingjobs.now/jobs/avir-at-childress/nurse-practitioner-skilled-nursing-avir-at-childress?utm_source=github&utm_medium=np-jobs-list) | Childress, TX | $100000-$120000/yr | Dec 27 |
+| Avir at Carthage | [Nurse Practitioner (Skilled Nursing) Avir at Carthage](https://nursingjobs.now/jobs/avir-at-carthage/nurse-practitioner-skilled-nursing-avir-at-carthage?utm_source=github&utm_medium=np-jobs-list) | Carthage, TX | $100000-$120000/yr | Dec 27 |
+| Avir at Burkurnett | [Nurse Practitioner (Skilled Nursing) Avir at Burkburnett](https://nursingjobs.now/jobs/avir-at-burkurnett/nurse-practitioner-skilled-nursing-avir-at-burkburnett?utm_source=github&utm_medium=np-jobs-list) | Burkburnett, TX | $100000-$120000/yr | Dec 27 |
+| Avir at Borger | [Nurse Practitioner (Skilled Nursing) Avir at Borger](https://nursingjobs.now/jobs/avir-at-borger/nurse-practitioner-skilled-nursing-avir-at-borger?utm_source=github&utm_medium=np-jobs-list) | Borger, TX | $100,000 - $120,000/year | Dec 27 |
+| Avir at Portland | [Nurse Practitioner (Skilled Nursing) Avir at Portland](https://nursingjobs.now/jobs/avir-at-portland/nurse-practitioner-skilled-nursing-avir-at-portland?utm_source=github&utm_medium=np-jobs-list) | Portland, TX | $100000-$120000/yr | Dec 27 |
+| Avir at River Ridge | [Nurse Practitioner (Skilled Nursing) Avir at River Ridge](https://nursingjobs.now/jobs/avir-at-river-ridge/nurse-practitioner-skilled-nursing-avir-at-river-ridge?utm_source=github&utm_medium=np-jobs-list) | Corpus Christi, TX | $100000-$120000/yr | Dec 27 |
+| Addus HomeCare | [Nurse Practitioner- PRN](https://nursingjobs.now/jobs/addus-homecare/nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Kerrville, Boerne and 1 more, TX |  | Dec 24 |
+| Avir at Heritage Oaks | [Nurse Practitioner (Skilled Nursing) Avir at Heritage Oaks](https://nursingjobs.now/jobs/avir-at-heritage-oaks/nurse-practitioner-skilled-nursing-avir-at-heritage-oaks?utm_source=github&utm_medium=np-jobs-list) | Lubbock, TX | $100000-$120000/yr | Dec 24 |
+| Avir at Snyder | [Nurse Practitioner (Skilled Nursing) Avir at Snyder](https://nursingjobs.now/jobs/avir-at-snyder/nurse-practitioner-skilled-nursing-avir-at-snyder?utm_source=github&utm_medium=np-jobs-list) | Snyder, TX | $100000-$120000/yr | Dec 24 |
+| Avir at Temple East | [Nurse Practitioner (Skilled Nursing) Avir at Temple East](https://nursingjobs.now/jobs/avir-at-temple-east/nurse-practitioner-skilled-nursing-avir-at-temple-east?utm_source=github&utm_medium=np-jobs-list) | Temple, TX | $100000-$120000/yr | Dec 24 |
+| Avir at Town Creek | [Nurse Practitioner (Skilled Nursing) Avir at Town Creek](https://nursingjobs.now/jobs/avir-at-town-creek/nurse-practitioner-skilled-nursing-avir-at-town-creek?utm_source=github&utm_medium=np-jobs-list) | Palestine, TX | $100000-$120000/yr | Dec 24 |
+| Fresenius Medical Care | [Nurse Practitioner Vascular - Midland, TX](https://nursingjobs.now/jobs/fresenius-medical-care/nurse-practitioner-vascular-midland-tx?utm_source=github&utm_medium=np-jobs-list) | Midland, TX |  | Dec 23 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Houston, TX |  | Dec 23 |
+| Diana Health | [Women's Health Nurse Practitioner - WHNP (Full-Time)](https://nursingjobs.now/jobs/diana-health/women-s-health-nurse-practitioner-whnp-full-time?utm_source=github&utm_medium=np-jobs-list) | Allen, TX |  | Dec 23 |
+| UT Southwestern Medical Center | [Acute Care Nurse Practitioner, Urology Inpatient and Outpatient](https://nursingjobs.now/jobs/ut-southwestern-medical-center/acute-care-nurse-practitioner-urology-inpatient-and-outpatient?utm_source=github&utm_medium=np-jobs-list) | Dallas, TX |  | Dec 23 |
+| American Physiatry | [Nurse Practitioner (Part-Time)](https://nursingjobs.now/jobs/american-physiatry/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Palestine, TX |  | Dec 23 |
+| Avir at Adams | [Nurse Practitioner (Skilled Nursing) Avir at Adams](https://nursingjobs.now/jobs/avir-at-adams/nurse-practitioner-skilled-nursing-avir-at-adams?utm_source=github&utm_medium=np-jobs-list) | Temple, TX | $100000-$120000/yr | Dec 23 |
+| Avir at Paris | [Nurse Practitioner (Skilled Nursing) Avir at Paris](https://nursingjobs.now/jobs/avir-at-paris/nurse-practitioner-skilled-nursing-avir-at-paris?utm_source=github&utm_medium=np-jobs-list) | Paris, TX | $100000-$120000/yr | Dec 23 |
+| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Houston and Grapevine, TX | $118,000-$164,000/yr | Dec 23 |
+| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Odessa, TX |  | Dec 23 |
+| Texas Children's | [Neonatal Nurse Practitioner - College Station](https://nursingjobs.now/jobs/texas-childrens/neonatal-nurse-practitioner-college-station?utm_source=github&utm_medium=np-jobs-list) | College Station, TX |  | Dec 22 |
+| Texas Children's | [Neonatal Nurse Practitioner](https://nursingjobs.now/jobs/texas-childrens/neonatal-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | College Station and Houston, TX |  | Dec 22 |
+| Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Urgent Care - Baytown, TX](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-urgent-care-baytown-tx?utm_source=github&utm_medium=np-jobs-list) | Baytown, TX |  | Dec 22 |
+

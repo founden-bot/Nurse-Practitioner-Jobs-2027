@@ -1,0 +1,11 @@
+title: "Nurse Practitioner (NP) Jobs by State, 2027"
+description: "Nurse practitioner (NP) jobs in every US state, 2027: family, psychiatric (PMHNP), acute care and more, by state, specialty and employer, with the pay each posting states. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Nurse-Practitioner-Jobs-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py
