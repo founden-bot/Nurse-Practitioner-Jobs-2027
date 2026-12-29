@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Massachusetts (2027)"
-description: "223 open nurse practitioner jobs in Massachusetts, at UMass Memorial Health, Beth Israel Lahey Health, Thriveworks and others, with the pay each posting states. Updated every day."
+description: "223 open nurse practitioner jobs in Massachusetts, at Beth Israel Lahey Health, UMass Memorial Health, Thriveworks and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Massachusetts (2027)

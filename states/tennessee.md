@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Tennessee (2027)"
-description: "112 open nurse practitioner jobs in Tennessee, at Marathon Health, Segue Health, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
+description: "112 open nurse practitioner jobs in Tennessee, at Baptist Memorial Health Care, Marathon Health, Segue Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Tennessee (2027)

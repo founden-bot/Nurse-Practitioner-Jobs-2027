@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Nevada (2027)"
-description: "33 open nurse practitioner jobs in Nevada, at Renown Health, Premise Health, Universal Health Services and others, with the pay each posting states. Updated every day."
+description: "33 open nurse practitioner jobs in Nevada, at Universal Health Services, Premise Health, Allara Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Nevada (2027)

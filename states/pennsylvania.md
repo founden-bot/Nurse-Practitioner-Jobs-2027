@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Pennsylvania (2027)"
-description: "238 open nurse practitioner jobs in Pennsylvania, at Weatherby Healthcare, Allegheny Health Network, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "238 open nurse practitioner jobs in Pennsylvania, at Weatherby Healthcare, CVS Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Pennsylvania (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in North Dakota (2027)"
-description: "20 open nurse practitioner jobs in North Dakota, at Advantmed, Sanford Health, Valor Healthcare and others, with the pay each posting states. Updated every day."
+description: "20 open nurse practitioner jobs in North Dakota, at Advantmed, Weatherby Healthcare, Sanford Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in North Dakota (2027)

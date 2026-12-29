@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Arizona (2027)"
-description: "130 open nurse practitioner jobs in Arizona, at Weatherby Healthcare, UnitedHealth Group, Allara Health and others, with the pay each posting states. Updated every day."
+description: "130 open nurse practitioner jobs in Arizona, at Weatherby Healthcare, CVS Health, Tucson Medical Center and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Arizona (2027)
@@ -13,14 +13,13 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Tucson](../cities/tucson-az.md) (11), [Phoenix](../cities/phoenix-az.md) (8)
 
-**130 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $70.38 and $90.00, with $84.00 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/arizona?utm_source=github&utm_medium=np-jobs-list).
+**130 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $70.38 and $90.00, with $84.00 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/arizona?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locums NP - Neurology Position in Arizona - Prescott, AZ](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neurology-position-in-arizona-prescott-az?utm_source=github&utm_medium=np-jobs-list) | Prescott, AZ | $80 - $100/hour | Nov 20 |
 | Kingman Regional Medical Center | [Pulmonology Nurse Practitioner](https://nursingjobs.now/jobs/kingman-regional-medical-center/pulmonology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Kingman, AZ |  | Nov 17 |
 | Weatherby Healthcare | [Locum Tenens NP - Neonatology Position in Arizona - Tucson, AZ](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-position-in-arizona-tucson-az?utm_source=github&utm_medium=np-jobs-list) | Tucson, AZ | $80 - $105/hour | Oct 13 |
-| Optima Medical | [Nurse Practitioner – New Grads Welcome](https://nursingjobs.now/jobs/optima-medical/nurse-practitioner-new-grads-welcome?utm_source=github&utm_medium=np-jobs-list) | Prescott, Prescott Valley and 4 more, AZ |  | Jul 27 |
 | Compassus | [Nurse Practitioner - PPV](https://nursingjobs.now/jobs/compassus/nurse-practitioner-ppv?utm_source=github&utm_medium=np-jobs-list) | Yuma, AZ |  | Dec 28 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Arizona |  | Dec 28 |
 | ArchWell Health | [Physicians - Nurse Practitioner](https://nursingjobs.now/jobs/archwell-health/physicians-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Tucson, AZ |  | Dec 28 |

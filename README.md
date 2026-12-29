@@ -2,7 +2,7 @@
 
 Open nurse practitioner jobs at US hospitals, clinics, primary care and mental health practices, by state and by specialty (family, psychiatric, acute care and more), with the pay each posting states.
 
-**4,408 open nurse practitioner jobs in 50 states and Washington, DC. Updated Dec 29, 2026.** This list holds 1,346 of them, 550 with the pay in the posting: open your state for its jobs.
+**4,408 open nurse practitioner jobs in 50 states and Washington, DC. Updated Dec 29, 2026.** This list holds 1,345 of them, 550 with the pay in the posting: open your state for its jobs.
 
 [NursingJobs.Now](https://nursingjobs.now/?utm_source=github&utm_medium=np-jobs-list) reads the employers' own job sites every night, and this list follows once a day. A job leaves it when the employer takes it down.
 
@@ -140,11 +140,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Kingman Regional Medical Center | [Pulmonology Nurse Practitioner](https://nursingjobs.now/jobs/kingman-regional-medical-center/pulmonology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Kingman, AZ |  | Nov 17 |
-| Optima Medical | [Nurse Practitioner – New Grads Welcome](https://nursingjobs.now/jobs/optima-medical/nurse-practitioner-new-grads-welcome?utm_source=github&utm_medium=np-jobs-list) | Prescott, Prescott Valley and 4 more, AZ |  | Jul 27 |
 | Weatherby Healthcare | [Locums NP - Neurology Position in Arizona - Prescott, AZ](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neurology-position-in-arizona-prescott-az?utm_source=github&utm_medium=np-jobs-list) | Prescott, AZ | $80 - $100/hour | Nov 20 |
 | Compassus | [Nurse Practitioner - PPV](https://nursingjobs.now/jobs/compassus/nurse-practitioner-ppv?utm_source=github&utm_medium=np-jobs-list) | Yuma, AZ |  | Dec 28 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Arizona |  | Dec 28 |
 | ArchWell Health | [Physicians - Nurse Practitioner](https://nursingjobs.now/jobs/archwell-health/physicians-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Tucson, AZ |  | Dec 28 |
+| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Tucson, AZ |  | Dec 28 |
 
 ### Arkansas
 

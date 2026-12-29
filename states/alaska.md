@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Alaska (2027)"
-description: "24 open nurse practitioner jobs in Alaska, at Cell Staff, Mosaic Health, Alaska Native Tribal Health Consortium and others, with the pay each posting states. Updated every day."
+description: "24 open nurse practitioner jobs in Alaska, at Mosaic Health, Cell Staff, Alaska Native Tribal Health Consortium and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Alaska (2027)
