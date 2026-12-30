@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Montana (2027)"
-description: "21 open nurse practitioner jobs in Montana, at Bozeman Health, Weatherby Healthcare, Western Montana Mental Health Center and others, with the pay each posting states. Updated every day."
+description: "21 open nurse practitioner jobs in Montana, at Bozeman Health, Weatherby Healthcare, Skin Clique and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Montana (2027)

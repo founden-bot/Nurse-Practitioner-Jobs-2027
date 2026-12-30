@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Missouri (2027)"
-description: "164 open nurse practitioner jobs in Missouri, at UnitedHealth Group, Washington University in St. Louis, BJC HealthCare and others, with the pay each posting states. Updated every day."
+description: "164 open nurse practitioner jobs in Missouri, at Washington University in St. Louis, BJC HealthCare, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Missouri (2027)

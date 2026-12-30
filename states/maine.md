@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Maine (2027)"
-description: "42 open nurse practitioner jobs in Maine, at MaineGeneral Health, Northern Light Health, Covenant Health (New England) and others, with the pay each posting states. Updated every day."
+description: "42 open nurse practitioner jobs in Maine, at ConvenientMD, Northern Light Health, MaineGeneral Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Maine (2027)

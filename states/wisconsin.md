@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Wisconsin (2027)"
-description: "71 open nurse practitioner jobs in Wisconsin, at Weatherby Healthcare, Mercyhealth, Marathon Health and others, with the pay each posting states. Updated every day."
+description: "71 open nurse practitioner jobs in Wisconsin, at Weatherby Healthcare, Marathon Health, Mercyhealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Wisconsin (2027)

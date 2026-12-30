@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in West Virginia (2027)"
-description: "42 open nurse practitioner jobs in West Virginia, at WVU Medicine, Vohra Wound Physicians, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
+description: "42 open nurse practitioner jobs in West Virginia, at UnitedHealth Group, WVU Medicine, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in West Virginia (2027)

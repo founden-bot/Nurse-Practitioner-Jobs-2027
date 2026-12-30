@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Colorado (2027)"
-description: "84 open nurse practitioner jobs in Colorado, at Allara Health, Weatherby Healthcare, CareMed and others, with the pay each posting states. Updated every day."
+description: "84 open nurse practitioner jobs in Colorado, at CareMed, Marathon Health, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Colorado (2027)

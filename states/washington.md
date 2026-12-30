@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Washington (2027)"
-description: "134 open nurse practitioner jobs in Washington, at Weatherby Healthcare, Allara Health, State of Washington (Veterans Homes & State Hospitals) and others, with the pay each posting states. Updated every day."
+description: "134 open nurse practitioner jobs in Washington, at Weatherby Healthcare, MultiCare Health System, CareMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Washington (2027)

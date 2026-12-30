@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Oklahoma (2027)"
-description: "58 open nurse practitioner jobs in Oklahoma, at Ardent Health, INTEGRIS Health, Advantmed and others, with the pay each posting states. Updated every day."
+description: "58 open nurse practitioner jobs in Oklahoma, at Ardent Health, Saint Francis Health System, INTEGRIS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Oklahoma (2027)
