@@ -5,7 +5,7 @@ description: "9 open nurse practitioner jobs in New York, New York, with the pay
 
 # Nurse Practitioner Jobs in New York, NY (2027)
 
-**9 open nurse practitioner jobs in New York, NY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in New York, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-york?utm_source=github&utm_medium=np-jobs-list).
+**9 open nurse practitioner jobs in New York, NY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 282 nurse practitioner jobs in the New York, NY area](https://nursingjobs.now/occupations/nurse-practitioner/in/new-york-ny?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

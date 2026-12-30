@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Ohio (2027)"
-description: "215 open nurse practitioner jobs in Ohio, at Weatherby Healthcare, CVS Health, CareMed and others, with the pay each posting states. Updated every day."
+description: "215 open nurse practitioner jobs in Ohio, at Weatherby Healthcare, Premier Health, CareMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Ohio (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Ohio by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=OH&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Columbus](../cities/columbus-oh.md) (6)
+
+Every open job by city area, with pay and employers: [Cleveland, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/cleveland-oh?utm_source=github&utm_medium=np-jobs-list) (52), [Cincinnati, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/cincinnati-oh?utm_source=github&utm_medium=np-jobs-list) (36), [Columbus, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/columbus-oh?utm_source=github&utm_medium=np-jobs-list) (33), [Dayton, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/dayton-oh?utm_source=github&utm_medium=np-jobs-list) (25), [Akron, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/akron-oh?utm_source=github&utm_medium=np-jobs-list) (23), [Youngstown, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/youngstown-oh?utm_source=github&utm_medium=np-jobs-list) (11), [Canton, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/canton-oh?utm_source=github&utm_medium=np-jobs-list) (9), [Toledo, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/toledo-oh?utm_source=github&utm_medium=np-jobs-list) (9), [Huntington, WV](https://nursingjobs.now/occupations/nurse-practitioner/in/huntington-wv?utm_source=github&utm_medium=np-jobs-list) (8).
 
 **215 open in Ohio. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $64.88 and $78.13, with $65.99 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/ohio?utm_source=github&utm_medium=np-jobs-list).
 

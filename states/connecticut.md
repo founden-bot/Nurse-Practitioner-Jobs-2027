@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Connecticut (2027)"
-description: "53 open nurse practitioner jobs in Connecticut, at UConn Health Community Network Medical Group, Hartford HealthCare, Allara Health and others, with the pay each posting states. Updated every day."
+description: "53 open nurse practitioner jobs in Connecticut, at Cross Country Healthcare, UConn Health Community Network Medical Group, Allara Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Connecticut (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New nurse practitioner jobs in Connecticut by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=CT&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
+
+Every open job by city area, with pay and employers: [Hartford, CT](https://nursingjobs.now/occupations/nurse-practitioner/in/hartford-ct?utm_source=github&utm_medium=np-jobs-list) (17), [Bridgeport, CT](https://nursingjobs.now/occupations/nurse-practitioner/in/bridgeport-ct?utm_source=github&utm_medium=np-jobs-list) (11), [Waterbury, CT](https://nursingjobs.now/occupations/nurse-practitioner/in/waterbury-ct?utm_source=github&utm_medium=np-jobs-list) (10).
 
 **53 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $68.00 and $97.50, with $80.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/connecticut?utm_source=github&utm_medium=np-jobs-list).
 

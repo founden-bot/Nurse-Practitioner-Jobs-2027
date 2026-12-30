@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New Mexico (2027)"
-description: "85 open nurse practitioner jobs in New Mexico, at CHRISTUS Health, Thriveworks, La Clinica de Familia and others, with the pay each posting states. Updated every day."
+description: "85 open nurse practitioner jobs in New Mexico, at CHRISTUS Health, UNM Health, Ardent Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New Mexico (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in New Mexico by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NM&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Albuquerque](../cities/albuquerque-nm.md) (18), [Alamogordo](../cities/alamogordo-nm.md) (7), [Santa Fe](../cities/santa-fe-nm.md) (7)
+
+Every open job by city area, with pay and employers: [Albuquerque, NM](https://nursingjobs.now/occupations/nurse-practitioner/in/albuquerque-nm?utm_source=github&utm_medium=np-jobs-list) (36), [Santa Fe, NM](https://nursingjobs.now/occupations/nurse-practitioner/in/santa-fe-nm?utm_source=github&utm_medium=np-jobs-list) (14), [Las Cruces, NM](https://nursingjobs.now/occupations/nurse-practitioner/in/las-cruces-nm?utm_source=github&utm_medium=np-jobs-list) (8).
 
 **85 open in New Mexico. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $81.25 and $122.50, with $106.25 in the middle. The 52 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-mexico?utm_source=github&utm_medium=np-jobs-list).
 

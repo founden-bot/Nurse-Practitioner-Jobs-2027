@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Pennsylvania (2027)"
-description: "238 open nurse practitioner jobs in Pennsylvania, at Weatherby Healthcare, CVS Health, Allegheny Health Network and others, with the pay each posting states. Updated every day."
+description: "238 open nurse practitioner jobs in Pennsylvania, at Weatherby Healthcare, UnitedHealth Group, Allegheny Health Network and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Pennsylvania (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Pennsylvania by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=PA&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Philadelphia](../cities/philadelphia-pa.md) (8)
+
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) (104), [Harrisburg, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/harrisburg-pa?utm_source=github&utm_medium=np-jobs-list) (61), [Pittsburgh, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/pittsburgh-pa?utm_source=github&utm_medium=np-jobs-list) (37), [Scranton, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/scranton-pa?utm_source=github&utm_medium=np-jobs-list) (19), [Allentown, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/allentown-pa?utm_source=github&utm_medium=np-jobs-list) (17), [Lancaster, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/lancaster-pa?utm_source=github&utm_medium=np-jobs-list) (7).
 
 **238 open in Pennsylvania. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $64.88 and $93.75, with $72.50 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/pennsylvania?utm_source=github&utm_medium=np-jobs-list).
 

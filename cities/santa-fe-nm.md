@@ -5,7 +5,7 @@ description: "7 open nurse practitioner jobs in Santa Fe, New Mexico, with the p
 
 # Nurse Practitioner Jobs in Santa Fe, NM (2027)
 
-**7 open nurse practitioner jobs in Santa Fe, NM, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in New Mexico, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-mexico?utm_source=github&utm_medium=np-jobs-list).
+**7 open nurse practitioner jobs in Santa Fe, NM, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 14 nurse practitioner jobs in the Santa Fe, NM area](https://nursingjobs.now/occupations/nurse-practitioner/in/santa-fe-nm?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

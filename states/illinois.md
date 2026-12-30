@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Illinois (2027)"
-description: "176 open nurse practitioner jobs in Illinois, at Vohra Wound Physicians, Mercyhealth, CVS Health and others, with the pay each posting states. Updated every day."
+description: "176 open nurse practitioner jobs in Illinois, at Vohra Wound Physicians, UnitedHealth Group, Allara Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Illinois (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Illinois by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=IL&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Chicago](../cities/chicago-il.md) (11), [Rockford](../cities/rockford-il.md) (7)
+
+Every open job by city area, with pay and employers: [Chicago, IL](https://nursingjobs.now/occupations/nurse-practitioner/in/chicago-il?utm_source=github&utm_medium=np-jobs-list) (118), [St. Louis, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/st-louis-mo?utm_source=github&utm_medium=np-jobs-list) (73), [Rockford, IL](https://nursingjobs.now/occupations/nurse-practitioner/in/rockford-il?utm_source=github&utm_medium=np-jobs-list) (19), [Davenport, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/davenport-ia?utm_source=github&utm_medium=np-jobs-list) (10), [Cape Girardeau, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/cape-girardeau-mo?utm_source=github&utm_medium=np-jobs-list) (5).
 
 **176 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $62.65 and $69.31, with $65.00 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/illinois?utm_source=github&utm_medium=np-jobs-list).
 

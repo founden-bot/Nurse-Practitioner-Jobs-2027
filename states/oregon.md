@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Oregon (2027)"
-description: "79 open nurse practitioner jobs in Oregon, at Weatherby Healthcare, Chapters Health System, Praxis Health and others, with the pay each posting states. Updated every day."
+description: "79 open nurse practitioner jobs in Oregon, at Weatherby Healthcare, Cross Country Healthcare, Legacy Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Oregon (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Oregon by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=OR&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Portland](../cities/portland-or.md) (13)
+
+Every open job by city area, with pay and employers: [Portland, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-or?utm_source=github&utm_medium=np-jobs-list) (53), [Eugene, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/eugene-or?utm_source=github&utm_medium=np-jobs-list) (7), [Salem, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/salem-or?utm_source=github&utm_medium=np-jobs-list) (7).
 
 **79 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $73.30 and $86.85, with $82.50 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/oregon?utm_source=github&utm_medium=np-jobs-list).
 

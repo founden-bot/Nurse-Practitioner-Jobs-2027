@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in South Carolina (2027)"
-description: "64 open nurse practitioner jobs in South Carolina, at iTrust Wellness Group, McLeod Health, Agape Care Group and others, with the pay each posting states. Updated every day."
+description: "64 open nurse practitioner jobs in South Carolina, at UnitedHealth Group, McLeod Health, Agape Care Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in South Carolina (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New nurse practitioner jobs in South Carolina by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=SC&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
+
+Every open job by city area, with pay and employers: [Charlotte, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/charlotte-nc?utm_source=github&utm_medium=np-jobs-list) (31), [Greenville, SC](https://nursingjobs.now/occupations/nurse-practitioner/in/greenville-sc?utm_source=github&utm_medium=np-jobs-list) (10), [Charleston, SC](https://nursingjobs.now/occupations/nurse-practitioner/in/charleston-sc?utm_source=github&utm_medium=np-jobs-list) (9), [Augusta, GA](https://nursingjobs.now/occupations/nurse-practitioner/in/augusta-ga?utm_source=github&utm_medium=np-jobs-list) (8), [Columbia, SC](https://nursingjobs.now/occupations/nurse-practitioner/in/columbia-sc?utm_source=github&utm_medium=np-jobs-list) (7), [Hilton Head Island, SC](https://nursingjobs.now/occupations/nurse-practitioner/in/hilton-head-island-sc?utm_source=github&utm_medium=np-jobs-list) (7), [Myrtle Beach, SC](https://nursingjobs.now/occupations/nurse-practitioner/in/myrtle-beach-sc?utm_source=github&utm_medium=np-jobs-list) (6).
 
 **64 open in South Carolina. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $61.25 and $83.38, with $75.50 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/south-carolina?utm_source=github&utm_medium=np-jobs-list).
 

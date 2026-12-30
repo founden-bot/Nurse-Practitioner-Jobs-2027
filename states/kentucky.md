@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Kentucky (2027)"
-description: "88 open nurse practitioner jobs in Kentucky, at Owensboro Health, CareMed, Fast Pace Health and others, with the pay each posting states. Updated every day."
+description: "88 open nurse practitioner jobs in Kentucky, at Fast Pace Health, Deaconess Health System, Sound Physicians and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Kentucky (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Kentucky by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=KY&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Louisville](../cities/louisville-ky.md) (10), [Bowling Green](../cities/bowling-green-ky.md) (6), [Owensboro](../cities/owensboro-ky.md) (5)
+
+Every open job by city area, with pay and employers: [Cincinnati, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/cincinnati-oh?utm_source=github&utm_medium=np-jobs-list) (36), [Louisville, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/louisville-ky?utm_source=github&utm_medium=np-jobs-list) (32), [Owensboro, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/owensboro-ky?utm_source=github&utm_medium=np-jobs-list) (10), [Bowling Green, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/bowling-green-ky?utm_source=github&utm_medium=np-jobs-list) (9), [Clarksville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/clarksville-tn?utm_source=github&utm_medium=np-jobs-list) (9), [Huntington, WV](https://nursingjobs.now/occupations/nurse-practitioner/in/huntington-wv?utm_source=github&utm_medium=np-jobs-list) (8), [Lexington, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/lexington-ky?utm_source=github&utm_medium=np-jobs-list) (6).
 
 **88 open in Kentucky. Updated Dec 29, 2026.** The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/kentucky?utm_source=github&utm_medium=np-jobs-list).
 

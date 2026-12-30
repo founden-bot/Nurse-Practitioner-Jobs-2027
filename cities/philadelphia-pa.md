@@ -5,7 +5,7 @@ description: "8 open nurse practitioner jobs in Philadelphia, Pennsylvania, with
 
 # Nurse Practitioner Jobs in Philadelphia, PA (2027)
 
-**8 open nurse practitioner jobs in Philadelphia, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/occupations/nurse-practitioner/pennsylvania?utm_source=github&utm_medium=np-jobs-list).
+**8 open nurse practitioner jobs in Philadelphia, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 104 nurse practitioner jobs in the Philadelphia, PA area](https://nursingjobs.now/occupations/nurse-practitioner/in/philadelphia-pa?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

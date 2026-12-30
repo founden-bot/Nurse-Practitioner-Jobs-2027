@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Arizona (2027)"
-description: "130 open nurse practitioner jobs in Arizona, at Weatherby Healthcare, CVS Health, Tucson Medical Center and others, with the pay each posting states. Updated every day."
+description: "130 open nurse practitioner jobs in Arizona, at Weatherby Healthcare, UnitedHealth Group, Allara Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Arizona (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Arizona by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=AZ&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Tucson](../cities/tucson-az.md) (11), [Phoenix](../cities/phoenix-az.md) (8)
+
+Every open job by city area, with pay and employers: [Tucson, AZ](https://nursingjobs.now/occupations/nurse-practitioner/in/tucson-az?utm_source=github&utm_medium=np-jobs-list) (66), [Phoenix, AZ](https://nursingjobs.now/occupations/nurse-practitioner/in/phoenix-az?utm_source=github&utm_medium=np-jobs-list) (38).
 
 **130 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $70.38 and $90.00, with $84.00 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/arizona?utm_source=github&utm_medium=np-jobs-list).
 

@@ -13,6 +13,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Milwaukee](../cities/milwaukee-wi.md) (6)
 
+Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/nurse-practitioner/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=np-jobs-list) (34), [Milwaukee, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/milwaukee-wi?utm_source=github&utm_medium=np-jobs-list) (18), [Janesville, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/janesville-wi?utm_source=github&utm_medium=np-jobs-list) (12), [Madison, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/madison-wi?utm_source=github&utm_medium=np-jobs-list) (8).
+
 **71 open in Wisconsin. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $64.08 and $86.25, with $74.50 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/wisconsin?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

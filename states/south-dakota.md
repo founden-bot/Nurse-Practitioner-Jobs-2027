@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in South Dakota (2027)"
-description: "11 open nurse practitioner jobs in South Dakota, at Avera Health, Sanford Health, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
+description: "11 open nurse practitioner jobs in South Dakota, at Avera Health, Sanford Health, Talkiatry and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in South Dakota (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in South Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=SD&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Sioux Falls](../cities/sioux-falls-sd.md) (7)
+
+Every open job by city area, with pay and employers: [Sioux Falls, SD](https://nursingjobs.now/occupations/nurse-practitioner/in/sioux-falls-sd?utm_source=github&utm_medium=np-jobs-list) (8).
 
 **11 open in South Dakota. Updated Dec 29, 2026.** The 10 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/south-dakota?utm_source=github&utm_medium=np-jobs-list).
 

@@ -5,7 +5,7 @@ description: "11 open nurse practitioner jobs in Salt Lake City, Utah, with the 
 
 # Nurse Practitioner Jobs in Salt Lake City, UT (2027)
 
-**11 open nurse practitioner jobs in Salt Lake City, UT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Utah, with filters](https://nursingjobs.now/occupations/nurse-practitioner/utah?utm_source=github&utm_medium=np-jobs-list).
+**11 open nurse practitioner jobs in Salt Lake City, UT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 17 nurse practitioner jobs in the Salt Lake City, UT area](https://nursingjobs.now/occupations/nurse-practitioner/in/salt-lake-city-ut?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

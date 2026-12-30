@@ -5,7 +5,7 @@ description: "11 open nurse practitioner jobs in Chicago, Illinois, with the pay
 
 # Nurse Practitioner Jobs in Chicago, IL (2027)
 
-**11 open nurse practitioner jobs in Chicago, IL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Illinois, with filters](https://nursingjobs.now/occupations/nurse-practitioner/illinois?utm_source=github&utm_medium=np-jobs-list).
+**11 open nurse practitioner jobs in Chicago, IL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 118 nurse practitioner jobs in the Chicago, IL area](https://nursingjobs.now/occupations/nurse-practitioner/in/chicago-il?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

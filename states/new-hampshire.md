@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New Hampshire (2027)"
-description: "48 open nurse practitioner jobs in New Hampshire, at CHE Behavioral, ConvenientMD, SolutionHealth and others, with the pay each posting states. Updated every day."
+description: "48 open nurse practitioner jobs in New Hampshire, at ConvenientMD, CHE Behavioral, SolutionHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New Hampshire (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in New Hampshire by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NH&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Manchester](../cities/manchester-nh.md) (7)
+
+Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/nurse-practitioner/in/boston-ma?utm_source=github&utm_medium=np-jobs-list) (157), [Manchester, NH](https://nursingjobs.now/occupations/nurse-practitioner/in/manchester-nh?utm_source=github&utm_medium=np-jobs-list) (29).
 
 **48 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $71.52 and $97.50, with $92.50 in the middle. The 34 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-hampshire?utm_source=github&utm_medium=np-jobs-list).
 

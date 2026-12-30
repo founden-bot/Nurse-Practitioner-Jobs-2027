@@ -5,7 +5,7 @@ description: "13 open nurse practitioner jobs in Portland, Oregon, with the pay 
 
 # Nurse Practitioner Jobs in Portland, OR (2027)
 
-**13 open nurse practitioner jobs in Portland, OR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Oregon, with filters](https://nursingjobs.now/occupations/nurse-practitioner/oregon?utm_source=github&utm_medium=np-jobs-list).
+**13 open nurse practitioner jobs in Portland, OR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 53 nurse practitioner jobs in the Portland, OR area](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-or?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

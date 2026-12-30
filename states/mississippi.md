@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Mississippi (2027)"
-description: "61 open nurse practitioner jobs in Mississippi, at Baptist Memorial Health Care, Singing River Health System, University of Mississippi Medical Center and others, with the pay each posting states. Updated every day."
+description: "61 open nurse practitioner jobs in Mississippi, at Baptist Memorial Health Care, UnitedHealth Group, University of Mississippi Medical Center and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Mississippi (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Mississippi by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=MS&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Jackson](../cities/jackson-ms.md) (7)
+
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (36), [Jackson, MS](https://nursingjobs.now/occupations/nurse-practitioner/in/jackson-ms?utm_source=github&utm_medium=np-jobs-list) (16), [Gulfport, MS](https://nursingjobs.now/occupations/nurse-practitioner/in/gulfport-ms?utm_source=github&utm_medium=np-jobs-list) (12).
 
 **61 open in Mississippi. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $65.50 and $75.00, with $67.50 in the middle. The 39 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/mississippi?utm_source=github&utm_medium=np-jobs-list).
 

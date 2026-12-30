@@ -5,7 +5,7 @@ description: "5 open nurse practitioner jobs in Portland, Maine, with the pay ea
 
 # Nurse Practitioner Jobs in Portland, ME (2027)
 
-**5 open nurse practitioner jobs in Portland, ME, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Maine, with filters](https://nursingjobs.now/occupations/nurse-practitioner/maine?utm_source=github&utm_medium=np-jobs-list).
+**5 open nurse practitioner jobs in Portland, ME, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 11 nurse practitioner jobs in the Portland, ME area](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-me?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -5,7 +5,7 @@ description: "5 open nurse practitioner jobs in Tacoma, Washington, with the pay
 
 # Nurse Practitioner Jobs in Tacoma, WA (2027)
 
-**5 open nurse practitioner jobs in Tacoma, WA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Washington, with filters](https://nursingjobs.now/occupations/nurse-practitioner/washington?utm_source=github&utm_medium=np-jobs-list).
+**5 open nurse practitioner jobs in Tacoma, WA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 54 nurse practitioner jobs in the Seattle, WA area](https://nursingjobs.now/occupations/nurse-practitioner/in/seattle-wa?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Oklahoma (2027)"
-description: "58 open nurse practitioner jobs in Oklahoma, at Advantmed, Ardent Health, Saint Francis Health System and others, with the pay each posting states. Updated every day."
+description: "58 open nurse practitioner jobs in Oklahoma, at Ardent Health, INTEGRIS Health, Advantmed and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Oklahoma (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Oklahoma by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=OK&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Tulsa](../cities/tulsa-ok.md) (13), [Oklahoma City](../cities/oklahoma-city-ok.md) (7)
+
+Every open job by city area, with pay and employers: [Tulsa, OK](https://nursingjobs.now/occupations/nurse-practitioner/in/tulsa-ok?utm_source=github&utm_medium=np-jobs-list) (24), [Oklahoma City, OK](https://nursingjobs.now/occupations/nurse-practitioner/in/oklahoma-city-ok?utm_source=github&utm_medium=np-jobs-list) (15), [Fort Smith, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/fort-smith-ar?utm_source=github&utm_medium=np-jobs-list) (7).
 
 **58 open in Oklahoma. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $69.53 and $75.63, with $72.35 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/oklahoma?utm_source=github&utm_medium=np-jobs-list).
 

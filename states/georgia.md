@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Georgia (2027)"
-description: "95 open nurse practitioner jobs in Georgia, at CHE Behavioral, Marathon Health, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
+description: "95 open nurse practitioner jobs in Georgia, at UnitedHealth Group, CHE Behavioral, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Georgia (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Georgia by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=GA&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Atlanta](../cities/atlanta-ga.md) (11)
+
+Every open job by city area, with pay and employers: [Atlanta, GA](https://nursingjobs.now/occupations/nurse-practitioner/in/atlanta-ga?utm_source=github&utm_medium=np-jobs-list) (48), [Augusta, GA](https://nursingjobs.now/occupations/nurse-practitioner/in/augusta-ga?utm_source=github&utm_medium=np-jobs-list) (8), [Chattanooga, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/chattanooga-tn?utm_source=github&utm_medium=np-jobs-list) (8), [Savannah, GA](https://nursingjobs.now/occupations/nurse-practitioner/in/savannah-ga?utm_source=github&utm_medium=np-jobs-list) (8), [Columbus, GA](https://nursingjobs.now/occupations/nurse-practitioner/in/columbus-ga?utm_source=github&utm_medium=np-jobs-list) (5), [Macon, GA](https://nursingjobs.now/occupations/nurse-practitioner/in/macon-ga?utm_source=github&utm_medium=np-jobs-list) (5), [Rome, GA](https://nursingjobs.now/occupations/nurse-practitioner/in/rome-ga?utm_source=github&utm_medium=np-jobs-list) (5).
 
 **95 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $64.16 and $85.00, with $66.00 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/georgia?utm_source=github&utm_medium=np-jobs-list).
 

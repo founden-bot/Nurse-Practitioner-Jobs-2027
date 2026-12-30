@@ -5,7 +5,7 @@ description: "12 open nurse practitioner jobs in Anchorage, Alaska, with the pay
 
 # Nurse Practitioner Jobs in Anchorage, AK (2027)
 
-**12 open nurse practitioner jobs in Anchorage, AK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Alaska, with filters](https://nursingjobs.now/occupations/nurse-practitioner/alaska?utm_source=github&utm_medium=np-jobs-list).
+**12 open nurse practitioner jobs in Anchorage, AK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 14 nurse practitioner jobs in the Anchorage, AK area](https://nursingjobs.now/occupations/nurse-practitioner/in/anchorage-ak?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

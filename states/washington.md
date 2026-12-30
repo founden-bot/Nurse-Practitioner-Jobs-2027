@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Washington (2027)"
-description: "134 open nurse practitioner jobs in Washington, at Weatherby Healthcare, State of Washington (Veterans Homes & State Hospitals), CareMed and others, with the pay each posting states. Updated every day."
+description: "134 open nurse practitioner jobs in Washington, at Weatherby Healthcare, Allara Health, State of Washington (Veterans Homes & State Hospitals) and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Washington (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Washington by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=WA&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Kirkland](../cities/kirkland-wa.md) (5), [Tacoma](../cities/tacoma-wa.md) (5)
+
+Every open job by city area, with pay and employers: [Seattle, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/seattle-wa?utm_source=github&utm_medium=np-jobs-list) (54), [Portland, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-or?utm_source=github&utm_medium=np-jobs-list) (53), [Spokane, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/spokane-wa?utm_source=github&utm_medium=np-jobs-list) (13), [Bellingham, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/bellingham-wa?utm_source=github&utm_medium=np-jobs-list) (9), [Kennewick, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/kennewick-wa?utm_source=github&utm_medium=np-jobs-list) (8), [Olympia, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/olympia-wa?utm_source=github&utm_medium=np-jobs-list) (8).
 
 **134 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $74.23 and $87.50, with $80.00 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/washington?utm_source=github&utm_medium=np-jobs-list).
 

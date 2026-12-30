@@ -11,6 +11,8 @@ description: "59 open jobs whose title says neonatal nurse practitioner (NNP), w
 
 [Neonatal nurse practitioner (NNP) pay, state by state](https://nursingjobs.now/salaries/neonatal-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
+Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/neonatal-nurse-practitioner/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=np-jobs-list) (7), [Tucson, AZ](https://nursingjobs.now/occupations/neonatal-nurse-practitioner/in/tucson-az?utm_source=github&utm_medium=np-jobs-list) (7).
+
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locum Tenens NP - Neonatology Opportunity in Pennsylvania - Hershey, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-opportunity-in-pennsylvania-hershey-pa?utm_source=github&utm_medium=np-jobs-list) | Hershey, PA |  | Dec 17 |

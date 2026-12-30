@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Maine (2027)"
-description: "42 open nurse practitioner jobs in Maine, at Covenant Health (New England), MaineGeneral Health, Northern Light Health and others, with the pay each posting states. Updated every day."
+description: "42 open nurse practitioner jobs in Maine, at MaineGeneral Health, Northern Light Health, Covenant Health (New England) and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Maine (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Maine by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=ME&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Bangor](../cities/bangor-me.md) (5), [Portland](../cities/portland-me.md) (5)
+
+Every open job by city area, with pay and employers: [Portland, ME](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-me?utm_source=github&utm_medium=np-jobs-list) (11), [Bangor, ME](https://nursingjobs.now/occupations/nurse-practitioner/in/bangor-me?utm_source=github&utm_medium=np-jobs-list) (10), [Lewiston, ME](https://nursingjobs.now/occupations/nurse-practitioner/in/lewiston-me?utm_source=github&utm_medium=np-jobs-list) (9).
 
 **42 open in Maine. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $72.50 and $98.00, with $96.50 in the middle. The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/maine?utm_source=github&utm_medium=np-jobs-list).
 

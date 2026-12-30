@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Minnesota (2027)"
-description: "57 open nurse practitioner jobs in Minnesota, at Fairview Health Services, Children's Minnesota, Vohra Wound Physicians and others, with the pay each posting states. Updated every day."
+description: "57 open nurse practitioner jobs in Minnesota, at Allina Health, Children's Minnesota, Vohra Wound Physicians and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Minnesota (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Minnesota by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=MN&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Minneapolis](../cities/minneapolis-mn.md) (9), [Duluth](../cities/duluth-mn.md) (5), [St. Paul](../cities/st-paul-mn.md) (5)
+
+Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/nurse-practitioner/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=np-jobs-list) (34), [Sioux Falls, SD](https://nursingjobs.now/occupations/nurse-practitioner/in/sioux-falls-sd?utm_source=github&utm_medium=np-jobs-list) (8).
 
 **57 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $73.55 and $103.38, with $88.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/minnesota?utm_source=github&utm_medium=np-jobs-list).
 

@@ -11,6 +11,8 @@ description: "36 open jobs whose title says pediatric nurse practitioner (PNP), 
 
 [Pediatric nurse practitioner (PNP) pay, state by state](https://nursingjobs.now/salaries/pediatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
+Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/pediatric-nurse-practitioner/in/new-york-ny?utm_source=github&utm_medium=np-jobs-list) (10), [Los Angeles, CA](https://nursingjobs.now/occupations/pediatric-nurse-practitioner/in/los-angeles-ca?utm_source=github&utm_medium=np-jobs-list) (6).
+
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CHRISTUS Health | [Nurse Practitioner - Outpatient Pediatrics - Santa Fe, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-outpatient-pediatrics-santa-fe-nm?utm_source=github&utm_medium=np-jobs-list) | Santa Fe, NM |  | Dec 23 |

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Texas (2027)"
-description: "381 open nurse practitioner jobs in Texas, at Vohra Wound Physicians, CHRISTUS Health, University Health System - San Antonio and others, with the pay each posting states. Updated every day."
+description: "381 open nurse practitioner jobs in Texas, at CHRISTUS Health, Vohra Wound Physicians, University Health System - San Antonio and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Texas (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Texas by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=TX&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Houston](../cities/houston-tx.md) (5)
+
+Every open job by city area, with pay and employers: [Dallas-Fort Worth, TX](https://nursingjobs.now/occupations/nurse-practitioner/in/dallas-fort-worth-tx?utm_source=github&utm_medium=np-jobs-list) (94), [Houston, TX](https://nursingjobs.now/occupations/nurse-practitioner/in/houston-tx?utm_source=github&utm_medium=np-jobs-list) (76), [Austin, TX](https://nursingjobs.now/occupations/nurse-practitioner/in/austin-tx?utm_source=github&utm_medium=np-jobs-list) (29), [Killeen, TX](https://nursingjobs.now/occupations/nurse-practitioner/in/killeen-tx?utm_source=github&utm_medium=np-jobs-list) (27), [San Antonio, TX](https://nursingjobs.now/occupations/nurse-practitioner/in/san-antonio-tx?utm_source=github&utm_medium=np-jobs-list) (24), [El Paso, TX](https://nursingjobs.now/occupations/nurse-practitioner/in/el-paso-tx?utm_source=github&utm_medium=np-jobs-list) (12), [College Station, TX](https://nursingjobs.now/occupations/nurse-practitioner/in/college-station-tx?utm_source=github&utm_medium=np-jobs-list) (11), [McAllen, TX](https://nursingjobs.now/occupations/nurse-practitioner/in/mcallen-tx?utm_source=github&utm_medium=np-jobs-list) (10), [Waco, TX](https://nursingjobs.now/occupations/nurse-practitioner/in/waco-tx?utm_source=github&utm_medium=np-jobs-list) (10), [Corpus Christi, TX](https://nursingjobs.now/occupations/nurse-practitioner/in/corpus-christi-tx?utm_source=github&utm_medium=np-jobs-list) (9), [Brownsville, TX](https://nursingjobs.now/occupations/nurse-practitioner/in/brownsville-tx?utm_source=github&utm_medium=np-jobs-list) (7), [Beaumont, TX](https://nursingjobs.now/occupations/nurse-practitioner/in/beaumont-tx?utm_source=github&utm_medium=np-jobs-list) (6), [Sherman, TX](https://nursingjobs.now/occupations/nurse-practitioner/in/sherman-tx?utm_source=github&utm_medium=np-jobs-list) (5).
 
 **381 open in Texas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $64.30 and $77.50, with $69.06 in the middle. The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/texas?utm_source=github&utm_medium=np-jobs-list).
 

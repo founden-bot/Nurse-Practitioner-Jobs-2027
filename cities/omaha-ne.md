@@ -5,7 +5,7 @@ description: "10 open nurse practitioner jobs in Omaha, Nebraska, with the pay e
 
 # Nurse Practitioner Jobs in Omaha, NE (2027)
 
-**10 open nurse practitioner jobs in Omaha, NE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Nebraska, with filters](https://nursingjobs.now/occupations/nurse-practitioner/nebraska?utm_source=github&utm_medium=np-jobs-list).
+**10 open nurse practitioner jobs in Omaha, NE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 13 nurse practitioner jobs in the Omaha, NE area](https://nursingjobs.now/occupations/nurse-practitioner/in/omaha-ne?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

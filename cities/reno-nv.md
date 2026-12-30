@@ -5,7 +5,7 @@ description: "8 open nurse practitioner jobs in Reno, Nevada, with the pay each 
 
 # Nurse Practitioner Jobs in Reno, NV (2027)
 
-**8 open nurse practitioner jobs in Reno, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Nevada, with filters](https://nursingjobs.now/occupations/nurse-practitioner/nevada?utm_source=github&utm_medium=np-jobs-list).
+**8 open nurse practitioner jobs in Reno, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 15 nurse practitioner jobs in the Reno, NV area](https://nursingjobs.now/occupations/nurse-practitioner/in/reno-nv?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

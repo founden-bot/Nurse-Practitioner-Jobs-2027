@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Arkansas (2027)"
-description: "80 open nurse practitioner jobs in Arkansas, at CareMed, Mercy, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "80 open nurse practitioner jobs in Arkansas, at UnitedHealth Group, Baptist Health (Arkansas), Saint Bernards Medical Center and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Arkansas (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Arkansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=AR&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Little Rock](../cities/little-rock-ar.md) (7), [Fort Smith](../cities/fort-smith-ar.md) (6), [Jonesboro](../cities/jonesboro-ar.md) (5)
+
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (36), [Little Rock, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/little-rock-ar?utm_source=github&utm_medium=np-jobs-list) (20), [Fayetteville, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/fayetteville-ar?utm_source=github&utm_medium=np-jobs-list) (10), [Fort Smith, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/fort-smith-ar?utm_source=github&utm_medium=np-jobs-list) (7), [Jonesboro, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/jonesboro-ar?utm_source=github&utm_medium=np-jobs-list) (7).
 
 **80 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $55.00 and $75.00, with $62.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/arkansas?utm_source=github&utm_medium=np-jobs-list).
 

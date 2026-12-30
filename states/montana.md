@@ -11,6 +11,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New nurse practitioner jobs in Montana by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=MT&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
+Every open job by city area, with pay and employers: [Bozeman, MT](https://nursingjobs.now/occupations/nurse-practitioner/in/bozeman-mt?utm_source=github&utm_medium=np-jobs-list) (13).
+
 **21 open in Montana. Updated Dec 29, 2026.** The 13 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/montana?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Virginia (2027)"
-description: "138 open nurse practitioner jobs in Virginia, at Weatherby Healthcare, Thriveworks, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "138 open nurse practitioner jobs in Virginia, at Weatherby Healthcare, UnitedHealth Group, Thriveworks and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Virginia (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Virginia by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=VA&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Richmond](../cities/richmond-va.md) (7), [Fredericksburg](../cities/fredericksburg-va.md) (5), [Lynchburg](../cities/lynchburg-va.md) (5)
+
+Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/nurse-practitioner/in/washington-dc?utm_source=github&utm_medium=np-jobs-list) (82), [Virginia Beach, VA](https://nursingjobs.now/occupations/nurse-practitioner/in/virginia-beach-va?utm_source=github&utm_medium=np-jobs-list) (39), [Richmond, VA](https://nursingjobs.now/occupations/nurse-practitioner/in/richmond-va?utm_source=github&utm_medium=np-jobs-list) (34), [Lynchburg, VA](https://nursingjobs.now/occupations/nurse-practitioner/in/lynchburg-va?utm_source=github&utm_medium=np-jobs-list) (24).
 
 **138 open in Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $65.95 and $89.50, with $75.89 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/virginia?utm_source=github&utm_medium=np-jobs-list).
 

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in North Carolina (2027)"
-description: "134 open nurse practitioner jobs in North Carolina, at Weatherby Healthcare, Thriveworks, CarolinaEast Health System and others, with the pay each posting states. Updated every day."
+description: "134 open nurse practitioner jobs in North Carolina, at Weatherby Healthcare, UnitedHealth Group, Allara Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in North Carolina (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in North Carolina by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NC&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [New Bern](../cities/new-bern-nc.md) (5)
+
+Every open job by city area, with pay and employers: [Virginia Beach, VA](https://nursingjobs.now/occupations/nurse-practitioner/in/virginia-beach-va?utm_source=github&utm_medium=np-jobs-list) (39), [Charlotte, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/charlotte-nc?utm_source=github&utm_medium=np-jobs-list) (31), [Greensboro, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/greensboro-nc?utm_source=github&utm_medium=np-jobs-list) (14), [Hickory, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/hickory-nc?utm_source=github&utm_medium=np-jobs-list) (12), [Raleigh, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/raleigh-nc?utm_source=github&utm_medium=np-jobs-list) (11), [Asheville, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/asheville-nc?utm_source=github&utm_medium=np-jobs-list) (7), [Durham, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/durham-nc?utm_source=github&utm_medium=np-jobs-list) (7).
 
 **134 open in North Carolina. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $63.69 and $87.50, with $80.00 in the middle. The 49 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/north-carolina?utm_source=github&utm_medium=np-jobs-list).
 

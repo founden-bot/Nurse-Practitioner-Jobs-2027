@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New York (2027)"
-description: "319 open nurse practitioner jobs in New York, at Vohra Wound Physicians, Rochester Regional Health, CVS Health and others, with the pay each posting states. Updated every day."
+description: "319 open nurse practitioner jobs in New York, at Vohra Wound Physicians, NewYork-Presbyterian, NYU Langone Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New York (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in New York by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NY&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [New York](../cities/new-york-ny.md) (9), [Brooklyn](../cities/brooklyn-ny.md) (7)
+
+Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/new-york-ny?utm_source=github&utm_medium=np-jobs-list) (282), [Rochester, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/rochester-ny?utm_source=github&utm_medium=np-jobs-list) (36), [Syracuse, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/syracuse-ny?utm_source=github&utm_medium=np-jobs-list) (12), [Albany, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/albany-ny?utm_source=github&utm_medium=np-jobs-list) (11), [Utica, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/utica-ny?utm_source=github&utm_medium=np-jobs-list) (11), [Buffalo, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/buffalo-ny?utm_source=github&utm_medium=np-jobs-list) (9).
 
 **319 open in New York. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $75.38 and $96.42, with $85.43 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-york?utm_source=github&utm_medium=np-jobs-list).
 

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Colorado (2027)"
-description: "84 open nurse practitioner jobs in Colorado, at CareMed, Marathon Health, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
+description: "84 open nurse practitioner jobs in Colorado, at Allara Health, Weatherby Healthcare, CareMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Colorado (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Colorado by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=CO&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Denver](../cities/denver-co.md) (10)
+
+Every open job by city area, with pay and employers: [Denver, CO](https://nursingjobs.now/occupations/nurse-practitioner/in/denver-co?utm_source=github&utm_medium=np-jobs-list) (44), [Boulder, CO](https://nursingjobs.now/occupations/nurse-practitioner/in/boulder-co?utm_source=github&utm_medium=np-jobs-list) (10), [Colorado Springs, CO](https://nursingjobs.now/occupations/nurse-practitioner/in/colorado-springs-co?utm_source=github&utm_medium=np-jobs-list) (9), [Fort Collins, CO](https://nursingjobs.now/occupations/nurse-practitioner/in/fort-collins-co?utm_source=github&utm_medium=np-jobs-list) (8).
 
 **84 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $64.88 and $73.13, with $68.17 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/colorado?utm_source=github&utm_medium=np-jobs-list).
 

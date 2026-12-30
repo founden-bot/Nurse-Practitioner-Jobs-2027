@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Indiana (2027)"
-description: "166 open nurse practitioner jobs in Indiana, at CVS Health, Parkview Health, Deaconess Health System and others, with the pay each posting states. Updated every day."
+description: "166 open nurse practitioner jobs in Indiana, at Deaconess Health System, Parkview Health, CVS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Indiana (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New nurse practitioner jobs in Indiana by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=IN&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
+
+Every open job by city area, with pay and employers: [Chicago, IL](https://nursingjobs.now/occupations/nurse-practitioner/in/chicago-il?utm_source=github&utm_medium=np-jobs-list) (118), [Indianapolis, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/indianapolis-in?utm_source=github&utm_medium=np-jobs-list) (39), [Cincinnati, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/cincinnati-oh?utm_source=github&utm_medium=np-jobs-list) (36), [Fort Wayne, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/fort-wayne-in?utm_source=github&utm_medium=np-jobs-list) (34), [Louisville, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/louisville-ky?utm_source=github&utm_medium=np-jobs-list) (32), [Evansville, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/evansville-in?utm_source=github&utm_medium=np-jobs-list) (21), [South Bend, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/south-bend-in?utm_source=github&utm_medium=np-jobs-list) (14), [Bloomington, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/bloomington-in?utm_source=github&utm_medium=np-jobs-list) (8), [Terre Haute, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/terre-haute-in?utm_source=github&utm_medium=np-jobs-list) (8), [Lafayette, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/lafayette-in?utm_source=github&utm_medium=np-jobs-list) (7).
 
 **166 open in Indiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $63.90 and $71.50, with $65.87 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/indiana?utm_source=github&utm_medium=np-jobs-list).
 

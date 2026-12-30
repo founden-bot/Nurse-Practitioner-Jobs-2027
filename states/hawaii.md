@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Hawaii (2027)"
-description: "21 open nurse practitioner jobs in Hawaii, at CVS Health, Kaiser Permanente, DOCS Health and others, with the pay each posting states. Updated every day."
+description: "21 open nurse practitioner jobs in Hawaii, at Kaiser Permanente, CVS Health, DOCS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Hawaii (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Hawaii by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=HI&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Honolulu](../cities/honolulu-hi.md) (5)
+
+Every open job by city area, with pay and employers: [Honolulu, HI](https://nursingjobs.now/occupations/nurse-practitioner/in/honolulu-hi?utm_source=github&utm_medium=np-jobs-list) (5), [Kahului, HI](https://nursingjobs.now/occupations/nurse-practitioner/in/kahului-hi?utm_source=github&utm_medium=np-jobs-list) (5).
 
 **21 open in Hawaii. Updated Dec 29, 2026.** The 16 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/hawaii?utm_source=github&utm_medium=np-jobs-list).
 

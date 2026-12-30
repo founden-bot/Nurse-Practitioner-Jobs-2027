@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Maryland (2027)"
-description: "131 open nurse practitioner jobs in Maryland, at Adventist HealthCare, Johns Hopkins Medicine, GHR Healthcare and others, with the pay each posting states. Updated every day."
+description: "131 open nurse practitioner jobs in Maryland, at Allara Health, GHR Healthcare, University of Maryland Medical System and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Maryland (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Maryland by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=MD&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Baltimore](../cities/baltimore-md.md) (6), [Silver Spring](../cities/silver-spring-md.md) (6)
+
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) (104), [Washington, DC](https://nursingjobs.now/occupations/nurse-practitioner/in/washington-dc?utm_source=github&utm_medium=np-jobs-list) (82), [Baltimore, MD](https://nursingjobs.now/occupations/nurse-practitioner/in/baltimore-md?utm_source=github&utm_medium=np-jobs-list) (58), [Hagerstown, MD](https://nursingjobs.now/occupations/nurse-practitioner/in/hagerstown-md?utm_source=github&utm_medium=np-jobs-list) (14).
 
 **131 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $65.00 and $71.49, with $71.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/maryland?utm_source=github&utm_medium=np-jobs-list).
 

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Tennessee (2027)"
-description: "112 open nurse practitioner jobs in Tennessee, at Baptist Memorial Health Care, Marathon Health, Segue Health and others, with the pay each posting states. Updated every day."
+description: "112 open nurse practitioner jobs in Tennessee, at Erlanger Health, Segue Health, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Tennessee (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Tennessee by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=TN&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Memphis](../cities/memphis-tn.md) (9), [Chattanooga](../cities/chattanooga-tn.md) (5)
+
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (36), [Nashville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/nashville-tn?utm_source=github&utm_medium=np-jobs-list) (28), [Knoxville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/knoxville-tn?utm_source=github&utm_medium=np-jobs-list) (13), [Clarksville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/clarksville-tn?utm_source=github&utm_medium=np-jobs-list) (9), [Chattanooga, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/chattanooga-tn?utm_source=github&utm_medium=np-jobs-list) (8), [Jackson, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/jackson-tn?utm_source=github&utm_medium=np-jobs-list) (8).
 
 **112 open in Tennessee. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $61.14 and $80.00, with $71.50 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/tennessee?utm_source=github&utm_medium=np-jobs-list).
 

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Missouri (2027)"
-description: "164 open nurse practitioner jobs in Missouri, at BJC HealthCare, Washington University in St. Louis, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "164 open nurse practitioner jobs in Missouri, at UnitedHealth Group, Washington University in St. Louis, BJC HealthCare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Missouri (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Missouri by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=MO&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [St. Louis](../cities/st-louis-mo.md) (12), [Kansas City](../cities/kansas-city-mo.md) (5)
+
+Every open job by city area, with pay and employers: [St. Louis, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/st-louis-mo?utm_source=github&utm_medium=np-jobs-list) (73), [Kansas City, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/kansas-city-mo?utm_source=github&utm_medium=np-jobs-list) (24), [Springfield, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/springfield-mo?utm_source=github&utm_medium=np-jobs-list) (9), [Columbia, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/columbia-mo?utm_source=github&utm_medium=np-jobs-list) (8), [St. Joseph, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/st-joseph-mo?utm_source=github&utm_medium=np-jobs-list) (6), [Cape Girardeau, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/cape-girardeau-mo?utm_source=github&utm_medium=np-jobs-list) (5).
 
 **164 open in Missouri. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $59.39 and $59.39, with $59.39 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/missouri?utm_source=github&utm_medium=np-jobs-list).
 

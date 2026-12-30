@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Iowa (2027)"
-description: "54 open nurse practitioner jobs in Iowa, at University of Iowa Health Care, Weatherby Healthcare, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "54 open nurse practitioner jobs in Iowa, at UnitedHealth Group, ChildServe, Trinity Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Iowa (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Iowa by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=IA&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Des Moines](../cities/des-moines-ia.md) (8), [Iowa City](../cities/iowa-city-ia.md) (6)
+
+Every open job by city area, with pay and employers: [Des Moines, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/des-moines-ia?utm_source=github&utm_medium=np-jobs-list) (19), [Iowa City, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/iowa-city-ia?utm_source=github&utm_medium=np-jobs-list) (17), [Omaha, NE](https://nursingjobs.now/occupations/nurse-practitioner/in/omaha-ne?utm_source=github&utm_medium=np-jobs-list) (13), [Davenport, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/davenport-ia?utm_source=github&utm_medium=np-jobs-list) (10).
 
 **54 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $98.00 and $110.00, with $98.00 in the middle. The 37 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/iowa?utm_source=github&utm_medium=np-jobs-list).
 

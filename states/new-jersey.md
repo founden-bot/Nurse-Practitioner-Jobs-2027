@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New Jersey (2027)"
-description: "165 open nurse practitioner jobs in New Jersey, at Thriveworks, GHR Healthcare, RWJBarnabas Health and others, with the pay each posting states. Updated every day."
+description: "165 open nurse practitioner jobs in New Jersey, at GHR Healthcare, Thriveworks, RWJBarnabas Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New Jersey (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New nurse practitioner jobs in New Jersey by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NJ&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
+
+Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/new-york-ny?utm_source=github&utm_medium=np-jobs-list) (282), [Philadelphia, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) (104), [Allentown, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/allentown-pa?utm_source=github&utm_medium=np-jobs-list) (17), [Atlantic City, NJ](https://nursingjobs.now/occupations/nurse-practitioner/in/atlantic-city-nj?utm_source=github&utm_medium=np-jobs-list) (17), [Trenton, NJ](https://nursingjobs.now/occupations/nurse-practitioner/in/trenton-nj?utm_source=github&utm_medium=np-jobs-list) (11).
 
 **165 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $74.52 and $84.44, with $80.66 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-jersey?utm_source=github&utm_medium=np-jobs-list).
 

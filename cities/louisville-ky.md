@@ -5,7 +5,7 @@ description: "10 open nurse practitioner jobs in Louisville, Kentucky, with the 
 
 # Nurse Practitioner Jobs in Louisville, KY (2027)
 
-**10 open nurse practitioner jobs in Louisville, KY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Kentucky, with filters](https://nursingjobs.now/occupations/nurse-practitioner/kentucky?utm_source=github&utm_medium=np-jobs-list).
+**10 open nurse practitioner jobs in Louisville, KY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 32 nurse practitioner jobs in the Louisville, KY area](https://nursingjobs.now/occupations/nurse-practitioner/in/louisville-ky?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

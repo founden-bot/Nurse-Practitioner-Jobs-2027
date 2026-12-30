@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in West Virginia (2027)"
-description: "42 open nurse practitioner jobs in West Virginia, at Vohra Wound Physicians, Weatherby Healthcare, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "42 open nurse practitioner jobs in West Virginia, at WVU Medicine, Vohra Wound Physicians, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in West Virginia (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in West Virginia by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=WV&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Morgantown](../cities/morgantown-wv.md) (5)
+
+Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/nurse-practitioner/in/washington-dc?utm_source=github&utm_medium=np-jobs-list) (82), [Hagerstown, MD](https://nursingjobs.now/occupations/nurse-practitioner/in/hagerstown-md?utm_source=github&utm_medium=np-jobs-list) (14), [Charleston, WV](https://nursingjobs.now/occupations/nurse-practitioner/in/charleston-wv?utm_source=github&utm_medium=np-jobs-list) (8), [Huntington, WV](https://nursingjobs.now/occupations/nurse-practitioner/in/huntington-wv?utm_source=github&utm_medium=np-jobs-list) (8).
 
 **42 open in West Virginia. Updated Dec 29, 2026.** The 29 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/west-virginia?utm_source=github&utm_medium=np-jobs-list).
 

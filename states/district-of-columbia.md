@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in District of Columbia (2027)"
-description: "29 open nurse practitioner jobs in District of Columbia, at Universal Health Services, Allara Health, Sound Physicians and others, with the pay each posting states. Updated every day."
+description: "29 open nurse practitioner jobs in District of Columbia, at Sound Physicians, Universal Health Services, Allara Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in District of Columbia (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in District of Columbia by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=DC&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Washington](../cities/washington-dc.md) (21)
+
+Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/nurse-practitioner/in/washington-dc?utm_source=github&utm_medium=np-jobs-list) (82).
 
 **29 open in District of Columbia. Updated Dec 29, 2026.** The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/district-of-columbia?utm_source=github&utm_medium=np-jobs-list).
 

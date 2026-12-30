@@ -5,7 +5,7 @@ description: "7 open nurse practitioner jobs in Sioux Falls, South Dakota, with 
 
 # Nurse Practitioner Jobs in Sioux Falls, SD (2027)
 
-**7 open nurse practitioner jobs in Sioux Falls, SD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Dakota, with filters](https://nursingjobs.now/occupations/nurse-practitioner/south-dakota?utm_source=github&utm_medium=np-jobs-list).
+**7 open nurse practitioner jobs in Sioux Falls, SD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 8 nurse practitioner jobs in the Sioux Falls, SD area](https://nursingjobs.now/occupations/nurse-practitioner/in/sioux-falls-sd?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

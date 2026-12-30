@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Kansas (2027)"
-description: "61 open nurse practitioner jobs in Kansas, at CVS Health, Ascension, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
+description: "61 open nurse practitioner jobs in Kansas, at Weatherby Healthcare, Ascension, GuideStar Eldercare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Kansas (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Kansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=KS&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Wichita](../cities/wichita-ks.md) (7)
+
+Every open job by city area, with pay and employers: [Kansas City, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/kansas-city-mo?utm_source=github&utm_medium=np-jobs-list) (24), [Wichita, KS](https://nursingjobs.now/occupations/nurse-practitioner/in/wichita-ks?utm_source=github&utm_medium=np-jobs-list) (10), [Topeka, KS](https://nursingjobs.now/occupations/nurse-practitioner/in/topeka-ks?utm_source=github&utm_medium=np-jobs-list) (7), [St. Joseph, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/st-joseph-mo?utm_source=github&utm_medium=np-jobs-list) (6).
 
 **61 open in Kansas. Updated Dec 29, 2026.** The 38 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/kansas?utm_source=github&utm_medium=np-jobs-list).
 

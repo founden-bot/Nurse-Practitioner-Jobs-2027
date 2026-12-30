@@ -5,7 +5,7 @@ description: "7 open nurse practitioner jobs in Oklahoma City, Oklahoma, with th
 
 # Nurse Practitioner Jobs in Oklahoma City, OK (2027)
 
-**7 open nurse practitioner jobs in Oklahoma City, OK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Oklahoma, with filters](https://nursingjobs.now/occupations/nurse-practitioner/oklahoma?utm_source=github&utm_medium=np-jobs-list).
+**7 open nurse practitioner jobs in Oklahoma City, OK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 15 nurse practitioner jobs in the Oklahoma City, OK area](https://nursingjobs.now/occupations/nurse-practitioner/in/oklahoma-city-ok?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

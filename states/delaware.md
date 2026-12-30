@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Delaware (2027)"
-description: "32 open nurse practitioner jobs in Delaware, at AccentCare, Supportive Care, Allara Health and others, with the pay each posting states. Updated every day."
+description: "32 open nurse practitioner jobs in Delaware, at ChristianaCare, Supportive Care, AccentCare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Delaware (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New nurse practitioner jobs in Delaware by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=DE&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Dover](../cities/dover-de.md) (8), [Newark](../cities/newark-de.md) (8)
+
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) (104), [Dover, DE](https://nursingjobs.now/occupations/nurse-practitioner/in/dover-de?utm_source=github&utm_medium=np-jobs-list) (10).
 
 **32 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $58.88 and $69.38, with $59.50 in the middle. The 27 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/delaware?utm_source=github&utm_medium=np-jobs-list).
 
