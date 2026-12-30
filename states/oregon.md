@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Oregon (2027)"
-description: "79 open nurse practitioner jobs in Oregon, at Weatherby Healthcare, Cross Country Healthcare, Legacy Health and others, with the pay each posting states. Updated every day."
+description: "79 open nurse practitioner jobs in Oregon, at Weatherby Healthcare, Legacy Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Oregon (2027)

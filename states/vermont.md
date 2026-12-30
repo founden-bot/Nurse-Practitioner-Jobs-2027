@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Vermont (2027)"
-description: "17 open nurse practitioner jobs in Vermont, at UVM Health, Northeastern Vermont Regional Hospital, Brattleboro Memorial Hospital and others, with the pay each posting states. Updated every day."
+description: "17 open nurse practitioner jobs in Vermont, at MedElite Group, UVM Health, Brattleboro Memorial Hospital and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Vermont (2027)

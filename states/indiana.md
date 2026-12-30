@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Indiana (2027)"
-description: "166 open nurse practitioner jobs in Indiana, at CVS Health, Parkview Health, Deaconess Health System and others, with the pay each posting states. Updated every day."
+description: "166 open nurse practitioner jobs in Indiana, at Deaconess Health System, CVS Health, Parkview Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Indiana (2027)

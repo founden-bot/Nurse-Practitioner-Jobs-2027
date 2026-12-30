@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Arizona (2027)"
-description: "130 open nurse practitioner jobs in Arizona, at Weatherby Healthcare, CVS Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "130 open nurse practitioner jobs in Arizona, at Weatherby Healthcare, UnitedHealth Group, CVS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Arizona (2027)

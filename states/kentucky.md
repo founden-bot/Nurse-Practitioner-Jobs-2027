@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Kentucky (2027)"
-description: "88 open nurse practitioner jobs in Kentucky, at CareMed, Fast Pace Health, UofL Health and others, with the pay each posting states. Updated every day."
+description: "88 open nurse practitioner jobs in Kentucky, at UofL Health, Seven Counties Services, Owensboro Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Kentucky (2027)

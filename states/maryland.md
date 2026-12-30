@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Maryland (2027)"
-description: "131 open nurse practitioner jobs in Maryland, at GHR Healthcare, Johns Hopkins Medicine, University of Maryland Medical System and others, with the pay each posting states. Updated every day."
+description: "131 open nurse practitioner jobs in Maryland, at University of Maryland Medical System, GHR Healthcare, Johns Hopkins Medicine and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Maryland (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in California (2027)"
-description: "319 open nurse practitioner jobs in California, at Weatherby Healthcare, Cedars-Sinai, Rady Children's Health and others, with the pay each posting states. Updated every day."
+description: "319 open nurse practitioner jobs in California, at Weatherby Healthcare, LifeStance Health, Rady Children's Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in California (2027)

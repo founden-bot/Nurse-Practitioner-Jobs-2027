@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Michigan (2027)"
-description: "54 open nurse practitioner jobs in Michigan, at Henry Ford Health, Allara Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "54 open nurse practitioner jobs in Michigan, at Henry Ford Health, Allara Health, Comprehensive Rehab Consultants and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Michigan (2027)

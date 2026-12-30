@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New Mexico (2027)"
-description: "85 open nurse practitioner jobs in New Mexico, at CHRISTUS Health, UNM Health, Ardent Health and others, with the pay each posting states. Updated every day."
+description: "85 open nurse practitioner jobs in New Mexico, at CHRISTUS Health, Thriveworks, La Clinica de Familia and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New Mexico (2027)

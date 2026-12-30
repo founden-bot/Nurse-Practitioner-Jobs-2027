@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New York (2027)"
-description: "319 open nurse practitioner jobs in New York, at Vohra Wound Physicians, CVS Health, Stony Brook Southampton Hospital and others, with the pay each posting states. Updated every day."
+description: "319 open nurse practitioner jobs in New York, at Vohra Wound Physicians, Mount Sinai Health System, NYU Langone Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New York (2027)

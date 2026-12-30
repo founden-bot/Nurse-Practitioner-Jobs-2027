@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Iowa (2027)"
-description: "54 open nurse practitioner jobs in Iowa, at University of Iowa Health Care, ChildServe, Ascension Recovery Services and others, with the pay each posting states. Updated every day."
+description: "54 open nurse practitioner jobs in Iowa, at University of Iowa Health Care, UnitedHealth Group, ChildServe and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Iowa (2027)

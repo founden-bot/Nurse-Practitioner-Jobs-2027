@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Georgia (2027)"
-description: "95 open nurse practitioner jobs in Georgia, at CHE Behavioral, Marathon Health, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
+description: "95 open nurse practitioner jobs in Georgia, at CHE Behavioral, UnitedHealth Group, Marathon Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Georgia (2027)

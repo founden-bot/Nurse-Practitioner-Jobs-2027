@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Arkansas (2027)"
-description: "80 open nurse practitioner jobs in Arkansas, at CareMed, Baxter Health, Mercy and others, with the pay each posting states. Updated every day."
+description: "80 open nurse practitioner jobs in Arkansas, at UnitedHealth Group, Baxter Health, Baptist Health (Arkansas) and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Arkansas (2027)
