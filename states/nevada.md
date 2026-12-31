@@ -1,28 +1,32 @@
 ---
 title: "Nurse Practitioner Jobs in Nevada (2027)"
-description: "34 open nurse practitioner jobs in Nevada, at Premise Health, Allara Health, Universal Health Services and others, with the pay each posting states. Updated every day."
+description: "38 open nurse practitioner jobs in Nevada, at Allara Health, Premise Health, Universal Health Services and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Nevada (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New nurse practitioner jobs in Nevada by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NV&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Las Vegas](../cities/las-vegas-nv.md) (10), [Reno](../cities/reno-nv.md) (8)
+By city: [Las Vegas](../cities/las-vegas-nv.md) (13), [Reno](../cities/reno-nv.md) (8)
 
-Every open job by city area, with pay and employers: [Reno, NV](https://nursingjobs.now/occupations/nurse-practitioner/in/reno-nv?utm_source=github&utm_medium=np-jobs-list) (15), [Las Vegas, NV](https://nursingjobs.now/occupations/nurse-practitioner/in/las-vegas-nv?utm_source=github&utm_medium=np-jobs-list) (11).
+Every open job by city area, with pay and employers: [Reno, NV](https://nursingjobs.now/occupations/nurse-practitioner/in/reno-nv?utm_source=github&utm_medium=np-jobs-list) (15), [Las Vegas, NV](https://nursingjobs.now/occupations/nurse-practitioner/in/las-vegas-nv?utm_source=github&utm_medium=np-jobs-list) (14).
 
-**34 open in Nevada. Updated Dec 30, 2026.** The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/nevada?utm_source=github&utm_medium=np-jobs-list).
+**38 open in Nevada. Updated Dec 31, 2026.** The 29 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/nevada?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locum Tenens NP - Neonatology Job in Nevada - Reno, NV](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-job-in-nevada-reno-nv?utm_source=github&utm_medium=np-jobs-list) | Reno, NV | $80 - $90/hour | Dec 7 |
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Henderson, NV |  | Dec 29 |
+| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Henderson, NV |  | Dec 30 |
+| Marathon Health | [Nurse Practitioner - Las Vegas, NV](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-las-vegas-nv?utm_source=github&utm_medium=np-jobs-list) | Las Vegas, NV | $130,000 - $160,000/yr | Dec 30 |
+| Mosaic Health | [Primary Care Nurse Practitioner / CareMore / Las Vegas, NV](https://nursingjobs.now/jobs/mosaic-health/primary-care-nurse-practitioner-caremore-las-vegas-nv?utm_source=github&utm_medium=np-jobs-list) | Las Vegas, NV | $108,466 - $162,698/year | Dec 30 |
+| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Las Vegas, NV |  | Dec 30 |
+| MedSource Consultants | [Family Medicine Advanced Practice Provider (NP or](https://nursingjobs.now/jobs/medsource-consultants/family-medicine-advanced-practice-provider-np-or?utm_source=github&utm_medium=np-jobs-list) | Elko, NV |  | Dec 29 |
 | ArchWell Health | [Physicians - Nurse Practitioner](https://nursingjobs.now/jobs/archwell-health/physicians-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Las Vegas, NV |  | Dec 28 |
-| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Las Vegas, NV |  | Dec 23 |
+| MedSource Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Las Vegas, NV |  | Dec 21 |
 | Chapters Health System | [Nurse Practitioner, Evenings, Nights and Weekends Per Diem](https://nursingjobs.now/jobs/chapters-health-system/nurse-practitioner-evenings-nights-and-weekends-per-diem?utm_source=github&utm_medium=np-jobs-list) | Las Vegas, NV |  | Dec 21 |
 | Universal Health Services | [Neurology NP / Physician Owned Practice / 6 weeks PTO / Nevada – Reno – Tahoe](https://nursingjobs.now/jobs/universal-health-services/neurology-np-physician-owned-practice-6-weeks-pto-nevada-reno-tahoe?utm_source=github&utm_medium=np-jobs-list) | Reno, NV | $130k - $165k/year | Dec 17 |
 | Universal Health Services | [Exciting Nurse Practitioner Opportunity Las Vegas - Join Our CVT Practice!](https://nursingjobs.now/jobs/universal-health-services/exciting-nurse-practitioner-opportunity-las-vegas-join-our-cvt-practice?utm_source=github&utm_medium=np-jobs-list) | Las Vegas, NV |  | Dec 17 |

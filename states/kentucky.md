@@ -1,21 +1,21 @@
 ---
 title: "Nurse Practitioner Jobs in Kentucky (2027)"
-description: "93 open nurse practitioner jobs in Kentucky, at Deaconess Health System, Fast Pace Health, UofL Health and others, with the pay each posting states. Updated every day."
+description: "96 open nurse practitioner jobs in Kentucky, at UnitedHealth Group, Fast Pace Health, Deaconess Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Kentucky (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New nurse practitioner jobs in Kentucky by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=KY&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Louisville](../cities/louisville-ky.md) (9), [Bowling Green](../cities/bowling-green-ky.md) (6), [Owensboro](../cities/owensboro-ky.md) (5)
+By city: [Bowling Green](../cities/bowling-green-ky.md) (7), [Louisville](../cities/louisville-ky.md) (7), [Owensboro](../cities/owensboro-ky.md) (5)
 
-Every open job by city area, with pay and employers: [Cincinnati, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/cincinnati-oh?utm_source=github&utm_medium=np-jobs-list) (37), [Louisville, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/louisville-ky?utm_source=github&utm_medium=np-jobs-list) (32), [Owensboro, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/owensboro-ky?utm_source=github&utm_medium=np-jobs-list) (11), [Bowling Green, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/bowling-green-ky?utm_source=github&utm_medium=np-jobs-list) (9), [Clarksville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/clarksville-tn?utm_source=github&utm_medium=np-jobs-list) (9), [Huntington, WV](https://nursingjobs.now/occupations/nurse-practitioner/in/huntington-wv?utm_source=github&utm_medium=np-jobs-list) (8), [Lexington, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/lexington-ky?utm_source=github&utm_medium=np-jobs-list) (6).
+Every open job by city area, with pay and employers: [Cincinnati, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/cincinnati-oh?utm_source=github&utm_medium=np-jobs-list) (38), [Louisville, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/louisville-ky?utm_source=github&utm_medium=np-jobs-list) (32), [Owensboro, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/owensboro-ky?utm_source=github&utm_medium=np-jobs-list) (12), [Bowling Green, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/bowling-green-ky?utm_source=github&utm_medium=np-jobs-list) (9), [Clarksville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/clarksville-tn?utm_source=github&utm_medium=np-jobs-list) (9), [Huntington, WV](https://nursingjobs.now/occupations/nurse-practitioner/in/huntington-wv?utm_source=github&utm_medium=np-jobs-list) (8), [Lexington, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/lexington-ky?utm_source=github&utm_medium=np-jobs-list) (7).
 
-**93 open in Kentucky. Updated Dec 30, 2026.** The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/kentucky?utm_source=github&utm_medium=np-jobs-list).
+**96 open in Kentucky. Updated Dec 31, 2026.** The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/kentucky?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -24,7 +24,11 @@ Every open job by city area, with pay and employers: [Cincinnati, OH](https://nu
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - London, KY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-london-ky?utm_source=github&utm_medium=np-jobs-list) | London, KY |  | Nov 10 |
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Radcliff, KY |  | Sep 22 |
 | Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in Kentucky - Owensboro, KY](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-kentucky-owensboro-ky?utm_source=github&utm_medium=np-jobs-list) | Owensboro, KY |  | Jan 29, 2026 |
+| Med Center Health | [Advanced Practice Registered Nurse](https://nursingjobs.now/jobs/med-center-health/advanced-practice-registered-nurse?utm_source=github&utm_medium=np-jobs-list) | Bowling Green, KY |  | Dec 30 |
+| Owensboro Health | [Nurse Practitioner - Wound Healing Owensboro](https://nursingjobs.now/jobs/owensboro-health/nurse-practitioner-wound-healing-owensboro?utm_source=github&utm_medium=np-jobs-list) | Owensboro, KY |  | Dec 30 |
 | Park DuValle Community Health Centers | [Psychiatric-Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/park-duvalle-community-health-centers/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Louisville, KY |  | Dec 29 |
+| MedSource Consultants | [Hematology/Oncology Nurse Practitioner (NP)](https://nursingjobs.now/jobs/medsource-consultants/hematology-oncology-nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Georgetown, KY |  | Dec 29 |
+| MedSource Consultants | [Pulmonolgy Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/pulmonolgy-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Somerset, KY |  | Dec 29 |
 | UnitedHealth Group | [House Calls: Part Time: Nurse Practitioner- Floyd and Pike Counties-KY](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-part-time-nurse-practitioner-floyd-and-pike-counties-ky?utm_source=github&utm_medium=np-jobs-list) | Pikeville, KY |  | Dec 29 |
 | UnitedHealth Group | [House Calls: Part Time: Nurse Practitioner- Wayne and Pulaski Counties-KY](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-part-time-nurse-practitioner-wayne-and-pulaski-counties-ky?utm_source=github&utm_medium=np-jobs-list) | Somerset, KY |  | Dec 29 |
 | UnitedHealth Group | [HouseCalls - Part Time - Nurse Practitioner - Bell, Clay, and Harlan Counties-KY](https://nursingjobs.now/jobs/unitedhealth-group/housecalls-part-time-nurse-practitioner-bell-clay-and-harlan-counties-ky?utm_source=github&utm_medium=np-jobs-list) | Pineville, KY |  | Dec 29 |
@@ -58,8 +62,4 @@ Every open job by city area, with pay and employers: [Cincinnati, OH](https://nu
 | Marathon Health | [PRN Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Owensboro, KY | $52-$77/hr | Dec 11 |
 | Fast Pace Health | [Family Nurse Practitioner - Up to $5K Sign-On Bonus](https://nursingjobs.now/jobs/fast-pace-health/family-nurse-practitioner-up-to-5k-sign-on-bonus?utm_source=github&utm_medium=np-jobs-list) | Campbellsville, KY |  | Dec 10 |
 | TwelveStone Health Partners | [Nurse Practitioner- Infusion Center (Part -Time)](https://nursingjobs.now/jobs/twelvestone-health-partners/nurse-practitioner-infusion-center-part-time?utm_source=github&utm_medium=np-jobs-list) | Louisville, KY |  | Dec 9 |
-| Seven Counties Services | [Family Nurse Practitioner - Eval (PRN)](https://nursingjobs.now/jobs/seven-counties-services/family-nurse-practitioner-eval-prn?utm_source=github&utm_medium=np-jobs-list) | Louisville, KY |  | Dec 4 |
-| Universal Health Services | [Psychiatric Mental Health Nurse Practitioner](https://nursingjobs.now/jobs/universal-health-services/psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Hopkinsville, KY |  | Nov 25 |
-| Advantmed | [Field Nurse Practitioner - Jefferson County, Kentucky](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-jefferson-county-kentucky?utm_source=github&utm_medium=np-jobs-list) | Louisville, KY |  | Nov 24 |
-| Owensboro Health | [Nurse Practitioner - Cardiology Owensboro](https://nursingjobs.now/jobs/owensboro-health/nurse-practitioner-cardiology-owensboro?utm_source=github&utm_medium=np-jobs-list) | Owensboro, KY |  | Nov 20 |
 

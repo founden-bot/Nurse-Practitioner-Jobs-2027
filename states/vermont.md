@@ -1,26 +1,27 @@
 ---
 title: "Nurse Practitioner Jobs in Vermont (2027)"
-description: "17 open nurse practitioner jobs in Vermont, at Northeastern Vermont Regional Hospital, Brattleboro Memorial Hospital, MedElite Group and others, with the pay each posting states. Updated every day."
+description: "18 open nurse practitioner jobs in Vermont, at MedElite Group, Brattleboro Memorial Hospital, Northeastern Vermont Regional Hospital and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Vermont (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New nurse practitioner jobs in Vermont by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=VT&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 Every open job by city area, with pay and employers: [Burlington, VT](https://nursingjobs.now/occupations/nurse-practitioner/in/burlington-vt?utm_source=github&utm_medium=np-jobs-list) (8).
 
-**17 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $71.25 and $80.54, with $76.40 in the middle. The 17 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/vermont?utm_source=github&utm_medium=np-jobs-list).
+**18 open in Vermont. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $71.25 and $80.54, with $76.40 in the middle. The 18 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/vermont?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Vermont |  | Dec 28 |
 | MedElite Group | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/medelite-group/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Barre, VT |  | Dec 22 |
 | UVM Health | [Rheumatology Nurse Practitioner - UVMMC](https://nursingjobs.now/jobs/uvm-health/rheumatology-nurse-practitioner-uvmmc?utm_source=github&utm_medium=np-jobs-list) | Burlington, VT | $67.20 - $93.87/hour | Dec 22 |
-| Supportive Care | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/supportive-care/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | St. Johnsbury, St. Albans and 5 more, VT |  | Dec 17 |
+| MedSource Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Brattleboro, VT |  | Dec 21 |
+| Supportive Care | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/supportive-care/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Brattleboro, St. Johnsbury and 5 more, VT |  | Dec 17 |
 | Holon Health | [Telehealth Nurse Practitioner (Substance Use Disorder) - VT](https://nursingjobs.now/jobs/holon-health/telehealth-nurse-practitioner-substance-use-disorder-vt?utm_source=github&utm_medium=np-jobs-list) | Burlington, VT | $72-$78/hr | Dec 17 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | St. Albans and Rutland, VT | $75-$100/hr | Dec 17 |
 | MedElite Group | [Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/medelite-group/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | St. Albans, VT | $90,000-$200,000/yr | Dec 14 |

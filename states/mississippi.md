@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in Mississippi (2027)"
-description: "66 open nurse practitioner jobs in Mississippi, at Singing River Health System, UnitedHealth Group, University of Mississippi Medical Center and others, with the pay each posting states. Updated every day."
+description: "65 open nurse practitioner jobs in Mississippi, at UnitedHealth Group, Singing River Health System, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Mississippi (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New nurse practitioner jobs in Mississippi by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=MS&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,10 +15,11 @@ By city: [Jackson](../cities/jackson-ms.md) (6)
 
 Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (37), [Jackson, MS](https://nursingjobs.now/occupations/nurse-practitioner/in/jackson-ms?utm_source=github&utm_medium=np-jobs-list) (17), [Gulfport, MS](https://nursingjobs.now/occupations/nurse-practitioner/in/gulfport-ms?utm_source=github&utm_medium=np-jobs-list) (13).
 
-**66 open in Mississippi. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $65.50 and $75.00, with $67.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/mississippi?utm_source=github&utm_medium=np-jobs-list).
+**65 open in Mississippi. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $62.15 and $69.38, with $66.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/mississippi?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Baptist Memorial Health Care | [RN-Nurse Practitioner](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Columbus and Calhoun City, MS |  | Dec 30 |
 | UnitedHealth Group | [House Calls: Nurse Practitioner - Panola, Tallahatchie, and Yalobusha Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-panola-tallahatchie-and-yalobusha-counties-ms?utm_source=github&utm_medium=np-jobs-list) | Batesville, MS |  | Dec 29 |
 | UnitedHealth Group | [HouseCalls: Part Time: Nurse Practitioner - Harrison and Jackson Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/housecalls-part-time-nurse-practitioner-harrison-and-jackson-counties-ms?utm_source=github&utm_medium=np-jobs-list) | Biloxi, MS |  | Dec 29 |
 | UnitedHealth Group | [House Calls: Nurse Practitioner- Grenada, Carroll, LeFlore and Montgomery Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-grenada-carroll-leflore-and-montgomery-counties-ms?utm_source=github&utm_medium=np-jobs-list) | Grenada, MS |  | Dec 28 |
@@ -29,7 +30,6 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Hospital Medicine - Southaven, MS](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-southaven-ms?utm_source=github&utm_medium=np-jobs-list) | Southaven, MS |  | Dec 22 |
 | South Central Regional Medical Center | [Nurse Practitioner-SCC Pulmonology](https://nursingjobs.now/jobs/south-central-regional-medical-center/nurse-practitioner-scc-pulmonology?utm_source=github&utm_medium=np-jobs-list) | Laurel, MS |  | Dec 22 |
 | Valor Healthcare | [Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/valor-healthcare/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | McComb, MS |  | Dec 20 |
-| Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | McComb, MS | $75-$100/hr | Dec 17 |
 | Carpenter Health Network | [Nurse Practitioner (NP)](https://nursingjobs.now/jobs/carpenter-health-network/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Mississippi |  | Dec 17 |
 | Fast Pace Health | [Family Nurse Practitioner](https://nursingjobs.now/jobs/fast-pace-health/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Meridian and Clarksdale, MS |  | Dec 16 |
 | The Specialty Alliance | [Nurse Practitioner, Flowood, MS](https://nursingjobs.now/jobs/the-specialty-alliance/nurse-practitioner-flowood-ms?utm_source=github&utm_medium=np-jobs-list) | Flowood, MS |  | Dec 15 |
@@ -42,7 +42,6 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Enhabit Home Health & Hospice | [Nurse Practitioner (NP) - Hospice - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/nurse-practitioner-np-hospice-prn?utm_source=github&utm_medium=np-jobs-list) | Oxford and Picayune, MS |  | Dec 4 |
 | North Mississippi Health Services | [Nurse Practitioner- Clinics](https://nursingjobs.now/jobs/north-mississippi-health-services/nurse-practitioner-clinics?utm_source=github&utm_medium=np-jobs-list) | Tupelo, MS | $96,283-$144,435/yr | Dec 1 |
 | Memorial Health System (Gulfport) | [Nurse Practitioner - Hospitalists - Nights - FT - Biloxi Location](https://nursingjobs.now/jobs/memorial-health-system-gulfport/nurse-practitioner-hospitalists-nights-ft-biloxi-location?utm_source=github&utm_medium=np-jobs-list) | Biloxi, MS |  | Nov 30 |
-| Baptist Memorial Health Care | [RN-Nurse Practitioner](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Calhoun City, MS |  | Nov 30 |
 | University of Mississippi Medical Center | [Acute Care Nurse Practitioner, Division of Cardiac Surgery, SOM-Surgery](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/acute-care-nurse-practitioner-division-of-cardiac-surgery-som-surgery?utm_source=github&utm_medium=np-jobs-list) | Jackson and Ridgeland, MS |  | Nov 30 |
 | Baptist Memorial Health Care | [RN-Nurse Practitioner - Oxford Gastroenterology - Part-Time](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner-oxford-gastroenterology-part-time?utm_source=github&utm_medium=np-jobs-list) | Oxford, MS |  | Nov 25 |
 | North Mississippi Health Services | [Nurse Practitioner- Float](https://nursingjobs.now/jobs/north-mississippi-health-services/nurse-practitioner-float?utm_source=github&utm_medium=np-jobs-list) | Tupelo, MS | $46.29 - $57.87/hour | Nov 23 |
@@ -59,4 +58,5 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Forrest General Hospital | [Nurse Pract](https://nursingjobs.now/jobs/forrest-general-hospital/nurse-pract?utm_source=github&utm_medium=np-jobs-list) | Hattiesburg, MS |  | Jul 30 |
 | Marathon Health | [PRN Nurse Practitioner - Tupelo, MS](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner-tupelo-ms?utm_source=github&utm_medium=np-jobs-list) | Tupelo, MS | $60.00-75.00/hr | May 26 |
 | DOCS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/docs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Grenada, Hattiesburg and 1 more, MS |  | Apr 28 |
+| Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Mississippi](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-mississippi?utm_source=github&utm_medium=np-jobs-list) | Gulfport, MS | $180K - $215K | Mar 20 |
 

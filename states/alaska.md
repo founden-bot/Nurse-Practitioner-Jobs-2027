@@ -1,28 +1,29 @@
 ---
 title: "Nurse Practitioner Jobs in Alaska (2027)"
-description: "24 open nurse practitioner jobs in Alaska, at Mosaic Health, Alaska Native Tribal Health Consortium, Cell Staff and others, with the pay each posting states. Updated every day."
+description: "25 open nurse practitioner jobs in Alaska, at Mosaic Health, Alaska Native Tribal Health Consortium, Cell Staff and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Alaska (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New nurse practitioner jobs in Alaska by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=AK&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Anchorage](../cities/anchorage-ak.md) (11)
+By city: [Anchorage](../cities/anchorage-ak.md) (12)
 
-Every open job by city area, with pay and employers: [Anchorage, AK](https://nursingjobs.now/occupations/nurse-practitioner/in/anchorage-ak?utm_source=github&utm_medium=np-jobs-list) (13).
+Every open job by city area, with pay and employers: [Anchorage, AK](https://nursingjobs.now/occupations/nurse-practitioner/in/anchorage-ak?utm_source=github&utm_medium=np-jobs-list) (14).
 
-**24 open in Alaska. Updated Dec 30, 2026.** The 24 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/alaska?utm_source=github&utm_medium=np-jobs-list).
+**25 open in Alaska. Updated Dec 31, 2026.** The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/alaska?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Thriveworks | [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Alaska | $61,000-$123,000/yr | Dec 30 |
 | Central Peninsula Hospital | [Nurse Practitioner](https://nursingjobs.now/jobs/central-peninsula-hospital/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Soldotna, AK |  | Dec 29 |
 | LUX Infusion | [Ambulatory Infusion Center Nurse Practitioner](https://nursingjobs.now/jobs/lux-infusion/ambulatory-infusion-center-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Soldotna, AK | $60 - $75/hour | Dec 28 |
 | Cell Staff | [Nurse Practitioner - Correctional Health / Correctional Nursing - Kenai, Alaska - $3,872.00 - Job ID: 75676](https://nursingjobs.now/jobs/cell-staff/nurse-practitioner-correctional-health-correctional-nursing-kenai-alaska-3-872-00-job-id?utm_source=github&utm_medium=np-jobs-list) | Kenai, AK |  | Dec 28 |
-| Thriveworks | [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Alaska | $61,000-$123,000/yr | Dec 18 |
+| MedSource Consultants | [Nurse Practitioner - Family](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner-family?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK |  | Dec 22 |
 | Universal Health Services | [Child Adolescent Psychiatric NP / PMHNP / Anchorage, Alaska](https://nursingjobs.now/jobs/universal-health-services/child-adolescent-psychiatric-np-pmhnp-anchorage-alaska?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK | $170,000 - $190,000/year | Dec 17 |
 | Acadia Healthcare | [Nurse Practitioner - Addiction Medicine](https://nursingjobs.now/jobs/acadia-healthcare/nurse-practitioner-addiction-medicine?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK | $55-$90/hr | Dec 16 |
 | Universal Health Services | [Nurse Practitioner](https://nursingjobs.now/jobs/universal-health-services/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK |  | Dec 11 |

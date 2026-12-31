@@ -1,13 +1,13 @@
 ---
 title: "Neonatal Nurse Practitioner (NNP) Jobs (2027)"
-description: "49 open jobs whose title says neonatal nurse practitioner (NNP), with the place and the pay each posting states. Updated every day."
+description: "46 open jobs whose title says neonatal nurse practitioner (NNP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Neonatal Nurse Practitioner (NNP) Jobs (2027)
 
-**49 open jobs whose title names this work, in 23 states. Updated Dec 30, 2026.**
+**46 open jobs whose title names this work, in 21 states. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Neonatal nurse practitioner (NNP) pay, state by state](https://nursingjobs.now/salaries/neonatal-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -17,6 +17,7 @@ Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locum Tenens NP - Neonatology Opportunity in Pennsylvania - Hershey, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-opportunity-in-pennsylvania-hershey-pa?utm_source=github&utm_medium=np-jobs-list) | Hershey, PA |  | Dec 17 |
 | Weatherby Healthcare | [Locum Tenens NP - Neonatology Job in Nevada - Reno, NV](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-job-in-nevada-reno-nv?utm_source=github&utm_medium=np-jobs-list) | Reno, NV | $80 - $90/hour | Dec 7 |
+| Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Neonatal - Spartanburg, SC](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-neonatal-spartanburg-sc?utm_source=github&utm_medium=np-jobs-list) | Spartanburg, SC |  | Dec 30 |
 | OneStaff Medical | [Travel Locum Tenens / Neonatology (NNP) - Fort Mill, SC](https://nursingjobs.now/jobs/onestaff-medical/travel-locum-tenens-neonatology-nnp-fort-mill-sc?utm_source=github&utm_medium=np-jobs-list) | Fort Mill, SC | $4094.65/wk | Dec 28 |
 | OneStaff Medical | [Travel Locum Tenens / Neonatology (NNP) - Spartanburg, SC](https://nursingjobs.now/jobs/onestaff-medical/travel-locum-tenens-neonatology-nnp-spartanburg-sc?utm_source=github&utm_medium=np-jobs-list) | Spartanburg, SC | $4487.85/wk | Dec 28 |
 | UAB Medicine | [Neonatal Nurse Practitioner - RNICU - Regional Neonatal Intensive Care Unit - PM (906)](https://nursingjobs.now/jobs/uab-medicine/neonatal-nurse-practitioner-rnicu-regional-neonatal-intensive-care-unit-pm-906?utm_source=github&utm_medium=np-jobs-list) | Birmingham, AL | $58,156.80 - $75,597.60/ year | Dec 28 |
@@ -30,19 +31,15 @@ Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](
 | Henry Ford Health | [Nurse Practitioner / Neonatal](https://nursingjobs.now/jobs/henry-ford-health/nurse-practitioner-neonatal?utm_source=github&utm_medium=np-jobs-list) | Detroit, MI |  | Dec 21 |
 | OneStaff Medical | [Travel Locum Tenens / Neonatology (NNP) - Syracuse, NY](https://nursingjobs.now/jobs/onestaff-medical/travel-locum-tenens-neonatology-nnp-syracuse-ny?utm_source=github&utm_medium=np-jobs-list) | Syracuse, NY | $4196.45/wk | Dec 21 |
 | GHR Healthcare | [Travel NP Neonatal- Salt Lake City, Utah - Salt Lake City, UT](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-neonatal-salt-lake-city-utah-salt-lake-city-ut?utm_source=github&utm_medium=np-jobs-list) | Salt Lake City, UT | $3960-$4250/wk | Dec 18 |
-| Northwell Health | [Nurse Practitioner-Neonatal](https://nursingjobs.now/jobs/northwell-health/nurse-practitioner-neonatal?utm_source=github&utm_medium=np-jobs-list) | Riverhead, NY | $121200-$212100/yr | Dec 18 |
 | Children's Minnesota | [Neonatal Nurse Practitioner](https://nursingjobs.now/jobs/childrens-minnesota/neonatal-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Minneapolis, MN | $170000-$195041/yr | Dec 17 |
-| GHR Healthcare | [Travel NP Neonatal- Worcester, Massachusetts - Worcester, MA](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-neonatal-worcester-massachusetts-worcester-ma?utm_source=github&utm_medium=np-jobs-list) | Worcester, MA | $3260-$3870/wk | Dec 17 |
 | Legacy Health | [Nurse Practitioner - Neonatal](https://nursingjobs.now/jobs/legacy-health/nurse-practitioner-neonatal?utm_source=github&utm_medium=np-jobs-list) | Vancouver, WA | $86.45-$111.15/hr | Dec 17 |
 | Legacy Health | [Nurse Practitioner - Neonatal Specialist](https://nursingjobs.now/jobs/legacy-health/nurse-practitioner-neonatal-specialist?utm_source=github&utm_medium=np-jobs-list) | Vancouver, WA | $86.45-$111.15/hr | Dec 17 |
 | Marshall Health Network | [Neonatal Nurse Practitioner](https://nursingjobs.now/jobs/marshall-health-network/neonatal-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Huntington, WV |  | Dec 17 |
 | Trinity Health | [Neonatal Nurse Practitioner-NICU](https://nursingjobs.now/jobs/trinity-health/neonatal-nurse-practitioner-nicu?utm_source=github&utm_medium=np-jobs-list) | Pontiac, MI |  | Dec 17 |
 | Avera Health | [Nurse Practitioner / Neonatal / FT](https://nursingjobs.now/jobs/avera-health/nurse-practitioner-neonatal-ft?utm_source=github&utm_medium=np-jobs-list) | Sioux Falls, SD |  | Dec 16 |
 | Weatherby Healthcare | [Locum Tenens NP - Neonatology Position - Memphis, TN](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-position-memphis-tn?utm_source=github&utm_medium=np-jobs-list) | Memphis, TN |  | Dec 16 |
-| FirstHealth of the Carolinas | [Neonatal NP](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/neonatal-np?utm_source=github&utm_medium=np-jobs-list) | Pinehurst, NC |  | Dec 15 |
 | Mercyhealth | [Neonatal Nurse Practitioner - Rockford, IL $145,000 - $165,000](https://nursingjobs.now/jobs/mercyhealth/neonatal-nurse-practitioner-rockford-il-145-000-165-000?utm_source=github&utm_medium=np-jobs-list) | Rockford, IL | $145,000 - $165,000/year | Dec 15 |
-| Mercyhealth | [PRN Neonatal Nurse Practitioner - Janesville, WI](https://nursingjobs.now/jobs/mercyhealth/prn-neonatal-nurse-practitioner-janesville-wi?utm_source=github&utm_medium=np-jobs-list) | Rockford, IL | $69 - $80 hourly | Dec 15 |
-| Mercyhealth | [PRN Neonatal Nurse Practitioner - Rockford, IL](https://nursingjobs.now/jobs/mercyhealth/prn-neonatal-nurse-practitioner-rockford-il?utm_source=github&utm_medium=np-jobs-list) | Rockford, IL | $69 - $80 hourly | Dec 15 |
+| Mercyhealth | [PRN Neonatal Nurse Practitioner - Janesville, WI](https://nursingjobs.now/jobs/mercyhealth/prn-neonatal-nurse-practitioner-janesville-wi?utm_source=github&utm_medium=np-jobs-list) | Janesville, WI | $69 - $80 hourly | Dec 15 |
 | Avera Health | [Nurse Practitioner / Neonatal / PT](https://nursingjobs.now/jobs/avera-health/nurse-practitioner-neonatal-pt?utm_source=github&utm_medium=np-jobs-list) | Sioux Falls, SD |  | Dec 14 |
 | Denver Health | [Neonatal Nurse Practitioner](https://nursingjobs.now/jobs/denver-health/neonatal-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Denver, CO | $145,900.00 - $170,000.00 / yr | Dec 10 |
 | Children's Wisconsin | [Neonatal Nurse Practitioner](https://nursingjobs.now/jobs/childrens-wisconsin/neonatal-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Milwaukee, WI |  | Dec 8 |
@@ -51,11 +48,11 @@ Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Neonatal - Manchester, NH](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-neonatal-manchester-nh?utm_source=github&utm_medium=np-jobs-list) | Manchester, NH | $115/hr | Dec 2 |
 | Weatherby Healthcare | [Locums NP - Neonatology Opportunity - Peterborough, NH](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neonatology-opportunity-peterborough-nh?utm_source=github&utm_medium=np-jobs-list) | Peterborough, NH | $80 - $105/hour | Nov 25 |
 | Infirmary Health | [Nurse Practitioner Specialist (Neonatology)](https://nursingjobs.now/jobs/infirmary-health/nurse-practitioner-specialist-neonatology?utm_source=github&utm_medium=np-jobs-list) | Mobile and Fairhope, AL |  | Nov 19 |
+| Alliance Recruiting Resources | [Locum Tenens Neonatal Nurse Practitioner – New Hampshire - Great Boston Area](https://nursingjobs.now/jobs/alliance-recruiting-resources/locum-tenens-neonatal-nurse-practitioner-new-hampshire-great-boston-area?utm_source=github&utm_medium=np-jobs-list) | Peterborough, NH |  | Nov 18 |
 | SolutionHealth | [Nurse Practitioner - Neonatology EMG](https://nursingjobs.now/jobs/solutionhealth/nurse-practitioner-neonatology-emg?utm_source=github&utm_medium=np-jobs-list) | Manchester, NH |  | Nov 18 |
 | Northfield Hospital & Clinics | [Nurse Practitioner - Neonatal I Pediatric](https://nursingjobs.now/jobs/northfield-hospital-and-clinics/nurse-practitioner-neonatal-i-pediatric?utm_source=github&utm_medium=np-jobs-list) | Northfield, MN |  | Nov 9 |
 | Weatherby Healthcare | [Locums NP - Neonatology Position - Shreveport, LA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neonatology-position-shreveport-la?utm_source=github&utm_medium=np-jobs-list) | Shreveport, LA | $80 - $105/hour | Nov 4 |
 | OneStaff Medical | [Travel Locum Tenens / Neonatology (NNP) - Bismarck, ND](https://nursingjobs.now/jobs/onestaff-medical/travel-locum-tenens-neonatology-nnp-bismarck-nd?utm_source=github&utm_medium=np-jobs-list) | Bismarck, ND | $4963.05/wk | Oct 23 |
-| MUSC Health | [Advanced Practice Provider / Neonatal Nurse Practitioner (NNP)/ MUSC Health Columbia Medical Center Northeast - Columbia, SC](https://nursingjobs.now/jobs/musc-health/advanced-practice-provider-neonatal-nurse-practitioner-nnp-musc-health-columbia-medical?utm_source=github&utm_medium=np-jobs-list) | Columbia, SC |  | Oct 21 |
 | Weatherby Healthcare | [Locums NP - Neonatology Position - Bismarck, ND](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neonatology-position-bismarck-nd?utm_source=github&utm_medium=np-jobs-list) | Bismarck, ND | $80 - $105/hour | Oct 21 |
 | Care New England | [Neonatal Nurse Practitioner at Women & Infants](https://nursingjobs.now/jobs/care-new-england/neonatal-nurse-practitioner-at-women-infants?utm_source=github&utm_medium=np-jobs-list) | Providence, RI |  | Oct 8 |
 | Bryan Health | [Neonatal Nurse Practitioner-Heartland Neonatology Associates](https://nursingjobs.now/jobs/bryan-health/neonatal-nurse-practitioner-heartland-neonatology-associates?utm_source=github&utm_medium=np-jobs-list) | Lincoln, NE |  | Oct 5 |

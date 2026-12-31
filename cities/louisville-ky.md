@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in Louisville, KY (2027)"
-description: "9 open nurse practitioner jobs in Louisville, Kentucky, with the pay each posting states. Updated every day."
+description: "7 open nurse practitioner jobs in Louisville, Kentucky, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Louisville, KY (2027)
 
-**9 open nurse practitioner jobs in Louisville, KY, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 32 nurse practitioner jobs in the Louisville, KY area](https://nursingjobs.now/occupations/nurse-practitioner/in/louisville-ky?utm_source=github&utm_medium=np-jobs-list).
+**7 open nurse practitioner jobs in Louisville, KY, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 32 nurse practitioner jobs in the Louisville, KY area](https://nursingjobs.now/occupations/nurse-practitioner/in/louisville-ky?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Kentucky](../states/kentucky.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=KY&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
@@ -20,5 +20,3 @@ description: "9 open nurse practitioner jobs in Louisville, Kentucky, with the p
 | UofL Health | [APRN - Urgent Care Plus - Medical Center Southend - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/aprn-urgent-care-plus-medical-center-southend-louisville-ky?utm_source=github&utm_medium=np-jobs-list) |  | Dec 16 |
 | Seven Counties Services | [Family Psychiatric and Mental Health Nurse Practitioner - Addictions Eval (PRN)](https://nursingjobs.now/jobs/seven-counties-services/family-psychiatric-and-mental-health-nurse-practitioner-addictions-eval-prn?utm_source=github&utm_medium=np-jobs-list) |  | Dec 15 |
 | TwelveStone Health Partners | [Nurse Practitioner- Infusion Center (Part -Time)](https://nursingjobs.now/jobs/twelvestone-health-partners/nurse-practitioner-infusion-center-part-time?utm_source=github&utm_medium=np-jobs-list) |  | Dec 9 |
-| Seven Counties Services | [Family Nurse Practitioner - Eval (PRN)](https://nursingjobs.now/jobs/seven-counties-services/family-nurse-practitioner-eval-prn?utm_source=github&utm_medium=np-jobs-list) |  | Dec 4 |
-| Advantmed | [Field Nurse Practitioner - Jefferson County, Kentucky](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-jefferson-county-kentucky?utm_source=github&utm_medium=np-jobs-list) |  | Nov 24 |

@@ -5,9 +5,9 @@ description: "Open nurse practitioner jobs at Advantmed, with the pay each posti
 
 # Advantmed: nurse practitioner jobs (2027)
 
-**17 open nurse practitioner jobs at Advantmed, from its own job site. Updated Dec 30, 2026.** [Advantmed on NursingJobs.Now](https://nursingjobs.now/employers/advantmed?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**16 open nurse practitioner jobs at Advantmed, from its own job site. Updated Dec 31, 2026.** [Advantmed on NursingJobs.Now](https://nursingjobs.now/employers/advantmed?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All nurse practitioner jobs](../README.md)
 
@@ -23,7 +23,6 @@ description: "Open nurse practitioner jobs at Advantmed, with the pay each posti
 | [Field Nurse Practitioner - Cass County, North Dakota](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-cass-county-north-dakota?utm_source=github&utm_medium=np-jobs-list) | Fargo, ND |  | Nov 24 |
 | [Field Nurse Practitioner - Franklin County, AR](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-franklin-county-ar?utm_source=github&utm_medium=np-jobs-list) | Ozark, AR |  | Nov 24 |
 | [Field Nurse Practitioner - Grand Forks County, North Dakota](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-grand-forks-county-north-dakota?utm_source=github&utm_medium=np-jobs-list) | Grand Forks, ND |  | Nov 24 |
-| [Field Nurse Practitioner - Jefferson County, Kentucky](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-jefferson-county-kentucky?utm_source=github&utm_medium=np-jobs-list) | Louisville, KY |  | Nov 24 |
 | [Field Nurse Practitioner - Jefferson County, Oklahoma](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-jefferson-county-oklahoma?utm_source=github&utm_medium=np-jobs-list) | Waurika, OK |  | Nov 24 |
 | [Field Nurse Practitioner - Payne County, Oklahoma](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-payne-county-oklahoma?utm_source=github&utm_medium=np-jobs-list) | Stillwater, OK |  | Nov 24 |
 | [Field Nurse Practitioner - Sebastian County, AR](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-sebastian-county-ar?utm_source=github&utm_medium=np-jobs-list) | Fort Smith, AR |  | Nov 24 |

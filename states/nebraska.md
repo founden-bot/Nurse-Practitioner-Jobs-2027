@@ -1,28 +1,30 @@
 ---
 title: "Nurse Practitioner Jobs in Nebraska (2027)"
-description: "27 open nurse practitioner jobs in Nebraska, at Children's Nebraska, Comprehensive Rehab Consultants, Bryan Health and others, with the pay each posting states. Updated every day."
+description: "28 open nurse practitioner jobs in Nebraska, at Comprehensive Rehab Consultants, Children's Nebraska, Nebraska Methodist Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Nebraska (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New nurse practitioner jobs in Nebraska by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NE&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Omaha](../cities/omaha-ne.md) (10), [Lincoln](../cities/lincoln-ne.md) (6)
+By city: [Omaha](../cities/omaha-ne.md) (11), [Lincoln](../cities/lincoln-ne.md) (6)
 
-Every open job by city area, with pay and employers: [Omaha, NE](https://nursingjobs.now/occupations/nurse-practitioner/in/omaha-ne?utm_source=github&utm_medium=np-jobs-list) (13), [Lincoln, NE](https://nursingjobs.now/occupations/nurse-practitioner/in/lincoln-ne?utm_source=github&utm_medium=np-jobs-list) (6).
+Every open job by city area, with pay and employers: [Omaha, NE](https://nursingjobs.now/occupations/nurse-practitioner/in/omaha-ne?utm_source=github&utm_medium=np-jobs-list) (14), [Lincoln, NE](https://nursingjobs.now/occupations/nurse-practitioner/in/lincoln-ne?utm_source=github&utm_medium=np-jobs-list) (6).
 
-**27 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $74.38 and $76.25, with $75.00 in the middle. The 26 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/nebraska?utm_source=github&utm_medium=np-jobs-list).
+**28 open in Nebraska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $74.38 and $76.25, with $75.00 in the middle. The 27 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/nebraska?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Nebraska Methodist Health System | [Nurse Practitioner - Palliative Care - Full Time - 32hrs Week - Rotating](https://nursingjobs.now/jobs/nebraska-methodist-health-system/nurse-practitioner-palliative-care-full-time-32hrs-week-rotating?utm_source=github&utm_medium=np-jobs-list) | Omaha, NE |  | Dec 31 |
+| Comprehensive Rehab Consultants | [Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | North Platte, NE | $120,000-$130,000/yr | Dec 30 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Lincoln and Fremont, NE |  | Dec 30 |
+| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Omaha, NE | $118,000-$164,000/yr | Dec 30 |
 | LMMC | [Nurse Practitioner](https://nursingjobs.now/jobs/lmmc/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Lincoln, NE |  | Dec 28 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Nebraska |  | Dec 28 |
-| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Lincoln and Fremont, NE |  | Dec 23 |
-| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Omaha, NE | $118,000-$164,000/yr | Dec 23 |
 | Metro Infectious Disease Consultants | [Infusion Nurse Practitioner (PRN)](https://nursingjobs.now/jobs/metro-infectious-disease-consultants/infusion-nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Omaha, NE | $80/hour | Dec 18 |
 | Holon Health | [Telehealth Nurse Practitioner (Substance Use Disorder) - NE](https://nursingjobs.now/jobs/holon-health/telehealth-nurse-practitioner-substance-use-disorder-ne?utm_source=github&utm_medium=np-jobs-list) | Omaha, NE | $72-$78/hr | Dec 17 |
 | ALLY Psychiatry | [Full-Time Psychiatric Mental Health Nurse Practitioner PMHNP / Outpatient / Collaborative, Physician-Led Practice](https://nursingjobs.now/jobs/ally-psychiatry/full-time-psychiatric-mental-health-nurse-practitioner-pmhnp-outpatient-collaborative?utm_source=github&utm_medium=np-jobs-list) | Omaha, NE | $125000/yr | Dec 17 |
@@ -34,7 +36,6 @@ Every open job by city area, with pay and employers: [Omaha, NE](https://nursing
 | CareMed | [Full Time Primary Nurse Practitioner - Plattsmouth, NE](https://nursingjobs.now/jobs/caremed/full-time-primary-nurse-practitioner-plattsmouth-ne?utm_source=github&utm_medium=np-jobs-list) | Plattsmouth, NE |  | Dec 4 |
 | CareMed | [Full Time Primary Nurse Practitioner - Nebraska city, NE](https://nursingjobs.now/jobs/caremed/full-time-primary-nurse-practitioner-nebraska-city-ne?utm_source=github&utm_medium=np-jobs-list) | Nebraska City, NE |  | Dec 3 |
 | Comprehensive Rehab Consultants | [Primary Care Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/primary-care-nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | North Platte, NE | $75 / hour | Nov 25 |
-| Comprehensive Rehab Consultants | [Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | North Platte, NE | $120,000-$130,000/yr | Nov 25 |
 | Isaac Health | [Neurology Nurse Practitioner (Active Nebraska license required)](https://nursingjobs.now/jobs/isaac-health/neurology-nurse-practitioner-active-nebraska-license-required?utm_source=github&utm_medium=np-jobs-list) | Nebraska |  | Nov 22 |
 | Warrior Vets Medical Services | [Nurse Practitioner - WarriorVets Medical Services, PLLC - Lincoln, NE](https://nursingjobs.now/jobs/warrior-vets-medical-services/nurse-practitioner-warriorvets-medical-services-pllc-lincoln-ne?utm_source=github&utm_medium=np-jobs-list) | North Platte, NE | up to $150 per hour | Nov 20 |
 | Trillion Health and Hormone | [Nurse Practitioner](https://nursingjobs.now/jobs/trillion-health-and-hormone/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Omaha, NE | $99840-$124800/yr | Nov 16 |

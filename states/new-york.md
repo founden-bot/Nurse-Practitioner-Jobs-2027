@@ -1,21 +1,21 @@
 ---
 title: "Nurse Practitioner Jobs in New York (2027)"
-description: "319 open nurse practitioner jobs in New York, at Vohra Wound Physicians, Stony Brook Southampton Hospital, Rochester Regional Health and others, with the pay each posting states. Updated every day."
+description: "324 open nurse practitioner jobs in New York, at Vohra Wound Physicians, NewYork-Presbyterian, Stony Brook Southampton Hospital and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New York (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New nurse practitioner jobs in New York by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NY&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [New York](../cities/new-york-ny.md) (8), [Brooklyn](../cities/brooklyn-ny.md) (6)
+By city: [Brooklyn](../cities/brooklyn-ny.md) (8), [New York](../cities/new-york-ny.md) (7)
 
-Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/new-york-ny?utm_source=github&utm_medium=np-jobs-list) (286), [Rochester, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/rochester-ny?utm_source=github&utm_medium=np-jobs-list) (35), [Syracuse, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/syracuse-ny?utm_source=github&utm_medium=np-jobs-list) (12), [Albany, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/albany-ny?utm_source=github&utm_medium=np-jobs-list) (11), [Utica, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/utica-ny?utm_source=github&utm_medium=np-jobs-list) (11), [Buffalo, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/buffalo-ny?utm_source=github&utm_medium=np-jobs-list) (9).
+Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/new-york-ny?utm_source=github&utm_medium=np-jobs-list) (289), [Rochester, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/rochester-ny?utm_source=github&utm_medium=np-jobs-list) (35), [Syracuse, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/syracuse-ny?utm_source=github&utm_medium=np-jobs-list) (13), [Albany, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/albany-ny?utm_source=github&utm_medium=np-jobs-list) (12), [Utica, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/utica-ny?utm_source=github&utm_medium=np-jobs-list) (11), [Buffalo, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/buffalo-ny?utm_source=github&utm_medium=np-jobs-list) (10).
 
-**319 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $75.38 and $96.42, with $85.43 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-york?utm_source=github&utm_medium=np-jobs-list).
+**324 open in New York. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $75.00 and $95.71, with $85.00 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-york?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -25,9 +25,16 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Rome, NY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-rome-ny?utm_source=github&utm_medium=np-jobs-list) | Rome, NY |  | Dec 18, 2025 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Cooperstown,NY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-cooperstown-ny?utm_source=github&utm_medium=np-jobs-list) | Cooperstown, NY |  | Sep 23, 2025 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Utica,NY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-utica-ny?utm_source=github&utm_medium=np-jobs-list) | Utica, NY |  | Sep 23, 2025 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Ithaca, NY |  | Dec 30 |
+| Northwell Health | [Nurse Practitioner - Pediatric ENT/Otolaryngology](https://nursingjobs.now/jobs/northwell-health/nurse-practitioner-pediatric-ent-otolaryngology?utm_source=github&utm_medium=np-jobs-list) | New Hyde Park, NY | $121200-$212100/yr | Dec 30 |
+| Talent4Health | [Travel Nurse Practitioner - General Surgery Nurse Practitioner](https://nursingjobs.now/jobs/talent4health/travel-nurse-practitioner-general-surgery-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Brooklyn, NY | $665 - $700/week | Dec 30 |
+| LifeStance Health | [Psychiatric Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | New Hyde Park and Tarrytown, NY |  | Dec 30 |
+| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Far Rockway and Brooklyn, NY |  | Dec 30 |
+| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | New York, NY | $118,000-$164,000/yr | Dec 30 |
+| MedSource Consultants | [Adult Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/adult-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Brooklyn, Manhattan and 8 more, NY |  | Dec 29 |
 | NYU Langone Health | [Advanced Practice Nurse Practitioner Cardiovascular Stress Testing, Garden City](https://nursingjobs.now/jobs/nyu-langone-health/advanced-practice-nurse-practitioner-cardiovascular-stress-testing-garden-city?utm_source=github&utm_medium=np-jobs-list) | Garden City, NY | $159107.49-$189607.49/yr | Dec 29 |
-| BriteLife Recovery | [Nurse Practitioner](https://nursingjobs.now/jobs/britelife-recovery/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | West Kill, NY |  | Dec 29 |
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Far Rockway and Brooklyn, NY |  | Dec 29 |
+| MedSource Consultants | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Brooklyn, NY |  | Dec 29 |
+| BriteLife Recovery | [Nurse Practitioner](https://nursingjobs.now/jobs/britelife-recovery/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | West Kill, NY | $60-$80/hr | Dec 29 |
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Bronx, NY | $78,331-$224,952/yr | Dec 29 |
 | The MedServ Group | [Dermatology Nurse Practitioner](https://nursingjobs.now/jobs/the-medserv-group/dermatology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Johnstown, Houghton and 19 more, NY |  | Dec 29 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | New York |  | Dec 28 |
@@ -40,15 +47,12 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Mount Sinai Health System | [Nurse Practitioner-Ambulatory Oncology, Solid Tumor Infusion - Mount Sinai Hospital - Full Time - Days](https://nursingjobs.now/jobs/mount-sinai-health-system/nurse-practitioner-ambulatory-oncology-solid-tumor-infusion-mount-sinai-hospital-full?utm_source=github&utm_medium=np-jobs-list) | New York, NY | $84.59 - $84.59 Hourly | Dec 25 |
 | Mount Sinai Health System | [Nurse Practitioner - Heart Failure/Cardiology - Mount Sinai Morningside - Full Time Days (8am - 4pm)](https://nursingjobs.now/jobs/mount-sinai-health-system/nurse-practitioner-heart-failure-cardiology-mount-sinai-morningside-full-time-days-8am-4pm?utm_source=github&utm_medium=np-jobs-list) | New York, NY | $85.70 - $85.70 Hourly | Dec 24 |
 | Carease Health - NY | [Nurse Practitioner](https://nursingjobs.now/jobs/carease-health-ny/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Brooklyn, NY | $110000-$113000/yr | Dec 24 |
-| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Ithaca, NY |  | Dec 23 |
 | Northwell Health | [Nurse Practitioner - EMSL](https://nursingjobs.now/jobs/northwell-health/nurse-practitioner-emsl?utm_source=github&utm_medium=np-jobs-list) | Queens, NY | $121200-$212100/yr | Dec 23 |
 | NYU Langone Health | [Advanced Practice Family Medicine Nurse Practitioner - Park Slope Family Health Center](https://nursingjobs.now/jobs/nyu-langone-health/advanced-practice-family-medicine-nurse-practitioner-park-slope-family-health-center?utm_source=github&utm_medium=np-jobs-list) | Brooklyn, NY | $151530.94-$182030.94/yr | Dec 23 |
 | NYU Langone Health | [Advanced Practice Acute Care Nurse Practitioner - SDU Days Brooklyn](https://nursingjobs.now/jobs/nyu-langone-health/advanced-practice-acute-care-nurse-practitioner-sdu-days-brooklyn?utm_source=github&utm_medium=np-jobs-list) | Brooklyn, NY | $151530.94-$182030.94/yr | Dec 23 |
-| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | New York, NY | $118,000-$164,000/yr | Dec 23 |
 | Healing Partners | [Nurse Practitioner](https://nursingjobs.now/jobs/healing-partners/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Salamanca, NY | $100,000-$150,000/yr | Dec 23 |
 | NewYork-Presbyterian | [Neonatal Nurse Practitioner – Neonatal ICU -Full Time- Rotating](https://nursingjobs.now/jobs/newyork-presbyterian/neonatal-nurse-practitioner-neonatal-icu-full-time-rotating?utm_source=github&utm_medium=np-jobs-list) | New York, NY | $165,809 - $177,134/year | Dec 23 |
 | NewYork-Presbyterian | [Nurse Practitioner - Occupational Health WHS - Westchester Behavioral Health, Hudson Valley Hospital and Westchester Hospital - Per Diem - Day Shift](https://nursingjobs.now/jobs/newyork-presbyterian/nurse-practitioner-occupational-health-whs-westchester-behavioral-health-hudson-valley?utm_source=github&utm_medium=np-jobs-list) | Bronxville, NY | $102.7389/Hourly | Dec 23 |
-| LifeStance Health | [Psychiatric Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | New Hyde Park and Tarrytown, NY |  | Dec 22 |
 | MedElite Group | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/medelite-group/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Ilion, Hornell and 2 more, NY |  | Dec 22 |
 | The Jewish Board | [Psychiatric Nurse Practitioner PMHNP - Personalized Recovery Oriented Services](https://nursingjobs.now/jobs/the-jewish-board/psychiatric-nurse-practitioner-pmhnp-personalized-recovery-oriented-services?utm_source=github&utm_medium=np-jobs-list) | Bronx, NY |  | Dec 22 |
 | Advantmed | [Field Nurse Practitioner - Nassau County, NY](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-nassau-county-ny?utm_source=github&utm_medium=np-jobs-list) | Hempstead, NY |  | Dec 22 |
@@ -61,8 +65,4 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | The IMA Group | [Senior Nurse Practitioner – VA Compensation & Pension Exams - Albany, NY Government Services](https://nursingjobs.now/jobs/the-ima-group/senior-nurse-practitioner-va-compensation-pension-exams-albany-ny-government-services?utm_source=github&utm_medium=np-jobs-list) | Albany, NY | $145,000-$155,000 per year | Dec 21 |
 | Valor Healthcare | [Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/valor-healthcare/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Oswego, NY |  | Dec 20 |
 | Stony Brook Medicine | [Nurse Practitioner for the World Trade Center Health Program - Westbury](https://nursingjobs.now/jobs/stony-brook-medicine/nurse-practitioner-for-the-world-trade-center-health-program-westbury?utm_source=github&utm_medium=np-jobs-list) | New York | $128000-$140000/yr | Dec 20 |
-| Rochester Regional Health | [Nurse Practitioner - Geriatrics (Part-time) - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/nurse-practitioner-geriatrics-part-time-rochester-ny?utm_source=github&utm_medium=np-jobs-list) | Rochester, NY |  | Dec 20 |
-| IVX Health | [Infusion Nurse Practitioner (NP)](https://nursingjobs.now/jobs/ivx-health/infusion-nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Holbrook and Brooklyn, NY |  | Dec 18 |
-| Northwell Health | [Nurse Practitioner-Neonatal](https://nursingjobs.now/jobs/northwell-health/nurse-practitioner-neonatal?utm_source=github&utm_medium=np-jobs-list) | Riverhead, NY | $121200-$212100/yr | Dec 18 |
-| Mount Sinai Health System | [Nurse Practitioner - Medical Oncology - Mount Sinai Chelsea - Per Diem Days ( Flex Weekdays 8am – 530pm)](https://nursingjobs.now/jobs/mount-sinai-health-system/nurse-practitioner-medical-oncology-mount-sinai-chelsea-per-diem-days-flex-weekdays-8am?utm_source=github&utm_medium=np-jobs-list) | New York, NY | $75.00 - $75.00 Hourly | Dec 18 |
 

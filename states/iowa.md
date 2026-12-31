@@ -1,31 +1,31 @@
 ---
 title: "Nurse Practitioner Jobs in Iowa (2027)"
-description: "55 open nurse practitioner jobs in Iowa, at ChildServe, Ascension Recovery Services, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "55 open nurse practitioner jobs in Iowa, at Trinity Health, UnitedHealth Group, University of Iowa Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Iowa (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New nurse practitioner jobs in Iowa by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=IA&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Des Moines](../cities/des-moines-ia.md) (8), [Iowa City](../cities/iowa-city-ia.md) (6)
+By city: [Des Moines](../cities/des-moines-ia.md) (8), [Iowa City](../cities/iowa-city-ia.md) (5)
 
-Every open job by city area, with pay and employers: [Des Moines, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/des-moines-ia?utm_source=github&utm_medium=np-jobs-list) (19), [Iowa City, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/iowa-city-ia?utm_source=github&utm_medium=np-jobs-list) (18), [Omaha, NE](https://nursingjobs.now/occupations/nurse-practitioner/in/omaha-ne?utm_source=github&utm_medium=np-jobs-list) (13), [Davenport, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/davenport-ia?utm_source=github&utm_medium=np-jobs-list) (10).
+Every open job by city area, with pay and employers: [Des Moines, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/des-moines-ia?utm_source=github&utm_medium=np-jobs-list) (19), [Iowa City, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/iowa-city-ia?utm_source=github&utm_medium=np-jobs-list) (17), [Omaha, NE](https://nursingjobs.now/occupations/nurse-practitioner/in/omaha-ne?utm_source=github&utm_medium=np-jobs-list) (14), [Davenport, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/davenport-ia?utm_source=github&utm_medium=np-jobs-list) (11).
 
-**55 open in Iowa. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $98.00 and $110.00, with $98.00 in the middle. The 37 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/iowa?utm_source=github&utm_medium=np-jobs-list).
+**55 open in Iowa. Updated Dec 31, 2026.** The 36 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/iowa?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locums NP - Emergency Medicine Job in Iowa - Manchester, IA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-job-in-iowa-manchester-ia?utm_source=github&utm_medium=np-jobs-list) | Manchester, IA | $75 - $121/hour | Nov 26 |
 | Weatherby Healthcare | [Locums NP - Emergency Medicine Job in Iowa - Leon, IA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-job-in-iowa-leon-ia?utm_source=github&utm_medium=np-jobs-list) | Leon, IA | $75 - $121/hour | Nov 11 |
+| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Pella, IA |  | Dec 30 |
 | Vitae Health Systems | [Nurse Practitioner (Skilled-Nursing)](https://nursingjobs.now/jobs/vitae-health-systems/nurse-practitioner-skilled-nursing?utm_source=github&utm_medium=np-jobs-list) | Davenport, IA | $110,000-$130,000/yr | Dec 29 |
 | University of Iowa Health Care | [Nurse Practitioner, Ortho Trauma, North Liberty Campus](https://nursingjobs.now/jobs/university-of-iowa-health-care/nurse-practitioner-ortho-trauma-north-liberty-campus?utm_source=github&utm_medium=np-jobs-list) | Iowa City, IA |  | Dec 26 |
 | Avera Health | [Nurse Practitioner - Psychiatric](https://nursingjobs.now/jobs/avera-health/nurse-practitioner-psychiatric?utm_source=github&utm_medium=np-jobs-list) | Spirit Lake, IA |  | Dec 23 |
 | Healing Partners | [Nurse Practitioner](https://nursingjobs.now/jobs/healing-partners/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Iowa City, IA | $100,000-$150,000/yr | Dec 23 |
-| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Pella, IA |  | Dec 23 |
 | UnitedHealth Group | [Nurse Practitioner, HouseCalls - Part Time - Plymouth and Woodbury Counties, IA](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-part-time-plymouth-and-woodbury-counties-ia?utm_source=github&utm_medium=np-jobs-list) | Sioux City, IA |  | Dec 22 |
 | University of Iowa Health Care | [50%-70% Advanced Registered Nurse Practitioner - Infusion Suite (Weekends)](https://nursingjobs.now/jobs/university-of-iowa-health-care/50-70-advanced-registered-nurse-practitioner-infusion-suite-weekends?utm_source=github&utm_medium=np-jobs-list) | Iowa City, IA |  | Dec 22 |
 | University of Iowa Health Care | [80%-100% Advanced Registered Nurse Practitioner - Infusion Suite](https://nursingjobs.now/jobs/university-of-iowa-health-care/80-100-advanced-registered-nurse-practitioner-infusion-suite?utm_source=github&utm_medium=np-jobs-list) | Iowa City, IA |  | Dec 22 |
@@ -46,7 +46,6 @@ Every open job by city area, with pay and employers: [Des Moines, IA](https://nu
 | Trinity Health | [Nurse Practitioner - Inpatient Physical Medicine & Rehabilitation (PM&R)](https://nursingjobs.now/jobs/trinity-health/nurse-practitioner-inpatient-physical-medicine-rehabilitation-pm-r?utm_source=github&utm_medium=np-jobs-list) | Davenport, IA |  | Nov 12 |
 | Trinity Health | [Nurse Practitioner – Hospitalist – Newton - $10,000 Starting Bonus!](https://nursingjobs.now/jobs/trinity-health/nurse-practitioner-hospitalist-newton-10-000-starting-bonus?utm_source=github&utm_medium=np-jobs-list) | Des Moines, IA |  | Nov 10 |
 | Ascension Recovery Services | [Nurse Practitioner](https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Pleasant Hill and Cedar Falls, IA |  | Nov 6 |
-| Ascension Recovery Services | [Nurse Practitioner NP](https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Iowa City, IA | $75/hr | Nov 6 |
 | Trinity Health | [NP I PA Otolaryngology (ENT)](https://nursingjobs.now/jobs/trinity-health/np-i-pa-otolaryngology-ent?utm_source=github&utm_medium=np-jobs-list) | Waterloo, IA |  | Oct 23 |
 | Compassus | [Nurse Practitioner - PPV/PRN](https://nursingjobs.now/jobs/compassus/nurse-practitioner-ppv-prn?utm_source=github&utm_medium=np-jobs-list) | Ankeny, IA |  | Oct 21 |
 | Ascension Recovery Services | [Nurse Practitioner Outpatient](https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner-outpatient?utm_source=github&utm_medium=np-jobs-list) | Des Moines, IA |  | Oct 14 |

@@ -1,30 +1,29 @@
 ---
 title: "Nurse Practitioner Jobs in Delaware (2027)"
-description: "32 open nurse practitioner jobs in Delaware, at Bayhealth, Supportive Care, AccentCare and others, with the pay each posting states. Updated every day."
+description: "32 open nurse practitioner jobs in Delaware, at Allara Health, ChristianaCare, Bayhealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Delaware (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New nurse practitioner jobs in Delaware by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=DE&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Dover](../cities/dover-de.md) (8), [Newark](../cities/newark-de.md) (8)
 
-Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) (107), [Dover, DE](https://nursingjobs.now/occupations/nurse-practitioner/in/dover-de?utm_source=github&utm_medium=np-jobs-list) (10).
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) (110), [Dover, DE](https://nursingjobs.now/occupations/nurse-practitioner/in/dover-de?utm_source=github&utm_medium=np-jobs-list) (10).
 
-**32 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $58.88 and $69.38, with $59.50 in the middle. The 27 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/delaware?utm_source=github&utm_medium=np-jobs-list).
+**32 open in Delaware. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $58.88 and $69.38, with $59.50 in the middle. The 27 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/delaware?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | ChristianaCare | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/christianacare/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Newark, DE | $125,361.00 - $161,327.00/year | Apr 21 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Dover, DE |  | Dec 30 |
+| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Selbyville, DE |  | Dec 30 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Delaware |  | Dec 28 |
-| Bayhealth | [Nurse Practitioner, Medical](https://nursingjobs.now/jobs/bayhealth/nurse-practitioner-medical?utm_source=github&utm_medium=np-jobs-list) | Milford and Dover, DE |  | Dec 28 |
 | ChristianaCare | [GYN Nurse Practitioner, Lewes, DE](https://nursingjobs.now/jobs/christianacare/gyn-nurse-practitioner-lewes-de?utm_source=github&utm_medium=np-jobs-list) | Rehoboth Beach, DE | $111,278.00 - $140,485.00/year | Dec 28 |
-| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Dover, DE |  | Dec 23 |
-| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Selbyville, DE |  | Dec 23 |
 | Bayhealth | [Pediatric Nurse Practitioner](https://nursingjobs.now/jobs/bayhealth/pediatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Dover, DE | $115,000.00 - $155,000.00/year | Dec 21 |
 | Trinity Health | [Nurse Practitioner](https://nursingjobs.now/jobs/trinity-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Wilmington, DE |  | Dec 18 |
 | Supportive Care | [Psychiatric Nurse Practitioner - PHMNP (Dover, DE)](https://nursingjobs.now/jobs/supportive-care/psychiatric-nurse-practitioner-phmnp-dover-de?utm_source=github&utm_medium=np-jobs-list) | Dover, DE | $700-$1000/day | Dec 17 |
@@ -41,6 +40,7 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | UnitedHealth Group | [Hospice NP - PRN - Hospice - Newark, DE](https://nursingjobs.now/jobs/unitedhealth-group/hospice-np-prn-hospice-newark-de?utm_source=github&utm_medium=np-jobs-list) | Newark, DE | $55.00 to $65.00 per hour | Dec 3 |
 | ChristianaCare | [Nurse Practitioner, Urogynecology Practice, Newark/Smyrna, DE](https://nursingjobs.now/jobs/christianacare/nurse-practitioner-urogynecology-practice-newark-smyrna-de?utm_source=github&utm_medium=np-jobs-list) | Newark, DE | $111,278.00 - $140,485.00/year | Dec 1 |
 | AccentCare | [Lead Nurse Practitioner, Palliative Care](https://nursingjobs.now/jobs/accentcare/lead-nurse-practitioner-palliative-care?utm_source=github&utm_medium=np-jobs-list) | Newark, DE | $125,000 - $140,000/year | Nov 30 |
+| Bayhealth | [Nurse Practitioner, Medical](https://nursingjobs.now/jobs/bayhealth/nurse-practitioner-medical?utm_source=github&utm_medium=np-jobs-list) | Dover, DE |  | Nov 30 |
 | AccentCare | [Nurse Practitioner, Palliative Care Part-Time](https://nursingjobs.now/jobs/accentcare/nurse-practitioner-palliative-care-part-time?utm_source=github&utm_medium=np-jobs-list) | Newark, DE | $55.00 - $63.00/hour | Nov 25 |
 | Nemours Children's Health | [Pediatric Nurse Practitioner - Eisenberg Elementary](https://nursingjobs.now/jobs/nemours/pediatric-nurse-practitioner-eisenberg-elementary?utm_source=github&utm_medium=np-jobs-list) | Wilmington, DE |  | Nov 10 |
 | Westside Family Healthcare | [Family Nurse Practitioner](https://nursingjobs.now/jobs/westside-family-healthcare/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Wilmington and Dover, DE |  | Aug 25 |

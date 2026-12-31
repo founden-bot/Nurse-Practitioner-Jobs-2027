@@ -1,30 +1,30 @@
 ---
 title: "Nurse Practitioner Jobs in Rhode Island (2027)"
-description: "42 open nurse practitioner jobs in Rhode Island, at Advantmed, Thundermist Health Center, Brown University Health and others, with the pay each posting states. Updated every day."
+description: "42 open nurse practitioner jobs in Rhode Island, at Brown University Health, Advantmed, Care New England and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Rhode Island (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New nurse practitioner jobs in Rhode Island by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=RI&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Providence](../cities/providence-ri.md) (9)
 
-Every open job by city area, with pay and employers: [Providence, RI](https://nursingjobs.now/occupations/nurse-practitioner/in/providence-ri?utm_source=github&utm_medium=np-jobs-list) (57).
+Every open job by city area, with pay and employers: [Providence, RI](https://nursingjobs.now/occupations/nurse-practitioner/in/providence-ri?utm_source=github&utm_medium=np-jobs-list) (58).
 
-**42 open in Rhode Island. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $68.66 and $76.66, with $69.54 in the middle. The 26 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/rhode-island?utm_source=github&utm_medium=np-jobs-list).
+**42 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $68.66 and $76.66, with $69.54 in the middle. The 26 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/rhode-island?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Johnston and North Providence, RI |  | Dec 30 |
+| LifeStance Health | [Psychiatric Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Warwick, Providence and 7 more, RI |  | Dec 30 |
+| Thriveworks | [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Rhode Island | $61,000-$123,000/yr | Dec 30 |
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Providence, RI | $78,331-$224,952/yr | Dec 29 |
 | UnitedHealth Group | [NP - Per Diem - Senior Community Care - Multiple counties](https://nursingjobs.now/jobs/unitedhealth-group/np-per-diem-senior-community-care-multiple-counties?utm_source=github&utm_medium=np-jobs-list) | Barrington, RI | $53.00 - $79.00 per hour | Dec 28 |
-| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Johnston and North Providence, RI |  | Dec 23 |
-| LifeStance Health | [Psychiatric Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Warwick, Providence and 7 more, RI |  | Dec 22 |
 | Brown University Health | [Nurse Practitioner - Providence, RI](https://nursingjobs.now/jobs/brown-university-health/nurse-practitioner-providence-ri?utm_source=github&utm_medium=np-jobs-list) | Providence, RI | $127,504.00 - $161,782.40/year | Dec 18 |
-| Thriveworks | [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Rhode Island | $61,000-$123,000/yr | Dec 18 |
 | Supportive Care | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/supportive-care/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | North Kingstown, Woonsocket and 1 more, RI |  | Dec 17 |
 | Thundermist Health Center | [Nurse Practitioner, Convenient Care](https://nursingjobs.now/jobs/thundermist-health-center/nurse-practitioner-convenient-care?utm_source=github&utm_medium=np-jobs-list) | Narragansett, South Kingstown and 2 more, RI |  | Dec 11 |
 | Brown University Health | [Nurse Practitioner Cardiology - Providence, RI](https://nursingjobs.now/jobs/brown-university-health/nurse-practitioner-cardiology-providence-ri?utm_source=github&utm_medium=np-jobs-list) | Providence, RI | $127,504.00 - $161,782.40/year | Dec 9 |

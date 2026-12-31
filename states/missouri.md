@@ -1,37 +1,40 @@
 ---
 title: "Nurse Practitioner Jobs in Missouri (2027)"
-description: "164 open nurse practitioner jobs in Missouri, at UnitedHealth Group, BJC HealthCare, Washington University in St. Louis and others, with the pay each posting states. Updated every day."
+description: "169 open nurse practitioner jobs in Missouri, at UnitedHealth Group, BJC HealthCare, Comprehensive Rehab Consultants and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Missouri (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New nurse practitioner jobs in Missouri by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=MO&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [St. Louis](../cities/st-louis-mo.md) (13), [Kansas City](../cities/kansas-city-mo.md) (5)
+By city: [St. Louis](../cities/st-louis-mo.md) (15)
 
-Every open job by city area, with pay and employers: [St. Louis, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/st-louis-mo?utm_source=github&utm_medium=np-jobs-list) (76), [Kansas City, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/kansas-city-mo?utm_source=github&utm_medium=np-jobs-list) (23), [Springfield, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/springfield-mo?utm_source=github&utm_medium=np-jobs-list) (9), [Columbia, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/columbia-mo?utm_source=github&utm_medium=np-jobs-list) (8), [St. Joseph, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/st-joseph-mo?utm_source=github&utm_medium=np-jobs-list) (6), [Cape Girardeau, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/cape-girardeau-mo?utm_source=github&utm_medium=np-jobs-list) (5).
+Every open job by city area, with pay and employers: [St. Louis, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/st-louis-mo?utm_source=github&utm_medium=np-jobs-list) (79), [Kansas City, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/kansas-city-mo?utm_source=github&utm_medium=np-jobs-list) (24), [Springfield, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/springfield-mo?utm_source=github&utm_medium=np-jobs-list) (11), [Columbia, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/columbia-mo?utm_source=github&utm_medium=np-jobs-list) (9), [St. Joseph, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/st-joseph-mo?utm_source=github&utm_medium=np-jobs-list) (6), [Cape Girardeau, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/cape-girardeau-mo?utm_source=github&utm_medium=np-jobs-list) (5).
 
-**164 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $59.39 and $59.39, with $59.39 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/missouri?utm_source=github&utm_medium=np-jobs-list).
+**169 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $59.39 and $59.49, with $59.39 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/missouri?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mercy | [Advanced Nurse practitioner - Genetic Testing - Mercy St. Louis Pratt Cancer Center](https://nursingjobs.now/jobs/mercy/advanced-nurse-practitioner-genetic-testing-mercy-st-louis-pratt-cancer-center?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO |  | Dec 10 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Columbia, MO](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-columbia-mo?utm_source=github&utm_medium=np-jobs-list) | Columbia, MO |  | Nov 9 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Jefferson City, MO](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-jefferson-city-mo?utm_source=github&utm_medium=np-jobs-list) | Jefferson City, MO |  | Oct 7 |
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Webster Groves, MO |  | Dec 29 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Blue Springs, Independence and 1 more, MO |  | Dec 30 |
+| Astrya Global | [Locum Advanced Practice - Surgical Nurse Practitioner (SNP)](https://nursingjobs.now/jobs/astrya-global/locum-advanced-practice-surgical-nurse-practitioner-snp?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO |  | Dec 30 |
+| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Kearney and Webster Groves, MO |  | Dec 30 |
+| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Kansas City and St. Louis, MO | $118,000-$164,000/yr | Dec 30 |
+| MedSource Consultants | [Adult Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/adult-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Jefferson City, Springfield and 3 more, MO |  | Dec 29 |
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Jennings, MO | $78,331-$224,952/yr | Dec 29 |
 | UnitedHealth Group | [Telepsychiatry Behavioral Health Nurse Practitioner (PMHNP) - Missouri licensure required](https://nursingjobs.now/jobs/unitedhealth-group/telepsychiatry-behavioral-health-nurse-practitioner-pmhnp-missouri-licensure-required?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO |  | Dec 29 |
 | ArchWell Health | [Physicians - Nurse Practitioner](https://nursingjobs.now/jobs/archwell-health/physicians-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Kansas City and Ferguson, MO |  | Dec 28 |
 | GoHealth Urgent Care | [Nurse Practitioner - Part-Time](https://nursingjobs.now/jobs/gohealth-urgent-care/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Wentzville, MO |  | Dec 28 |
+| HPA Healthcare | [TEST – Surgery Vascular (NP) Travel Nurse Practitioner - Saint Louis, MO](https://nursingjobs.now/jobs/hpa-healthcare/test-surgery-vascular-np-travel-nurse-practitioner-saint-louis-mo?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO | $130/hr | Dec 28 |
 | Humana | [Nurse Practitioner](https://nursingjobs.now/jobs/humana/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Independence and Kansas City, MO | $123,800-$206,100/yr | Dec 28 |
 | LifeStance Health | [Psychiatric Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Columbia, MO |  | Dec 23 |
-| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Blue Springs, Independence and 1 more, MO |  | Dec 23 |
 | ChenMed | [Nurse Practitioner](https://nursingjobs.now/jobs/chenmed/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO | $107,903-$161,946/yr | Dec 23 |
-| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | St. Louis and Kansas City, MO | $118,000-$164,000/yr | Dec 23 |
+| MedSource Consultants | [Nurse Practitioner - Family](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner-family?utm_source=github&utm_medium=np-jobs-list) | Springfield, MO |  | Dec 22 |
 | Alteas Health | [Nurse Practitioner Senior Care](https://nursingjobs.now/jobs/alteas-health/nurse-practitioner-senior-care?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO | $40000-$140000/yr | Dec 22 |
 | UnitedHealth Group | [Nurse Practitioner, HouseCalls- Barton, Jasper , Missouri](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-barton-jasper-missouri?utm_source=github&utm_medium=np-jobs-list) | Joplin, MO |  | Dec 22 |
 | UnitedHealth Group | [Nurse Practitioner, HouseCalls- Bates, Cedar, St. Clair, Vernon Missouri](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-bates-cedar-st-clair-vernon-missouri?utm_source=github&utm_medium=np-jobs-list) | Nevada, MO |  | Dec 22 |
@@ -57,8 +60,5 @@ Every open job by city area, with pay and employers: [St. Louis, MO](https://nur
 | Washington University in St. Louis | [Nurse Practitioner - Pediatric Allergy & Pulmonary Medicine](https://nursingjobs.now/jobs/washington-university-in-st-louis/nurse-practitioner-pediatric-allergy-pulmonary-medicine?utm_source=github&utm_medium=np-jobs-list) | Missouri | $97,000.00 - $174,600.00/year | Dec 14 |
 | Marathon Health | [Family Nurse Practitioner - St. Louis, MO](https://nursingjobs.now/jobs/marathon-health/family-nurse-practitioner-st-louis-mo?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO | $0125,000 - $160,000/yr | Dec 11 |
 | Marathon Health | [PRN Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO | $52-$77/hr | Dec 11 |
-| North Kansas City Hospital | [Nurse Practitioner](https://nursingjobs.now/jobs/north-kansas-city-hospital/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Platte City and Kansas City, MO |  | Dec 10 |
-| Washington University in St. Louis | [Nurse Practitioner - Acute Critical Care Surgery](https://nursingjobs.now/jobs/washington-university-in-st-louis/nurse-practitioner-acute-critical-care-surgery?utm_source=github&utm_medium=np-jobs-list) | Town and Country, MO | $97,000.00 - $174,600.00/year | Dec 10 |
-| Washington University in St. Louis | [Nurse Practitioner - Pediatrics Adolescent Medicine](https://nursingjobs.now/jobs/washington-university-in-st-louis/nurse-practitioner-pediatrics-adolescent-medicine?utm_source=github&utm_medium=np-jobs-list) | Missouri | $97,000.00 - $174,600.00/year | Dec 9 |
-| University Health (Kansas City) | [Advanced Practice Registered Nurse (APRN) - Inpatient Behavioral Health - Full Time (8:00am - 4:30p) - Truman Medical Center](https://nursingjobs.now/jobs/university-health-kansas-city/advanced-practice-registered-nurse-aprn-inpatient-behavioral-health-full-time-8-00am-4?utm_source=github&utm_medium=np-jobs-list) | Missouri |  | Dec 8 |
+| Mercy | [Advanced Nurse practitioner - Genetic Testing - Mercy St. Louis Pratt Cancer Center](https://nursingjobs.now/jobs/mercy/advanced-nurse-practitioner-genetic-testing-mercy-st-louis-pratt-cancer-center?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO |  | Dec 10 |
 

@@ -1,18 +1,19 @@
 ---
 title: "Nurse Practitioner Jobs in Bismarck, ND (2027)"
-description: "5 open nurse practitioner jobs in Bismarck, North Dakota, with the pay each posting states. Updated every day."
+description: "6 open nurse practitioner jobs in Bismarck, North Dakota, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Bismarck, ND (2027)
 
-**5 open nurse practitioner jobs in Bismarck, ND, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 7 nurse practitioner jobs in the Bismarck, ND area](https://nursingjobs.now/occupations/nurse-practitioner/in/bismarck-nd?utm_source=github&utm_medium=np-jobs-list).
+**6 open nurse practitioner jobs in Bismarck, ND, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 8 nurse practitioner jobs in the Bismarck, ND area](https://nursingjobs.now/occupations/nurse-practitioner/in/bismarck-nd?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in North Dakota](../states/north-dakota.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=ND&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| MedSource Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 21 |
 | Sanford Health | [Nurse Practitioner, Psychiatry](https://nursingjobs.now/jobs/sanford-health/nurse-practitioner-psychiatry?utm_source=github&utm_medium=np-jobs-list) |  | Dec 7 |
 | Advantmed | [Field Nurse Practitioner - Burleigh County, North Dakota](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-burleigh-county-north-dakota?utm_source=github&utm_medium=np-jobs-list) |  | Nov 24 |
 | OneStaff Medical | [Travel Locum Tenens / Neonatology (NNP) - Bismarck, ND](https://nursingjobs.now/jobs/onestaff-medical/travel-locum-tenens-neonatology-nnp-bismarck-nd?utm_source=github&utm_medium=np-jobs-list) | $4963.05/wk | Oct 23 |

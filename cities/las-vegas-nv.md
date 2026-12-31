@@ -1,21 +1,24 @@
 ---
 title: "Nurse Practitioner Jobs in Las Vegas, NV (2027)"
-description: "10 open nurse practitioner jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
+description: "13 open nurse practitioner jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Las Vegas, NV (2027)
 
-**10 open nurse practitioner jobs in Las Vegas, NV, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 11 nurse practitioner jobs in the Las Vegas, NV area](https://nursingjobs.now/occupations/nurse-practitioner/in/las-vegas-nv?utm_source=github&utm_medium=np-jobs-list).
+**13 open nurse practitioner jobs in Las Vegas, NV, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 14 nurse practitioner jobs in the Las Vegas, NV area](https://nursingjobs.now/occupations/nurse-practitioner/in/las-vegas-nv?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Nevada](../states/nevada.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NV&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Marathon Health | [Nurse Practitioner - Las Vegas, NV](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-las-vegas-nv?utm_source=github&utm_medium=np-jobs-list) | $130,000 - $160,000/yr | Dec 30 |
+| Mosaic Health | [Primary Care Nurse Practitioner / CareMore / Las Vegas, NV](https://nursingjobs.now/jobs/mosaic-health/primary-care-nurse-practitioner-caremore-las-vegas-nv?utm_source=github&utm_medium=np-jobs-list) | $108,466 - $162,698/year | Dec 30 |
+| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 30 |
 | ArchWell Health | [Physicians - Nurse Practitioner](https://nursingjobs.now/jobs/archwell-health/physicians-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 28 |
-| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 23 |
 | Chapters Health System | [Nurse Practitioner, Evenings, Nights and Weekends Per Diem](https://nursingjobs.now/jobs/chapters-health-system/nurse-practitioner-evenings-nights-and-weekends-per-diem?utm_source=github&utm_medium=np-jobs-list) |  | Dec 21 |
+| MedSource Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 21 |
 | Universal Health Services | [Exciting Nurse Practitioner Opportunity Las Vegas - Join Our CVT Practice!](https://nursingjobs.now/jobs/universal-health-services/exciting-nurse-practitioner-opportunity-las-vegas-join-our-cvt-practice?utm_source=github&utm_medium=np-jobs-list) |  | Dec 17 |
 | Marathon Health | [PRN Family Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | $55-$90/hr | Dec 15 |
 | Keck Medicine of USC | [Nurse Practitioner, RN - LV Nellis Family Medicine Clinic - Full Time 10 Hour Rotating Shift (Exempt) (Non-Union)](https://nursingjobs.now/jobs/keck-medicine-of-usc/nurse-practitioner-rn-lv-nellis-family-medicine-clinic-full-time-10-hour-rotating-shift?utm_source=github&utm_medium=np-jobs-list) | $99,507.00 - $164,559.00/year | Dec 10 |

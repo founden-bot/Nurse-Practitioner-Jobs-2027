@@ -1,43 +1,47 @@
 ---
 title: "Nurse Practitioner Jobs in New Mexico (2027)"
-description: "85 open nurse practitioner jobs in New Mexico, at UNM Health, Ardent Health, CorrHealth and others, with the pay each posting states. Updated every day."
+description: "89 open nurse practitioner jobs in New Mexico, at Thriveworks, La Clinica de Familia, UNM Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New Mexico (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New nurse practitioner jobs in New Mexico by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NM&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Albuquerque](../cities/albuquerque-nm.md) (17)
+By city: [Albuquerque](../cities/albuquerque-nm.md) (16)
 
-Every open job by city area, with pay and employers: [Albuquerque, NM](https://nursingjobs.now/occupations/nurse-practitioner/in/albuquerque-nm?utm_source=github&utm_medium=np-jobs-list) (36), [Santa Fe, NM](https://nursingjobs.now/occupations/nurse-practitioner/in/santa-fe-nm?utm_source=github&utm_medium=np-jobs-list) (14), [Las Cruces, NM](https://nursingjobs.now/occupations/nurse-practitioner/in/las-cruces-nm?utm_source=github&utm_medium=np-jobs-list) (8).
+Every open job by city area, with pay and employers: [Albuquerque, NM](https://nursingjobs.now/occupations/nurse-practitioner/in/albuquerque-nm?utm_source=github&utm_medium=np-jobs-list) (38), [Santa Fe, NM](https://nursingjobs.now/occupations/nurse-practitioner/in/santa-fe-nm?utm_source=github&utm_medium=np-jobs-list) (14), [Las Cruces, NM](https://nursingjobs.now/occupations/nurse-practitioner/in/las-cruces-nm?utm_source=github&utm_medium=np-jobs-list) (8).
 
-**85 open in New Mexico. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $81.25 and $122.50, with $106.25 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-mexico?utm_source=github&utm_medium=np-jobs-list).
+**89 open in New Mexico. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $75.00 and $122.50, with $100.00 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-mexico?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| MedSource Consultants | [Gastroenterology Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/gastroenterology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Los Alamos, NM |  | Dec 29 |
 | Prairie Band, LLC & Subsidiaries | [Family Nurse Practitioner](https://nursingjobs.now/jobs/prairie-band-llc-and-subsidiaries/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Taos, NM |  | Dec 9 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Job Opportunity in New Mexico - Albuquerque, NM](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-opportunity-in-new-mexico?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $105 - $120/hour | Nov 25 |
 | Weatherby Healthcare | [Locums NP - Neurosurgery Job in New Mexico - Albuquerque, NM](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neurosurgery-job-in-new-mexico-albuquerque-nm?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $85 - $115/hour | Jul 21 |
+| Addus HomeCare | [Nurse Practitioner Full Time](https://nursingjobs.now/jobs/addus-homecare/nurse-practitioner-full-time?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM |  | Dec 31 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Rio Rancho, Albuquerque and 1 more, NM |  | Dec 30 |
+| Albuquerque Health Care for the Homeless | [Nurse Practitioner - Part time](https://nursingjobs.now/jobs/albuquerque-health-care-for-the-homeless/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $53.7-$65.18/hr | Dec 30 |
+| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Rio Rancho, NM |  | Dec 30 |
+| Thriveworks | [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | New Mexico | $61,000-$123,000/yr | Dec 30 |
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $78,331-$224,952/yr | Dec 29 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | New Mexico |  | Dec 28 |
 | Proactive MD | [Family Nurse Practitioner](https://nursingjobs.now/jobs/proactive-md/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Artesia, NM | $65-$75/hr | Dec 28 |
 | Proactive MD | [Part Time Family Nurse Practitioner](https://nursingjobs.now/jobs/proactive-md/part-time-family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Artesia, NM | $65-$75/hr | Dec 28 |
 | Addus HomeCare | [Nurse Practitioner- PRN](https://nursingjobs.now/jobs/addus-homecare/nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Las Cruces and Las Vegas, NM |  | Dec 24 |
 | CHRISTUS Health | [Nurse Practitioner - Outpatient Pediatrics - Santa Fe, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-outpatient-pediatrics-santa-fe-nm?utm_source=github&utm_medium=np-jobs-list) | Santa Fe, NM |  | Dec 23 |
-| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Rio Rancho, Albuquerque and 1 more, NM |  | Dec 23 |
-| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Rio Rancho, NM |  | Dec 23 |
 | CVS Health | [Part-Time Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/part-time-nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $87,035.00 - $187,460.00/year | Dec 18 |
-| Thriveworks | [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | New Mexico | $61,000-$123,000/yr | Dec 18 |
-| Thriveworks | [Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | New Mexico |  | Dec 18 |
 | Now Optics | [Certified Nurse Practitioner](https://nursingjobs.now/jobs/now-optics/certified-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Clovis, Hobbs and 1 more, NM |  | Dec 17 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Bloomfield, Clovis and 1 more, NM | $75-$100/hr | Dec 17 |
 | La Clinica de Familia | [Certified Nurse Practitioner - Pediatrics (24-03)](https://nursingjobs.now/jobs/la-clinica-de-familia/certified-nurse-practitioner-pediatrics-24-03?utm_source=github&utm_medium=np-jobs-list) | Chaparral, NM |  | Dec 17 |
 | Life Scan Wellness Centers | [Nurse Practitioner](https://nursingjobs.now/jobs/life-scan-wellness-centers/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Santa Fe, NM |  | Dec 17 |
 | Thriveworks | [Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $130,000-$212,000/yr | Dec 17 |
+| Thriveworks | [Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | New Mexico |  | Dec 17 |
+| MedSource Consultants | [Advanced Practice (NP)](https://nursingjobs.now/jobs/medsource-consultants/advanced-practice-np?utm_source=github&utm_medium=np-jobs-list) | Deming, NM |  | Dec 16 |
 | La Clinica de Familia | [Certified Nurse Practitioner - Pediatrics (29-03)](https://nursingjobs.now/jobs/la-clinica-de-familia/certified-nurse-practitioner-pediatrics-29-03?utm_source=github&utm_medium=np-jobs-list) | Las Cruces, NM |  | Dec 16 |
 | MedElite Group | [Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/medelite-group/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Roswell, NM | $90,000-$200,000/yr | Dec 14 |
 | Summit BHC | [Advanced Reg. Nurse Practitioner](https://nursingjobs.now/jobs/summit-bhc/advanced-reg-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Santa Teresa, NM |  | Dec 10 |
@@ -56,8 +60,4 @@ Every open job by city area, with pay and employers: [Albuquerque, NM](https://n
 | CorrHealth | [PT Nurse Practitioner - Medical - in Roswell - Artesia, NM](https://nursingjobs.now/jobs/corrhealth/pt-nurse-practitioner-medical-in-roswell-artesia-nm?utm_source=github&utm_medium=np-jobs-list) | Artesia, NM | $120-$125/hr | Nov 2 |
 | CorrHealth | [PT Nurse Practitioner - Medical - in Roswell - Carlsbad, NM](https://nursingjobs.now/jobs/corrhealth/pt-nurse-practitioner-medical-in-roswell-carlsbad-nm?utm_source=github&utm_medium=np-jobs-list) | Carlsbad, NM | $120-$125/hr | Nov 2 |
 | CorrHealth | [PT Nurse Practitioner - Medical - in Roswell - Portales, NM](https://nursingjobs.now/jobs/corrhealth/pt-nurse-practitioner-medical-in-roswell-portales-nm?utm_source=github&utm_medium=np-jobs-list) | Portales, NM | $120-$125/hr | Nov 2 |
-| Jet Health | [Nurse Practitioner - Palliative Care](https://nursingjobs.now/jobs/jet-health/nurse-practitioner-palliative-care?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $125-$150/hr | Oct 27 |
-| CHRISTUS Health | [Nurse Practitioner - General Surgery - Alamogordo, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-general-surgery-alamogordo-nm?utm_source=github&utm_medium=np-jobs-list) | Alamogordo, NM |  | Oct 20 |
-| Ardent Health | [Lovelace Medical Group is looking for a full-time Urology NP (or PA) in Albuquerque, NM](https://nursingjobs.now/jobs/ardent-health/lovelace-medical-group-is-looking-for-a-full-time-urology-np-or-pa-in-albuquerque-nm?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM |  | Oct 14 |
-| Ardent Health | [Lovelace Medical Group is looking for a full-time Urology PA (or NP) in Albuquerque, NM](https://nursingjobs.now/jobs/ardent-health/lovelace-medical-group-is-looking-for-a-full-time-urology-pa-or-np-in-albuquerque-nm?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM |  | Oct 14 |
 

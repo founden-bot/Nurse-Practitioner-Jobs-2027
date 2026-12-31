@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in South Dakota (2027)"
-description: "11 open nurse practitioner jobs in South Dakota, at Avera Health, Sanford Health, Talkiatry and others, with the pay each posting states. Updated every day."
+description: "11 open nurse practitioner jobs in South Dakota, at Avera Health, Sanford Health, DOCS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in South Dakota (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New nurse practitioner jobs in South Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=SD&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,11 +15,10 @@ By city: [Sioux Falls](../cities/sioux-falls-sd.md) (7)
 
 Every open job by city area, with pay and employers: [Sioux Falls, SD](https://nursingjobs.now/occupations/nurse-practitioner/in/sioux-falls-sd?utm_source=github&utm_medium=np-jobs-list) (8).
 
-**11 open in South Dakota. Updated Dec 30, 2026.** The 10 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/south-dakota?utm_source=github&utm_medium=np-jobs-list).
+**11 open in South Dakota. Updated Dec 31, 2026.** The 9 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/south-dakota?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Avera Health | [Nurse Practitioner - Avera Hospice](https://nursingjobs.now/jobs/avera-health/nurse-practitioner-avera-hospice?utm_source=github&utm_medium=np-jobs-list) | Mitchell, SD |  | Dec 8 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiology Position in South Dakota - Sioux Falls, SD](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiology-position-in-south-dakota-sioux-falls-sd?utm_source=github&utm_medium=np-jobs-list) | Sioux Falls, SD | $100 - $120/hour | Dec 7 |
 | Avera Health | [Nurse Practitioner / Avera at Home](https://nursingjobs.now/jobs/avera-health/nurse-practitioner-avera-at-home?utm_source=github&utm_medium=np-jobs-list) | Pierre, SD |  | Dec 16 |
 | Avera Health | [Nurse Practitioner / Neonatal / FT](https://nursingjobs.now/jobs/avera-health/nurse-practitioner-neonatal-ft?utm_source=github&utm_medium=np-jobs-list) | Sioux Falls, SD |  | Dec 16 |

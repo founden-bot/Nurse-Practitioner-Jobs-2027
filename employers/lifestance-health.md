@@ -5,18 +5,18 @@ description: "Open nurse practitioner jobs at LifeStance Health, with the pay ea
 
 # LifeStance Health: nurse practitioner jobs (2027)
 
-**10 open nurse practitioner jobs at LifeStance Health, from its own job site. Updated Dec 30, 2026.** [LifeStance Health on NursingJobs.Now](https://nursingjobs.now/employers/lifestance-health?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**10 open nurse practitioner jobs at LifeStance Health, from its own job site. Updated Dec 31, 2026.** [LifeStance Health on NursingJobs.Now](https://nursingjobs.now/employers/lifestance-health?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All nurse practitioner jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Psychiatric Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | San Diego, Marina del Rey and 12 more, CA |  | Dec 30 |
 | [Psychiatric Mental Health Nurse Practitioner- Outpatient](https://nursingjobs.now/jobs/lifestance-health/psychiatric-mental-health-nurse-practitioner-outpatient?utm_source=github&utm_medium=np-jobs-list) | Draper and Lehi, UT | $169,000-$251,000/yr | Dec 29 |
 | [Psychiatric Mental Health Nurse Practitioner](https://nursingjobs.now/jobs/lifestance-health/psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Oceanside, San Marcos and 1 more, CA |  | Dec 23 |
 | [Psychiatric Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Santa Barbara, Goleta and 1 more, CA |  | Dec 23 |
-| [Psychiatric Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | San Diego, Marina del Rey and 12 more, CA |  | Dec 22 |
 | [PMHNP Nurse Practitioner](https://nursingjobs.now/jobs/lifestance-health/pmhnp-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Crystal Lake, Bloomington and 14 more, IL | $120000-148000 per year | Dec 21 |
 | [Psychiatric Mental Health Nurse Practitioner with experience - Outpatient](https://nursingjobs.now/jobs/lifestance-health/psychiatric-mental-health-nurse-practitioner-with-experience-outpatient?utm_source=github&utm_medium=np-jobs-list) | Pleasant Grove and Salt Lake City, UT | $196000-251000 per year | Dec 17 |
 | [Psychiatric Nurse Practitioner (PMHNP) - Outpatient](https://nursingjobs.now/jobs/lifestance-health/psychiatric-nurse-practitioner-pmhnp-outpatient?utm_source=github&utm_medium=np-jobs-list) | Edmond and Tulsa, OK | $155,000 - $205,000/year | Dec 15 |

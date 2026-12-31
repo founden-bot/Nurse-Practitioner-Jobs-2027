@@ -5,9 +5,9 @@ description: "21 open nurse practitioner jobs in Washington, District of Columbi
 
 # Nurse Practitioner Jobs in Washington, DC (2027)
 
-**21 open nurse practitioner jobs in Washington, DC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 82 nurse practitioner jobs in the Washington, DC area](https://nursingjobs.now/occupations/nurse-practitioner/in/washington-dc?utm_source=github&utm_medium=np-jobs-list).
+**21 open nurse practitioner jobs in Washington, DC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 81 nurse practitioner jobs in the Washington, DC area](https://nursingjobs.now/occupations/nurse-practitioner/in/washington-dc?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in District of Columbia](../states/district-of-columbia.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=DC&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
@@ -18,7 +18,7 @@ description: "21 open nurse practitioner jobs in Washington, District of Columbi
 | Healing Partners | [Nurse Practitioner](https://nursingjobs.now/jobs/healing-partners/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | $100,000-$150,000/yr | Dec 23 |
 | Johns Hopkins Medicine | [Nurse Practitioner I - PRN - OCC HEALTH - Washington, DC](https://nursingjobs.now/jobs/johns-hopkins-medicine/nurse-practitioner-i-prn-occ-health-washington-dc?utm_source=github&utm_medium=np-jobs-list) |  | Dec 22 |
 | Sound Physicians | [Hospitalist Acute Care Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/hospitalist-acute-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 18 |
-| Thriveworks | [Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) |  | Dec 18 |
+| Thriveworks | [Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) |  | Dec 17 |
 | Unity Health Care | [Nurse Practitioner-DOC-Fulltime](https://nursingjobs.now/jobs/unity-health-care/nurse-practitioner-doc-fulltime?utm_source=github&utm_medium=np-jobs-list) | $132000/yr | Dec 17 |
 | Universal Health Services | [Certified PMHNP / No mandatory Call Requirements / Washington, DC](https://nursingjobs.now/jobs/universal-health-services/certified-pmhnp-no-mandatory-call-requirements-washington-dc?utm_source=github&utm_medium=np-jobs-list) | $155,000 - $175,000/year | Dec 17 |
 | Universal Health Services | [Full-Time Experienced Outpatient Family Nurse Practitioner – Design Your Schedule: 3x12s, 4x10s, or 8-5! / Washington, D.C](https://nursingjobs.now/jobs/universal-health-services/full-time-experienced-outpatient-family-nurse-practitioner-design-your-schedule-3x12s?utm_source=github&utm_medium=np-jobs-list) |  | Dec 17 |

@@ -5,15 +5,19 @@ description: "Open nurse practitioner jobs at Cross Country Healthcare, with the
 
 # Cross Country Healthcare: nurse practitioner jobs (2027)
 
-**31 open nurse practitioner jobs at Cross Country Healthcare, from its own job site. Updated Dec 30, 2026.** [Cross Country Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**34 open nurse practitioner jobs at Cross Country Healthcare, from its own job site. Updated Dec 31, 2026.** [Cross Country Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All nurse practitioner jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Locum Tenens Nurse Practitioner - Neonatal - Spartanburg, SC](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-neonatal-spartanburg-sc?utm_source=github&utm_medium=np-jobs-list) | Spartanburg, SC |  | Dec 30 |
+| [Locum Tenens Nurse Practitioner - Urgent Care - Indianapolis, IN](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-urgent-care-indianapolis-in?utm_source=github&utm_medium=np-jobs-list) | Indianapolis, IN |  | Dec 30 |
 | [Locum Tenens Nurse Practitioner - Hospital Medicine - Tulsa, OK](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-tulsa-ok?utm_source=github&utm_medium=np-jobs-list) | Tulsa, OK |  | Dec 28 |
+| [Locum Tenens Nurse Practitioner - Emergency Medicine - Macon, GA](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-emergency-medicine-macon-ga?utm_source=github&utm_medium=np-jobs-list) | Macon, GA |  | Dec 23 |
+| [Locum Tenens Nurse Practitioner - Emergency Medicine - Newnan, GA](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-emergency-medicine-newnan-ga?utm_source=github&utm_medium=np-jobs-list) | Newnan, GA |  | Dec 23 |
 | [Locum Tenens Nurse Practitioner - Hospital Medicine - Cadillac, MI](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-cadillac-mi?utm_source=github&utm_medium=np-jobs-list) | Cadillac, MI |  | Dec 23 |
 | [Locum Tenens Nurse Practitioner - Emergency Medicine - La Grande, OR](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-emergency-medicine-la-grande-or?utm_source=github&utm_medium=np-jobs-list) | La Grande, OR |  | Dec 22 |
 | [Locum Tenens Nurse Practitioner - Emergency Medicine - Lafayette, LA](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-emergency-medicine-lafayette-la?utm_source=github&utm_medium=np-jobs-list) | Lafayette, LA |  | Dec 22 |
@@ -42,5 +46,4 @@ description: "Open nurse practitioner jobs at Cross Country Healthcare, with the
 | [Locum Tenens Nurse Practitioner - Hospital Medicine - Denver, CO](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-denver-co?utm_source=github&utm_medium=np-jobs-list) | Denver, CO | $90.00-$95.00 per hour | Nov 3 |
 | [Locum Tenens Nurse Practitioner - Neurology - Duluth, MN](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-neurology-duluth-mn?utm_source=github&utm_medium=np-jobs-list) | Duluth, MN | $130/Hr | Oct 29 |
 | [Locum Tenens Nurse Practitioner - Gastroenterology - Lewiston, ME](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-gastroenterology-lewiston-me?utm_source=github&utm_medium=np-jobs-list) | Lewiston, ME | $115-$125/hr | Oct 28 |
-| [Locum Tenens Nurse Practitioner - Urgent Care - Laurens, SC](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-urgent-care-laurens-sc?utm_source=github&utm_medium=np-jobs-list) | Laurens, SC | $85/hr | Oct 16 |
 | [Locum Tenens Nurse Practitioner - Urgent Care - Hudson, NH](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-urgent-care-hudson-nh?utm_source=github&utm_medium=np-jobs-list) | Hudson, NH |  | Oct 1 |
