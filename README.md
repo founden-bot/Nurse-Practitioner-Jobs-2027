@@ -12,6 +12,21 @@ What a nurse practitioner may do without a doctor's agreement differs from state
 
 Jump to: [by state](#by-state), [by city](#by-city), [by specialty](#by-specialty), [by employer](#by-employer), [jobs](#jobs)
 
+**Additional openings checked Dec 31, 2026.**
+
+## Remote clinical AI projects
+
+Open to US applicants. Check each listing for required experience, state restrictions and hours.
+
+- [Nurse Practitioner Expert](https://nursingjobs.now/jobs/afterquery/nurse-practitioner-expert?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=np-jobs-list) · AfterQuery · $80–$125/hr
+- [Nurse Practitioner/Physician Assistant](https://nursingjobs.now/jobs/micro1/nurse-practitioner-physician-assistant?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=np-jobs-list) · micro1 · $50–$75/hr
+- [Nurse Practitioner](https://nursingjobs.now/jobs/turing/nurse-practitioner?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=np-jobs-list) · Turing · Rate not listed
+- [Nurse Practitioner / Physician Assistant](https://nursingjobs.now/jobs/appliedwork/nurse-practitioner-physician-assistant?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=np-jobs-list) · Applied Work · Rate not listed
+- [Nurse Practitioner](https://nursingjobs.now/jobs/ixo/nurse-practitioner?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=np-jobs-list) · IXO · $84–$132/hr
+- [Nurse Practitioner](https://nursingjobs.now/jobs/superannotate/nurse-practitioner?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=np-jobs-list) · SuperAnnotate (SME) · up to $90/hr
+
+[Compare the posted rates and estimate income for your hours](https://nursingjobs.now/remote-clinical-ai-jobs?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=np-jobs-list)
+
 ## By state
 
 Pay is the middle half of the hourly pay in the state's postings: a quarter pay less, a quarter pay more. A state without a figure has too few postings that say what they pay.
