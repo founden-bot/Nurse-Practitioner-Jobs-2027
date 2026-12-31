@@ -1,36 +1,38 @@
 ---
 title: "Nurse Practitioner Jobs in Mississippi (2027)"
-description: "61 open nurse practitioner jobs in Mississippi, at Baptist Memorial Health Care, UnitedHealth Group, Singing River Health System and others, with the pay each posting states. Updated every day."
+description: "66 open nurse practitioner jobs in Mississippi, at Singing River Health System, UnitedHealth Group, University of Mississippi Medical Center and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Mississippi (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Mississippi by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=MS&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Jackson](../cities/jackson-ms.md) (7)
+By city: [Jackson](../cities/jackson-ms.md) (6)
 
-Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (36), [Jackson, MS](https://nursingjobs.now/occupations/nurse-practitioner/in/jackson-ms?utm_source=github&utm_medium=np-jobs-list) (16), [Gulfport, MS](https://nursingjobs.now/occupations/nurse-practitioner/in/gulfport-ms?utm_source=github&utm_medium=np-jobs-list) (12).
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (37), [Jackson, MS](https://nursingjobs.now/occupations/nurse-practitioner/in/jackson-ms?utm_source=github&utm_medium=np-jobs-list) (17), [Gulfport, MS](https://nursingjobs.now/occupations/nurse-practitioner/in/gulfport-ms?utm_source=github&utm_medium=np-jobs-list) (13).
 
-**61 open in Mississippi. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $65.50 and $75.00, with $67.50 in the middle. The 39 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/mississippi?utm_source=github&utm_medium=np-jobs-list).
+**66 open in Mississippi. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $65.50 and $75.00, with $67.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/mississippi?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Baptist Memorial Health Care | [RN-Nurse Practitioner- BMG Oxford Endocrine Clinic](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner-bmg-oxford-endocrine-clinic?utm_source=github&utm_medium=np-jobs-list) | Oxford, MS |  | Oct 28 |
+| UnitedHealth Group | [House Calls: Nurse Practitioner - Panola, Tallahatchie, and Yalobusha Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-panola-tallahatchie-and-yalobusha-counties-ms?utm_source=github&utm_medium=np-jobs-list) | Batesville, MS |  | Dec 29 |
+| UnitedHealth Group | [HouseCalls: Part Time: Nurse Practitioner - Harrison and Jackson Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/housecalls-part-time-nurse-practitioner-harrison-and-jackson-counties-ms?utm_source=github&utm_medium=np-jobs-list) | Biloxi, MS |  | Dec 29 |
 | UnitedHealth Group | [House Calls: Nurse Practitioner- Grenada, Carroll, LeFlore and Montgomery Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-grenada-carroll-leflore-and-montgomery-counties-ms?utm_source=github&utm_medium=np-jobs-list) | Grenada, MS |  | Dec 28 |
-| UnitedHealth Group | [House Calls: Nurse Practitioner - Hinds and Warren Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-hinds-and-warren-counties-ms?utm_source=github&utm_medium=np-jobs-list) | Jackson, MS |  | Dec 28 |
-| UnitedHealth Group | [House Calls: Nurse Practitioner- Lauderdale, Neshoba and Newton Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-lauderdale-neshoba-and-newton-counties-ms?utm_source=github&utm_medium=np-jobs-list) | Meridian, MS |  | Dec 28 |
 | University of Mississippi Medical Center | [Nurse Practitioner - Radiation Oncology](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/nurse-practitioner-radiation-oncology?utm_source=github&utm_medium=np-jobs-list) | Jackson, MS |  | Dec 28 |
 | University of Mississippi Medical Center | [PRN - Nurse Practitioner - Pediatric Critical Care - Department of Pediatrics](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/prn-nurse-practitioner-pediatric-critical-care-department-of-pediatrics?utm_source=github&utm_medium=np-jobs-list) | Jackson, MS |  | Dec 28 |
 | Memorial Health System (Gulfport) | [Nurse Practitioner - Cardiology Physicians - FT](https://nursingjobs.now/jobs/memorial-health-system-gulfport/nurse-practitioner-cardiology-physicians-ft?utm_source=github&utm_medium=np-jobs-list) | Gulfport, MS |  | Dec 24 |
+| Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Hospital Medicine - Meridian, MS](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-meridian-ms?utm_source=github&utm_medium=np-jobs-list) | Meridian, MS |  | Dec 22 |
+| Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Hospital Medicine - Southaven, MS](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-southaven-ms?utm_source=github&utm_medium=np-jobs-list) | Southaven, MS |  | Dec 22 |
 | South Central Regional Medical Center | [Nurse Practitioner-SCC Pulmonology](https://nursingjobs.now/jobs/south-central-regional-medical-center/nurse-practitioner-scc-pulmonology?utm_source=github&utm_medium=np-jobs-list) | Laurel, MS |  | Dec 22 |
 | Valor Healthcare | [Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/valor-healthcare/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | McComb, MS |  | Dec 20 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | McComb, MS | $75-$100/hr | Dec 17 |
 | Carpenter Health Network | [Nurse Practitioner (NP)](https://nursingjobs.now/jobs/carpenter-health-network/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Mississippi |  | Dec 17 |
 | Fast Pace Health | [Family Nurse Practitioner](https://nursingjobs.now/jobs/fast-pace-health/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Meridian and Clarksdale, MS |  | Dec 16 |
+| The Specialty Alliance | [Nurse Practitioner, Flowood, MS](https://nursingjobs.now/jobs/the-specialty-alliance/nurse-practitioner-flowood-ms?utm_source=github&utm_medium=np-jobs-list) | Flowood, MS |  | Dec 15 |
 | VitalCore Health Strategies | [Nurse Practitioner](https://nursingjobs.now/jobs/vitalcore-health-strategies/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | North Woodville, MS |  | Dec 14 |
 | VitalCaring | [Palliative Nurse Practitioner - PRN](https://nursingjobs.now/jobs/vitalcaring/palliative-nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Flowood, MS |  | Dec 10 |
 | Compassus | [Hospice Nurse Practitioner - PPV](https://nursingjobs.now/jobs/compassus/hospice-nurse-practitioner-ppv?utm_source=github&utm_medium=np-jobs-list) | Flowood, MS |  | Dec 10 |
@@ -57,5 +59,4 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Forrest General Hospital | [Nurse Pract](https://nursingjobs.now/jobs/forrest-general-hospital/nurse-pract?utm_source=github&utm_medium=np-jobs-list) | Hattiesburg, MS |  | Jul 30 |
 | Marathon Health | [PRN Nurse Practitioner - Tupelo, MS](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner-tupelo-ms?utm_source=github&utm_medium=np-jobs-list) | Tupelo, MS | $60.00-75.00/hr | May 26 |
 | DOCS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/docs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Grenada, Hattiesburg and 1 more, MS |  | Apr 28 |
-| Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Mississippi](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-mississippi?utm_source=github&utm_medium=np-jobs-list) | Gulfport, MS | $180K - $215K | Mar 20 |
 

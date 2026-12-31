@@ -5,9 +5,9 @@ description: "Open nurse practitioner jobs at Advantmed, with the pay each posti
 
 # Advantmed: nurse practitioner jobs (2027)
 
-**17 open nurse practitioner jobs at Advantmed, from its own job site. Updated Dec 29, 2026.** [Advantmed on NursingJobs.Now](https://nursingjobs.now/employers/advantmed?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**17 open nurse practitioner jobs at Advantmed, from its own job site. Updated Dec 30, 2026.** [Advantmed on NursingJobs.Now](https://nursingjobs.now/employers/advantmed?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All nurse practitioner jobs](../README.md)
 

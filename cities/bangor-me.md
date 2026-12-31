@@ -5,9 +5,9 @@ description: "5 open nurse practitioner jobs in Bangor, Maine, with the pay each
 
 # Nurse Practitioner Jobs in Bangor, ME (2027)
 
-**5 open nurse practitioner jobs in Bangor, ME, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 10 nurse practitioner jobs in the Bangor, ME area](https://nursingjobs.now/occupations/nurse-practitioner/in/bangor-me?utm_source=github&utm_medium=np-jobs-list).
+**5 open nurse practitioner jobs in Bangor, ME, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 10 nurse practitioner jobs in the Bangor, ME area](https://nursingjobs.now/occupations/nurse-practitioner/in/bangor-me?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Maine](../states/maine.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=ME&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 

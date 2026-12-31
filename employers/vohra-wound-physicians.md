@@ -5,9 +5,9 @@ description: "Open nurse practitioner jobs at Vohra Wound Physicians, with the p
 
 # Vohra Wound Physicians: nurse practitioner jobs (2027)
 
-**28 open nurse practitioner jobs at Vohra Wound Physicians, from its own job site. Updated Dec 29, 2026.** [Vohra Wound Physicians on NursingJobs.Now](https://nursingjobs.now/employers/vohra-wound-physicians?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**28 open nurse practitioner jobs at Vohra Wound Physicians, from its own job site. Updated Dec 30, 2026.** [Vohra Wound Physicians on NursingJobs.Now](https://nursingjobs.now/employers/vohra-wound-physicians?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All nurse practitioner jobs](../README.md)
 
@@ -21,9 +21,9 @@ description: "Open nurse practitioner jobs at Vohra Wound Physicians, with the p
 | [Nurse Practitioner (NP) - Jefferson City, MO](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-jefferson-city-mo?utm_source=github&utm_medium=np-jobs-list) | Jefferson City, MO |  | Oct 7 |
 | [Nurse Practitioner (NP) - Chicago, IL](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-chicago-il?utm_source=github&utm_medium=np-jobs-list) | Chicago, IL |  | Oct 6 |
 | [Nurse Practitioner (NP) - Sleepy Eye, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-sleepy-eye-mn?utm_source=github&utm_medium=np-jobs-list) | Sleepy Eye, MN |  | Sep 25 |
-| [Nurse Practitioner (NP) - Jackson, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-jackson-mn?utm_source=github&utm_medium=np-jobs-list) | Jackson, MN |  | Aug 10 |
 | [Nurse Practitioner (NP) - Worthington, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-worthington-mn?utm_source=github&utm_medium=np-jobs-list) | Worthington, MN |  | Aug 10 |
 | [Nurse Practitioner (NP) - Wichita Falls, TX](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-wichita-falls-tx?utm_source=github&utm_medium=np-jobs-list) | Wichita Falls, TX |  | Jul 9 |
+| [Nurse Practitioner (NP) - Hartford, CT](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-hartford-ct?utm_source=github&utm_medium=np-jobs-list) | Hartford, CT |  | Jun 19 |
 | [Nurse Practitioner (NP) - Martinsburg, WV](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-martinsburg-wv?utm_source=github&utm_medium=np-jobs-list) | Martinsburg, WV |  | Mar 30 |
 | [Nurse Practitioner (NP) - Lubbock, TX](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-lubbock-tx?utm_source=github&utm_medium=np-jobs-list) | Lubbock, TX |  | Mar 17 |
 | [Nurse Practitioner (NP) - Midland, TX](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-midland-tx?utm_source=github&utm_medium=np-jobs-list) | Midland, TX |  | Mar 17 |
@@ -38,6 +38,6 @@ description: "Open nurse practitioner jobs at Vohra Wound Physicians, with the p
 | [Nurse Practitioner (NP) - Schulenburg, TX](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-schulenburg-tx?utm_source=github&utm_medium=np-jobs-list) | Schulenburg, TX |  | Sep 23, 2025 |
 | [Nurse Practitioner (NP) - Sterling, IL](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-sterling-il?utm_source=github&utm_medium=np-jobs-list) | Sterling, IL |  | Sep 23, 2025 |
 | [Nurse Practitioner (NP) - Utica,NY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-utica-ny?utm_source=github&utm_medium=np-jobs-list) | Utica, NY |  | Sep 23, 2025 |
-| [Nurse Practitioner (NP) - Hartford, CT](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-hartford-ct?utm_source=github&utm_medium=np-jobs-list) | Hartford, CT |  | Jun 19 |
+| [Nurse Practitioner (NP) - Jackson, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-jackson-mn?utm_source=github&utm_medium=np-jobs-list) | Jackson, MN |  | Aug 10 |
 | [Nurse Practitioner (NP) - Warwick, RI](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-warwick-ri?utm_source=github&utm_medium=np-jobs-list) | Warwick, RI |  | Apr 14 |
 | [Nurse Practitioner (NP) - Charleston,WV](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-charleston-wv?utm_source=github&utm_medium=np-jobs-list) | Charleston, WV |  | Sep 23, 2025 |

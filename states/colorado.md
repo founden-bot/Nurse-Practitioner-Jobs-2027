@@ -1,28 +1,29 @@
 ---
 title: "Nurse Practitioner Jobs in Colorado (2027)"
-description: "84 open nurse practitioner jobs in Colorado, at Marathon Health, CareMed, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
+description: "82 open nurse practitioner jobs in Colorado, at Allara Health, Marathon Health, CareMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Colorado (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Colorado by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=CO&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Denver](../cities/denver-co.md) (10)
 
-Every open job by city area, with pay and employers: [Denver, CO](https://nursingjobs.now/occupations/nurse-practitioner/in/denver-co?utm_source=github&utm_medium=np-jobs-list) (44), [Boulder, CO](https://nursingjobs.now/occupations/nurse-practitioner/in/boulder-co?utm_source=github&utm_medium=np-jobs-list) (10), [Colorado Springs, CO](https://nursingjobs.now/occupations/nurse-practitioner/in/colorado-springs-co?utm_source=github&utm_medium=np-jobs-list) (9), [Fort Collins, CO](https://nursingjobs.now/occupations/nurse-practitioner/in/fort-collins-co?utm_source=github&utm_medium=np-jobs-list) (8).
+Every open job by city area, with pay and employers: [Denver, CO](https://nursingjobs.now/occupations/nurse-practitioner/in/denver-co?utm_source=github&utm_medium=np-jobs-list) (43), [Boulder, CO](https://nursingjobs.now/occupations/nurse-practitioner/in/boulder-co?utm_source=github&utm_medium=np-jobs-list) (10), [Colorado Springs, CO](https://nursingjobs.now/occupations/nurse-practitioner/in/colorado-springs-co?utm_source=github&utm_medium=np-jobs-list) (9), [Fort Collins, CO](https://nursingjobs.now/occupations/nurse-practitioner/in/fort-collins-co?utm_source=github&utm_medium=np-jobs-list) (8).
 
-**84 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $64.88 and $73.13, with $68.17 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/colorado?utm_source=github&utm_medium=np-jobs-list).
+**82 open in Colorado. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $64.88 and $73.13, with $68.17 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/colorado?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locum Tenens NP - Gastroenterology Opportunity in Colorado - Greeley, CO](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-gastroenterology-opportunity-in-colorado-greeley-co?utm_source=github&utm_medium=np-jobs-list) | Greeley, CO |  | Dec 23 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiology Job Opportunity in Colorado - Glenwood Springs, CO](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiology-job-opportunity-in-colorado-glenwood-springs-co?utm_source=github&utm_medium=np-jobs-list) | Glenwood Springs, CO |  | Dec 18 |
+| CCRM Fertility | [Nurse Practitioner](https://nursingjobs.now/jobs/ccrm-fertility/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Denver, CO |  | Dec 29 |
+| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Denver, CO | $78,331-$224,952/yr | Dec 29 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Colorado |  | Dec 28 |
-| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Denver, CO | $78,331-$224,952/yr | Dec 28 |
 | Supplemental Health Care | [Travel Corrections Nurse Practitioner - Correctional Setting - Canon City, CO](https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-canon-city-co?utm_source=github&utm_medium=np-jobs-list) | Cañon City, CO | $3108-$3279/wk | Dec 26 |
 | Avenues Recovery | [Nurse Practitioner-FNP, PMHNP](https://nursingjobs.now/jobs/avenues-recovery/nurse-practitioner-fnp-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Fort Collins, CO | $125000-$155000/yr | Dec 24 |
 | Avenues Recovery | [Psychiatric Nurse Practitioner (PMHNP) – Addiction Medicine](https://nursingjobs.now/jobs/avenues-recovery/psychiatric-nurse-practitioner-pmhnp-addiction-medicine?utm_source=github&utm_medium=np-jobs-list) | Denver, CO | $130000-$155000/yr | Dec 24 |
@@ -38,13 +39,11 @@ Every open job by city area, with pay and employers: [Denver, CO](https://nursin
 | Marathon Health | [PRN Family Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Denver and Colorado Springs, CO | $55-$90/hr | Dec 15 |
 | Orthopedic Centers of Colorado | [Nurse Practitioner](https://nursingjobs.now/jobs/orthopedic-centers-of-colorado/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Colorado Springs, CO | $110000-$125000/yr | Dec 14 |
 | VitalCore Health Strategies | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/vitalcore-health-strategies/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Colorado Springs, CO |  | Dec 14 |
-| Supplemental Health Care | [Travel Corrections Nurse Practitioner - Correctional Setting - Buena Vista, CO](https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-buena-vista-co?utm_source=github&utm_medium=np-jobs-list) | Buena Vista, CO | $3108-$3279/wk | Dec 14 |
 | Allara Health | [1099 Telehealth Nurse Practitioner/ Evenings, Fridays, and/or Weekends](https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-evenings-fridays-and-or-weekends?utm_source=github&utm_medium=np-jobs-list) | Colorado |  | Dec 14 |
 | Allara Health | [1099 Telehealth Nurse Practitioner / Flexible Schedule](https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-flexible-schedule?utm_source=github&utm_medium=np-jobs-list) | Colorado |  | Dec 14 |
 | Allara Health | [Telehealth FNP: FT W2](https://nursingjobs.now/jobs/allara-health/telehealth-fnp-ft-w2?utm_source=github&utm_medium=np-jobs-list) | Colorado | $120,000 - $130,000,/year | Dec 14 |
 | BlueSky Telepsych | [Psychiatric Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/bluesky-telepsych/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Colorado Springs, Security-Widefield and 21 more, CO |  | Dec 12 |
 | Marathon Health | [PRN Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Broomfield and Arvada, CO | $52-$77/hr | Dec 11 |
-| CCRM Fertility | [Nurse Practitioner](https://nursingjobs.now/jobs/ccrm-fertility/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Denver, CO |  | Dec 10 |
 | CommonSpirit Health | [Nurse Practitioner Palliative Care](https://nursingjobs.now/jobs/commonspirit-health/nurse-practitioner-palliative-care?utm_source=github&utm_medium=np-jobs-list) | Centennial, CO | $49.78-$82.14/hr | Dec 10 |
 | Denver Health | [Neonatal Nurse Practitioner](https://nursingjobs.now/jobs/denver-health/neonatal-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Denver, CO | $145,900.00 - $170,000.00 / yr | Dec 10 |
 | AdventHealth | [PRN OBGYN WHNP- Littleton, CO](https://nursingjobs.now/jobs/adventhealth/prn-obgyn-whnp-littleton-co?utm_source=github&utm_medium=np-jobs-list) | Littleton, CO | $71.75 Hourly | Dec 8 |
@@ -55,8 +54,9 @@ Every open job by city area, with pay and employers: [Denver, CO](https://nursin
 | Relief Mental Health | [Behavioral Health PMHNP](https://nursingjobs.now/jobs/relief-mental-health/behavioral-health-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Denver, CO | $57.69-$75/hr | Nov 23 |
 | Relief Mental Health | [Psychiatric Mental Health Nurse Practitioner](https://nursingjobs.now/jobs/relief-mental-health/psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Denver, CO |  | Nov 23 |
 | University of Colorado | [Family Nurse Practitioner](https://nursingjobs.now/jobs/university-of-colorado/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Aurora, CO | $90,414 - $101,716/year | Nov 20 |
-| AdventHealth | [WHNP - Aurora Highlands Women's Health - Aurora, CO](https://nursingjobs.now/jobs/adventhealth/whnp-aurora-highlands-women-s-health-aurora-co?utm_source=github&utm_medium=np-jobs-list) | Aurora, CO |  | Nov 5 |
 | American Family Care | [Nurse Practitioner](https://nursingjobs.now/jobs/american-family-care/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Centennial, CO |  | Nov 4 |
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Hospital Medicine - Denver, CO](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-denver-co?utm_source=github&utm_medium=np-jobs-list) | Denver, CO | $90.00-$95.00 per hour | Nov 3 |
 | Boulder Community Hospital | [Nurse Practitioner Urgent Care](https://nursingjobs.now/jobs/boulder-community-hospital/nurse-practitioner-urgent-care?utm_source=github&utm_medium=np-jobs-list) | Boulder, CO | $49.98 - $74.97/hour | Oct 20 |
+| ARC Health Partners | [High Earning Potential / PMHNP / Remote and/or Onsite Opportunities – Colorado](https://nursingjobs.now/jobs/arc-health-partners/high-earning-potential-pmhnp-remote-and-or-onsite-opportunities-colorado?utm_source=github&utm_medium=np-jobs-list) | Colorado |  | Sep 30 |
+| American Family Care | [NP, FNP](https://nursingjobs.now/jobs/american-family-care/np-fnp?utm_source=github&utm_medium=np-jobs-list) | Castle Rock, CO | $55-$70/hr | Sep 23 |
 

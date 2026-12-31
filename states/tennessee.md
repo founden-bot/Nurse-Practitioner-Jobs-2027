@@ -1,31 +1,30 @@
 ---
 title: "Nurse Practitioner Jobs in Tennessee (2027)"
-description: "112 open nurse practitioner jobs in Tennessee, at Segue Health, Erlanger Health, Marathon Health and others, with the pay each posting states. Updated every day."
+description: "112 open nurse practitioner jobs in Tennessee, at Marathon Health, Erlanger Health, Segue Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Tennessee (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Tennessee by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=TN&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Memphis](../cities/memphis-tn.md) (9), [Chattanooga](../cities/chattanooga-tn.md) (5)
+By city: [Memphis](../cities/memphis-tn.md) (8), [Chattanooga](../cities/chattanooga-tn.md) (5)
 
-Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (36), [Nashville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/nashville-tn?utm_source=github&utm_medium=np-jobs-list) (28), [Knoxville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/knoxville-tn?utm_source=github&utm_medium=np-jobs-list) (13), [Clarksville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/clarksville-tn?utm_source=github&utm_medium=np-jobs-list) (9), [Chattanooga, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/chattanooga-tn?utm_source=github&utm_medium=np-jobs-list) (8), [Jackson, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/jackson-tn?utm_source=github&utm_medium=np-jobs-list) (8).
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (37), [Nashville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/nashville-tn?utm_source=github&utm_medium=np-jobs-list) (28), [Knoxville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/knoxville-tn?utm_source=github&utm_medium=np-jobs-list) (13), [Clarksville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/clarksville-tn?utm_source=github&utm_medium=np-jobs-list) (9), [Chattanooga, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/chattanooga-tn?utm_source=github&utm_medium=np-jobs-list) (8), [Jackson, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/jackson-tn?utm_source=github&utm_medium=np-jobs-list) (7).
 
-**112 open in Tennessee. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $61.14 and $80.00, with $71.50 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/tennessee?utm_source=github&utm_medium=np-jobs-list).
+**112 open in Tennessee. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $57.70 and $80.00, with $71.50 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/tennessee?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locums NP - Obstetrics - Gynecology Position in Tennessee - Knoxville, TN](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-obstetrics-gynecology-position-in-tennessee-knoxville-tn?utm_source=github&utm_medium=np-jobs-list) | Knoxville, TN |  | Dec 2 |
-| Baptist Memorial Health Care | [RN-Nurse Practitioner Stroke](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner-stroke?utm_source=github&utm_medium=np-jobs-list) | Memphis, TN |  | Sep 30 |
+| Methodist Le Bonheur Healthcare | [Primary Care NP](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/primary-care-np?utm_source=github&utm_medium=np-jobs-list) | Cordova, TN |  | Dec 29 |
 | Warrior Vets Medical Services | [Nurse Practitioner - WarriorVets Medical Services, PLLC. - Chattanooga, TN](https://nursingjobs.now/jobs/warrior-vets-medical-services/nurse-practitioner-warriorvets-medical-services-pllc-chattanooga-tn?utm_source=github&utm_medium=np-jobs-list) | Chattanooga, TN | up to $150 per hour | Dec 28 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Tennessee |  | Dec 28 |
 | Erlanger Health | [Cardiology Outpatient NP](https://nursingjobs.now/jobs/erlanger-health/cardiology-outpatient-np?utm_source=github&utm_medium=np-jobs-list) | Chattanooga, TN |  | Dec 24 |
-| Addus HomeCare | [Nurse Practitioner](https://nursingjobs.now/jobs/addus-homecare/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Jackson, TN |  | Dec 24 |
-| UnitedHealth Group | [Hospice Nurse Practitioner - PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Bartlett, TN | $46-$76.27/hr | Dec 24 |
+| UnitedHealth Group | [Hospice Nurse Practitioner - PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Bartlett, TN | $46.00 to $69.00 per hour | Dec 24 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Johnson City, TN |  | Dec 23 |
 | Diana Health | [Women's Health Nurse Practitioner - WHNP (Full-Time)](https://nursingjobs.now/jobs/diana-health/women-s-health-nurse-practitioner-whnp-full-time?utm_source=github&utm_medium=np-jobs-list) | Smyrna, Cookeville and 1 more, TN |  | Dec 23 |
 | Erlanger Health | [Neonatal Nurse Practitioner- NICU in Chattanooga, TN](https://nursingjobs.now/jobs/erlanger-health/neonatal-nurse-practitioner-nicu-in-chattanooga-tn?utm_source=github&utm_medium=np-jobs-list) | Chattanooga, TN |  | Dec 23 |

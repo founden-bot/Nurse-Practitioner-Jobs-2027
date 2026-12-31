@@ -5,9 +5,9 @@ description: "Open nurse practitioner jobs at Talkiatry, with the pay each posti
 
 # Talkiatry: nurse practitioner jobs (2027)
 
-**22 open nurse practitioner jobs at Talkiatry, from its own job site. Updated Dec 29, 2026.** [Talkiatry on NursingJobs.Now](https://nursingjobs.now/employers/talkiatry?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**21 open nurse practitioner jobs at Talkiatry, from its own job site. Updated Dec 30, 2026.** [Talkiatry on NursingJobs.Now](https://nursingjobs.now/employers/talkiatry?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All nurse practitioner jobs](../README.md)
 
@@ -28,7 +28,6 @@ description: "Open nurse practitioner jobs at Talkiatry, with the pay each posti
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Kansas](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-kansas?utm_source=github&utm_medium=np-jobs-list) | Overland Park, KS | $180K - $215K | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Maine](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-maine?utm_source=github&utm_medium=np-jobs-list) | Portland, ME | $180K - $215K | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Minnesota](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-minnesota?utm_source=github&utm_medium=np-jobs-list) | Rochester, MN | $180K - $215K | Mar 20 |
-| [Remote Psychiatric Nurse Practitioner (PMHNP) - Mississippi](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-mississippi?utm_source=github&utm_medium=np-jobs-list) | Gulfport, MS | $180K - $215K | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Montana](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-montana?utm_source=github&utm_medium=np-jobs-list) | Billings, MT | $180K - $215K | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - North Dakota](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-north-dakota?utm_source=github&utm_medium=np-jobs-list) | Fargo, ND | $180K - $215K | Mar 20 |
 | [Remote Psychiatric Nurse Practitioner (PMHNP) - Rhode Island](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-rhode-island?utm_source=github&utm_medium=np-jobs-list) | Cranston, RI | $180K - $215K | Mar 20 |

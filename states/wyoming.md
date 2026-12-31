@@ -1,17 +1,17 @@
 ---
 title: "Nurse Practitioner Jobs in Wyoming (2027)"
-description: "6 open nurse practitioner jobs in Wyoming, at Aspen Medical, Talkiatry, Cheyenne Regional Medical Center and others, with the pay each posting states. Updated every day."
+description: "6 open nurse practitioner jobs in Wyoming, at Aspen Medical, Cheyenne Regional Medical Center, Talkiatry and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Wyoming (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Wyoming by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=WY&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-**6 open in Wyoming. Updated Dec 29, 2026.** The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/wyoming?utm_source=github&utm_medium=np-jobs-list).
+**6 open in Wyoming. Updated Dec 30, 2026.** The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/wyoming?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

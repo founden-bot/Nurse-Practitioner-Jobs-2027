@@ -1,30 +1,31 @@
 ---
 title: "Nurse Practitioner Jobs in Washington (2027)"
-description: "134 open nurse practitioner jobs in Washington, at Weatherby Healthcare, MultiCare Health System, CareMed and others, with the pay each posting states. Updated every day."
+description: "135 open nurse practitioner jobs in Washington, at Weatherby Healthcare, State of Washington (Veterans Homes & State Hospitals), CareMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Washington (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Washington by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=WA&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Kirkland](../cities/kirkland-wa.md) (5), [Tacoma](../cities/tacoma-wa.md) (5)
 
-Every open job by city area, with pay and employers: [Seattle, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/seattle-wa?utm_source=github&utm_medium=np-jobs-list) (54), [Portland, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-or?utm_source=github&utm_medium=np-jobs-list) (53), [Spokane, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/spokane-wa?utm_source=github&utm_medium=np-jobs-list) (13), [Bellingham, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/bellingham-wa?utm_source=github&utm_medium=np-jobs-list) (9), [Kennewick, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/kennewick-wa?utm_source=github&utm_medium=np-jobs-list) (8), [Olympia, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/olympia-wa?utm_source=github&utm_medium=np-jobs-list) (8).
+Every open job by city area, with pay and employers: [Seattle, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/seattle-wa?utm_source=github&utm_medium=np-jobs-list) (55), [Portland, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-or?utm_source=github&utm_medium=np-jobs-list) (52), [Spokane, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/spokane-wa?utm_source=github&utm_medium=np-jobs-list) (13), [Bellingham, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/bellingham-wa?utm_source=github&utm_medium=np-jobs-list) (9), [Kennewick, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/kennewick-wa?utm_source=github&utm_medium=np-jobs-list) (8), [Olympia, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/olympia-wa?utm_source=github&utm_medium=np-jobs-list) (7).
 
-**134 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $74.23 and $87.50, with $80.00 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/washington?utm_source=github&utm_medium=np-jobs-list).
+**135 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $73.88 and $87.50, with $79.10 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/washington?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locums NP - General Surgery Position in Washington - Bellingham, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-general-surgery-position-in-washington-bellingham-wa?utm_source=github&utm_medium=np-jobs-list) | Bellingham, WA |  | Dec 10 |
-| Weatherby Healthcare | [Locum Tenens NP - General Surgery Job in Washington - Olympia, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-general-surgery-job-in-washington-olympia-wa?utm_source=github&utm_medium=np-jobs-list) | Olympia, WA | $80 - $100/hour | Dec 3 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiology Job in Washington - Bellingham, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiology-job-in-washington-bellingham-wa?utm_source=github&utm_medium=np-jobs-list) | Bellingham, WA | $85 - $110/hour | Nov 30 |
 | Weatherby Healthcare | [Locums NP - Psychiatry Position in Washington - Auburn, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-psychiatry-position-in-washington-auburn-wa?utm_source=github&utm_medium=np-jobs-list) | Auburn, WA | $80 - $100/hour | Nov 30 |
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Port Angeles, Kennewick and 1 more, WA |  | Sep 22 |
+| Weatherby Healthcare | [Locum Tenens NP - Urgent Care Opportunity in Washington - Grand Coulee, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-urgent-care-opportunity-in-washington-grand-coulee-wa?utm_source=github&utm_medium=np-jobs-list) | Grand Coulee, WA |  | Dec 29 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Washington |  | Dec 28 |
+| Weatherby Healthcare | [Locum Tenens NP - Hematology Oncology Position - Puyallup, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-hematology-oncology-position-puyallup-wa?utm_source=github&utm_medium=np-jobs-list) | Puyallup, WA |  | Dec 28 |
 | State of Washington (Veterans Homes & State Hospitals) | [DSHS Maple Lane Advanced Registered Nurse Practitioner Lead](https://nursingjobs.now/jobs/washington-state-nursing/dshs-maple-lane-advanced-registered-nurse-practitioner-lead?utm_source=github&utm_medium=np-jobs-list) | Grand Mound, WA | $136,092-$223,020/yr | Dec 25 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Moses Lake and Kent, WA |  | Dec 23 |
 | LifeStance Health | [Psychiatric Mental Health Nurse Practitioner](https://nursingjobs.now/jobs/lifestance-health/psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Kirkland, Renton and 5 more, WA |  | Dec 23 |
@@ -54,14 +55,12 @@ Every open job by city area, with pay and employers: [Seattle, WA](https://nursi
 | Clarvida | [Nurse Practitioner Part Time](https://nursingjobs.now/jobs/clarvida/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Tri-Cities, WA | $70-$80/hour | Dec 17 |
 | GHR Healthcare | [Travel NP Primary Care- Tacoma, Washington - Tacoma, WA](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-primary-care-tacoma-washington-tacoma-wa?utm_source=github&utm_medium=np-jobs-list) | Tacoma, WA | $140,000-$160,000/year | Dec 17 |
 | Olympia Orthopaedic Associates | [Nurse Practitioner: Neurosurgery](https://nursingjobs.now/jobs/olympia-orthopaedic-associates/nurse-practitioner-neurosurgery?utm_source=github&utm_medium=np-jobs-list) | Olympia, WA | $100000-$175000/yr | Dec 15 |
-| CareMed | [Full Time Wound Care Nurse Practitioner - Olympia, WA](https://nursingjobs.now/jobs/caremed/full-time-wound-care-nurse-practitioner-olympia-wa?utm_source=github&utm_medium=np-jobs-list) | Olympia, WA | $130000-$145000/yr | Dec 15 |
-| CareMed | [Full Time Wound Care Nurse Practitioner - Tacoma, WA](https://nursingjobs.now/jobs/caremed/full-time-wound-care-nurse-practitioner-tacoma-wa?utm_source=github&utm_medium=np-jobs-list) | Tacoma, WA | $130000-$145000/yr | Dec 15 |
+| CareMed | [Full Time Wound Care Nurse Practitioner - Olympia, WA](https://nursingjobs.now/jobs/caremed/full-time-wound-care-nurse-practitioner-olympia-wa?utm_source=github&utm_medium=np-jobs-list) | Olympia, WA | $140000-$155000/yr | Dec 15 |
+| CareMed | [Full Time Wound Care Nurse Practitioner - Tacoma, WA](https://nursingjobs.now/jobs/caremed/full-time-wound-care-nurse-practitioner-tacoma-wa?utm_source=github&utm_medium=np-jobs-list) | Tacoma, WA | $140000-$155000/yr | Dec 15 |
 | CareMed | [PRN Wound Care Nurse Practitioner - Olympia, WA](https://nursingjobs.now/jobs/caremed/prn-wound-care-nurse-practitioner-olympia-wa?utm_source=github&utm_medium=np-jobs-list) | Olympia, WA | $26000-$51999.94/yr | Dec 15 |
 | UnitedHealth Group | [Palliative Care Nurse Practitioner](https://nursingjobs.now/jobs/unitedhealth-group/palliative-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Centralia, WA |  | Dec 15 |
 | ZoomCare | [Family Nurse Practitioner](https://nursingjobs.now/jobs/zoomcare/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Seattle, WA | $135,000/year | Dec 15 |
 | ZoomCare | [Family Nurse Practitioner - Part-Time](https://nursingjobs.now/jobs/zoomcare/family-nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Kirkland, WA | $76.00 - $84.00 per hour | Dec 15 |
 | Allara Health | [1099 Telehealth Nurse Practitioner/ Evenings, Fridays, and/or Weekends](https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-evenings-fridays-and-or-weekends?utm_source=github&utm_medium=np-jobs-list) | Washington |  | Dec 14 |
 | Allara Health | [1099 Telehealth Nurse Practitioner / Flexible Schedule](https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-flexible-schedule?utm_source=github&utm_medium=np-jobs-list) | Washington |  | Dec 14 |
-| Allara Health | [Telehealth FNP: FT W2](https://nursingjobs.now/jobs/allara-health/telehealth-fnp-ft-w2?utm_source=github&utm_medium=np-jobs-list) | Washington | $120,000 - $130,000,/year | Dec 14 |
-| BlueSky Telepsych | [Psychiatric Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/bluesky-telepsych/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Seattle, Burien and 23 more, WA |  | Dec 12 |
 

@@ -1,21 +1,21 @@
 ---
 title: "Nurse Practitioner Jobs in Kansas (2027)"
-description: "61 open nurse practitioner jobs in Kansas, at GuideStar Eldercare, Ascension, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
+description: "62 open nurse practitioner jobs in Kansas, at CVS Health, Weatherby Healthcare, Ascension and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Kansas (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Kansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=KS&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Wichita](../cities/wichita-ks.md) (7)
 
-Every open job by city area, with pay and employers: [Kansas City, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/kansas-city-mo?utm_source=github&utm_medium=np-jobs-list) (24), [Wichita, KS](https://nursingjobs.now/occupations/nurse-practitioner/in/wichita-ks?utm_source=github&utm_medium=np-jobs-list) (10), [Topeka, KS](https://nursingjobs.now/occupations/nurse-practitioner/in/topeka-ks?utm_source=github&utm_medium=np-jobs-list) (7), [St. Joseph, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/st-joseph-mo?utm_source=github&utm_medium=np-jobs-list) (6).
+Every open job by city area, with pay and employers: [Kansas City, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/kansas-city-mo?utm_source=github&utm_medium=np-jobs-list) (23), [Wichita, KS](https://nursingjobs.now/occupations/nurse-practitioner/in/wichita-ks?utm_source=github&utm_medium=np-jobs-list) (10), [Topeka, KS](https://nursingjobs.now/occupations/nurse-practitioner/in/topeka-ks?utm_source=github&utm_medium=np-jobs-list) (7), [St. Joseph, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/st-joseph-mo?utm_source=github&utm_medium=np-jobs-list) (6).
 
-**61 open in Kansas. Updated Dec 29, 2026.** The 38 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/kansas?utm_source=github&utm_medium=np-jobs-list).
+**62 open in Kansas. Updated Dec 30, 2026.** The 39 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/kansas?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -23,10 +23,11 @@ Every open job by city area, with pay and employers: [Kansas City, MO](https://n
 | Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Opportunity in Kansas - Topeka, KS](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-opportunity-in-kansas-topeka-ks?utm_source=github&utm_medium=np-jobs-list) | Topeka, KS | $110 - $125/hour | Nov 12 |
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Pittsburg, KS |  | Sep 22 |
 | The University of Kansas Health System | [ED APRN PRN](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ed-aprn-prn?utm_source=github&utm_medium=np-jobs-list) | Great Bend, KS |  | Dec 29 |
+| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Leawood and Overland Park, KS |  | Dec 29 |
+| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Topeka and Kansas City, KS | $78,331-$224,952/yr | Dec 29 |
+| LMH Health | [Nurse Practitioner - Lawrence OBGYN Specialists](https://nursingjobs.now/jobs/lmh-health/nurse-practitioner-lawrence-obgyn-specialists?utm_source=github&utm_medium=np-jobs-list) | Lawrence, KS |  | Dec 29 |
 | LMMC | [Nurse Practitioner](https://nursingjobs.now/jobs/lmmc/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Wichita, KS |  | Dec 28 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Kansas |  | Dec 28 |
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Leawood and Overland Park, KS |  | Dec 28 |
-| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Topeka and Kansas City, KS | $78,331-$224,952/yr | Dec 28 |
 | CareMed | [Per Diem Wound Care Nurse Practitioner - Ottawa, KS](https://nursingjobs.now/jobs/caremed/per-diem-wound-care-nurse-practitioner-ottawa-ks?utm_source=github&utm_medium=np-jobs-list) | Ottawa, KS |  | Dec 27 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Wichita, KS | $118,000-$164,000/yr | Dec 23 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Hesston, KS |  | Dec 23 |

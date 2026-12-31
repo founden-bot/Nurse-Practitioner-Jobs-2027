@@ -1,19 +1,18 @@
 ---
 title: "Nurse Practitioner Jobs in Memphis, TN (2027)"
-description: "9 open nurse practitioner jobs in Memphis, Tennessee, with the pay each posting states. Updated every day."
+description: "8 open nurse practitioner jobs in Memphis, Tennessee, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Memphis, TN (2027)
 
-**9 open nurse practitioner jobs in Memphis, TN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 36 nurse practitioner jobs in the Memphis, TN area](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list).
+**8 open nurse practitioner jobs in Memphis, TN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 37 nurse practitioner jobs in the Memphis, TN area](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Tennessee](../states/tennessee.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=TN&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Baptist Memorial Health Care | [RN-Nurse Practitioner Stroke](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner-stroke?utm_source=github&utm_medium=np-jobs-list) |  | Sep 30 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | $118,000-$164,000/yr | Dec 23 |
 | IVX Health | [Infusion Nurse Practitioner (NP)](https://nursingjobs.now/jobs/ivx-health/infusion-nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) |  | Dec 18 |
 | Metro Infectious Disease Consultants | [Infusion Nurse Practitioner (PRN)](https://nursingjobs.now/jobs/metro-infectious-disease-consultants/infusion-nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | $80/hour | Dec 18 |

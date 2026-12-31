@@ -5,9 +5,9 @@ description: "Open nurse practitioner jobs at Marathon Health, with the pay each
 
 # Marathon Health: nurse practitioner jobs (2027)
 
-**18 open nurse practitioner jobs at Marathon Health, from its own job site. Updated Dec 29, 2026.** [Marathon Health on NursingJobs.Now](https://nursingjobs.now/employers/marathon-health?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**18 open nurse practitioner jobs at Marathon Health, from its own job site. Updated Dec 30, 2026.** [Marathon Health on NursingJobs.Now](https://nursingjobs.now/employers/marathon-health?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All nurse practitioner jobs](../README.md)
 
@@ -28,6 +28,6 @@ description: "Open nurse practitioner jobs at Marathon Health, with the pay each
 | [PRN NP - Lawton, OK](https://nursingjobs.now/jobs/marathon-health/prn-np-lawton-ok?utm_source=github&utm_medium=np-jobs-list) | Lawton, OK | $62.00-76.00/hr | Aug 20 |
 | [Nurse Practitioner - Stamford, CT](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-stamford-ct?utm_source=github&utm_medium=np-jobs-list) | Stamford, CT | $60.00 - $76.00/hr | Jun 29 |
 | [PRN Nurse Practitioner - Tupelo, MS](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner-tupelo-ms?utm_source=github&utm_medium=np-jobs-list) | Tupelo, MS | $60.00-75.00/hr | May 26 |
-| [Nurse Practitioner - Anchorage, AK](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-anchorage-ak?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK |  | Mar 5 |
-| [Nurse Practitioner - Fairbanks, AK](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-fairbanks-ak?utm_source=github&utm_medium=np-jobs-list) | Fairbanks, AK |  | Mar 5 |
+| [Nurse Practitioner - Anchorage, AK](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-anchorage-ak?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK |  | Mar 5, 2026 |
+| [Nurse Practitioner - Fairbanks, AK](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-fairbanks-ak?utm_source=github&utm_medium=np-jobs-list) | Fairbanks, AK |  | Mar 5, 2026 |
 | [PRN - Nurse Practitioner - Reno, NV](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner-reno-nv?utm_source=github&utm_medium=np-jobs-list) | Reno, NV | $60.00-75.00/hr | Sep 13, 2024 |

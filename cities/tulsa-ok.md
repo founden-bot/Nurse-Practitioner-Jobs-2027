@@ -5,18 +5,18 @@ description: "13 open nurse practitioner jobs in Tulsa, Oklahoma, with the pay e
 
 # Nurse Practitioner Jobs in Tulsa, OK (2027)
 
-**13 open nurse practitioner jobs in Tulsa, OK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 24 nurse practitioner jobs in the Tulsa, OK area](https://nursingjobs.now/occupations/nurse-practitioner/in/tulsa-ok?utm_source=github&utm_medium=np-jobs-list).
+**13 open nurse practitioner jobs in Tulsa, OK, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 24 nurse practitioner jobs in the Tulsa, OK area](https://nursingjobs.now/occupations/nurse-practitioner/in/tulsa-ok?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Oklahoma](../states/oklahoma.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=OK&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | $78,331-$224,952/yr | Dec 28 |
+| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | $78,331-$224,952/yr | Dec 29 |
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Hospital Medicine - Tulsa, OK](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-tulsa-ok?utm_source=github&utm_medium=np-jobs-list) |  | Dec 28 |
-| Medical Director Services | [Nurse Practitioner (NP)](https://nursingjobs.now/jobs/medical-director-services/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) |  | Dec 28 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Opportunity in Oklahoma - Tulsa, OK](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-opportunity-in-oklahoma-tulsa-ok?utm_source=github&utm_medium=np-jobs-list) |  | Dec 24 |
+| Medical Director Services | [Nurse Practitioner (NP)](https://nursingjobs.now/jobs/medical-director-services/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) |  | Dec 17 |
 | Ardent Health | [Full-time Nurse Practitioner / Established Urgent Care / Garnett Rd /](https://nursingjobs.now/jobs/ardent-health/full-time-nurse-practitioner-established-urgent-care-garnett-rd?utm_source=github&utm_medium=np-jobs-list) |  | Dec 16 |
 | LifeStance Health | [Psychiatric Nurse Practitioner (PMHNP) - Outpatient](https://nursingjobs.now/jobs/lifestance-health/psychiatric-nurse-practitioner-pmhnp-outpatient?utm_source=github&utm_medium=np-jobs-list) | $155,000 - $205,000/year | Dec 15 |
 | Ardent Health | [CVT Surgery ACNP in Tulsa, OK](https://nursingjobs.now/jobs/ardent-health/cvt-surgery-acnp-in-tulsa-ok?utm_source=github&utm_medium=np-jobs-list) |  | Dec 14 |

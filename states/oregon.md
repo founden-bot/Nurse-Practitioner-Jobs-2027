@@ -1,21 +1,21 @@
 ---
 title: "Nurse Practitioner Jobs in Oregon (2027)"
-description: "79 open nurse practitioner jobs in Oregon, at Weatherby Healthcare, Legacy Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "78 open nurse practitioner jobs in Oregon, at Weatherby Healthcare, Legacy Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Oregon (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Oregon by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=OR&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Portland](../cities/portland-or.md) (13)
+By city: [Portland](../cities/portland-or.md) (14)
 
-Every open job by city area, with pay and employers: [Portland, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-or?utm_source=github&utm_medium=np-jobs-list) (53), [Eugene, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/eugene-or?utm_source=github&utm_medium=np-jobs-list) (7), [Salem, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/salem-or?utm_source=github&utm_medium=np-jobs-list) (7).
+Every open job by city area, with pay and employers: [Portland, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-or?utm_source=github&utm_medium=np-jobs-list) (52), [Eugene, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/eugene-or?utm_source=github&utm_medium=np-jobs-list) (7), [Salem, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/salem-or?utm_source=github&utm_medium=np-jobs-list) (7).
 
-**79 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $73.30 and $86.85, with $82.50 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/oregon?utm_source=github&utm_medium=np-jobs-list).
+**78 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $73.30 and $86.85, with $82.50 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/oregon?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -56,8 +56,8 @@ Every open job by city area, with pay and employers: [Portland, OR](https://nurs
 | Cell Staff | [Nurse Practitioner - Urgent Care - Portland, Oregon - Please apply for details - Job ID: 74427](https://nursingjobs.now/jobs/cell-staff/nurse-practitioner-urgent-care-portland-oregon-please-apply-for-details-job-id-74427?utm_source=github&utm_medium=np-jobs-list) | Portland, OR |  | Dec 7 |
 | UnitedHealth Group | [PRN Nurse Practitioner - Hospice](https://nursingjobs.now/jobs/unitedhealth-group/prn-nurse-practitioner-hospice?utm_source=github&utm_medium=np-jobs-list) | Baker City, OR |  | Dec 3 |
 | Warrior Vets Medical Services | [Nurse Practitioner - WarriorVets Medical Services, PLLC - Roseburg, OR](https://nursingjobs.now/jobs/warrior-vets-medical-services/nurse-practitioner-warriorvets-medical-services-pllc-roseburg-or?utm_source=github&utm_medium=np-jobs-list) | Roseburg, OR | $100-$250/hr | Nov 20 |
-| Praxis Health | [Nurse Practitioner, Advanced Primary Care, Portland, OR](https://nursingjobs.now/jobs/praxis-health/nurse-practitioner-advanced-primary-care-portland-or?utm_source=github&utm_medium=np-jobs-list) | Beaverton, OR | $160,000 - $175,000/year | Nov 12 |
 | Praxis Health | [Nurse Practitioner, Advanced Primary Care, Eugene, OR](https://nursingjobs.now/jobs/praxis-health/nurse-practitioner-advanced-primary-care-eugene-or?utm_source=github&utm_medium=np-jobs-list) | Eugene, OR | $160,000 - $175,000/year | Nov 12 |
 | HealthCare Support | [Contract Nurse Practitioner - NP - Portland, OR](https://nursingjobs.now/jobs/healthcare-support/contract-nurse-practitioner-np-portland-or?utm_source=github&utm_medium=np-jobs-list) | Portland, OR | $85-$95/hr | Nov 5 |
 | Compassus | [Nurse Practitioner - Hospice](https://nursingjobs.now/jobs/compassus/nurse-practitioner-hospice?utm_source=github&utm_medium=np-jobs-list) | Portland, OR | $117,632- $199,976 per year | Oct 20 |
+| Compassus | [Palliative Care Nurse Practitioner](https://nursingjobs.now/jobs/compassus/palliative-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Portland, OR | $118,414-$205,757/yr | Oct 8 |
 

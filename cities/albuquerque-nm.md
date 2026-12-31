@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in Albuquerque, NM (2027)"
-description: "18 open nurse practitioner jobs in Albuquerque, New Mexico, with the pay each posting states. Updated every day."
+description: "17 open nurse practitioner jobs in Albuquerque, New Mexico, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Albuquerque, NM (2027)
 
-**18 open nurse practitioner jobs in Albuquerque, NM, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 36 nurse practitioner jobs in the Albuquerque, NM area](https://nursingjobs.now/occupations/nurse-practitioner/in/albuquerque-nm?utm_source=github&utm_medium=np-jobs-list).
+**17 open nurse practitioner jobs in Albuquerque, NM, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 36 nurse practitioner jobs in the Albuquerque, NM area](https://nursingjobs.now/occupations/nurse-practitioner/in/albuquerque-nm?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in New Mexico](../states/new-mexico.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NM&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
@@ -15,8 +15,7 @@ description: "18 open nurse practitioner jobs in Albuquerque, New Mexico, with t
 |---|---|---|---|
 | Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Job Opportunity in New Mexico - Albuquerque, NM](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-opportunity-in-new-mexico?utm_source=github&utm_medium=np-jobs-list) | $105 - $120/hour | Nov 25 |
 | Weatherby Healthcare | [Locums NP - Neurosurgery Job in New Mexico - Albuquerque, NM](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neurosurgery-job-in-new-mexico-albuquerque-nm?utm_source=github&utm_medium=np-jobs-list) | $85 - $115/hour | Jul 21 |
-| CHRISTUS Health | [Nurse Practitioner - Family Medicine Albuquerque - Albuquerque, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-family-medicine-albuquerque-albuquerque-nm?utm_source=github&utm_medium=np-jobs-list) |  | Mar 9 |
-| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | $78,331-$224,952/yr | Dec 28 |
+| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | $78,331-$224,952/yr | Dec 29 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 23 |
 | CVS Health | [Part-Time Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/part-time-nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | $87,035.00 - $187,460.00/year | Dec 18 |
 | Thriveworks | [Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | $130,000-$212,000/yr | Dec 17 |

@@ -1,25 +1,24 @@
 ---
 title: "Nurse Practitioner Jobs in Delaware (2027)"
-description: "32 open nurse practitioner jobs in Delaware, at ChristianaCare, Supportive Care, Allara Health and others, with the pay each posting states. Updated every day."
+description: "32 open nurse practitioner jobs in Delaware, at Bayhealth, Supportive Care, AccentCare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Delaware (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Delaware by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=DE&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Dover](../cities/dover-de.md) (8), [Newark](../cities/newark-de.md) (8)
 
-Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) (104), [Dover, DE](https://nursingjobs.now/occupations/nurse-practitioner/in/dover-de?utm_source=github&utm_medium=np-jobs-list) (10).
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) (107), [Dover, DE](https://nursingjobs.now/occupations/nurse-practitioner/in/dover-de?utm_source=github&utm_medium=np-jobs-list) (10).
 
-**32 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $58.88 and $69.38, with $59.50 in the middle. The 27 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/delaware?utm_source=github&utm_medium=np-jobs-list).
+**32 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $58.88 and $69.38, with $59.50 in the middle. The 27 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/delaware?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Job in Delaware - Lewes, DE](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-job-in-delaware-lewes-de?utm_source=github&utm_medium=np-jobs-list) | Lewes, DE | $80 - $115/hour | Aug 11 |
 | ChristianaCare | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/christianacare/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Newark, DE | $125,361.00 - $161,327.00/year | Apr 21 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Delaware |  | Dec 28 |
 | Bayhealth | [Nurse Practitioner, Medical](https://nursingjobs.now/jobs/bayhealth/nurse-practitioner-medical?utm_source=github&utm_medium=np-jobs-list) | Milford and Dover, DE |  | Dec 28 |
@@ -45,5 +44,6 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | AccentCare | [Nurse Practitioner, Palliative Care Part-Time](https://nursingjobs.now/jobs/accentcare/nurse-practitioner-palliative-care-part-time?utm_source=github&utm_medium=np-jobs-list) | Newark, DE | $55.00 - $63.00/hour | Nov 25 |
 | Nemours Children's Health | [Pediatric Nurse Practitioner - Eisenberg Elementary](https://nursingjobs.now/jobs/nemours/pediatric-nurse-practitioner-eisenberg-elementary?utm_source=github&utm_medium=np-jobs-list) | Wilmington, DE |  | Nov 10 |
 | Westside Family Healthcare | [Family Nurse Practitioner](https://nursingjobs.now/jobs/westside-family-healthcare/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Wilmington and Dover, DE |  | Aug 25 |
+| Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Job in Delaware - Lewes, DE](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-job-in-delaware-lewes-de?utm_source=github&utm_medium=np-jobs-list) | Lewes, DE | $80 - $115/hour | Aug 11 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Delaware](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-delaware?utm_source=github&utm_medium=np-jobs-list) | Dover, DE | $180K - $215K | Mar 20 |
 

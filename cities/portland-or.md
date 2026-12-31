@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in Portland, OR (2027)"
-description: "13 open nurse practitioner jobs in Portland, Oregon, with the pay each posting states. Updated every day."
+description: "14 open nurse practitioner jobs in Portland, Oregon, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Portland, OR (2027)
 
-**13 open nurse practitioner jobs in Portland, OR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 53 nurse practitioner jobs in the Portland, OR area](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-or?utm_source=github&utm_medium=np-jobs-list).
+**14 open nurse practitioner jobs in Portland, OR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 52 nurse practitioner jobs in the Portland, OR area](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-or?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Oregon](../states/oregon.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=OR&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
@@ -26,3 +26,4 @@ description: "13 open nurse practitioner jobs in Portland, Oregon, with the pay 
 | Cell Staff | [Nurse Practitioner - Urgent Care - Portland, Oregon - Please apply for details - Job ID: 74427](https://nursingjobs.now/jobs/cell-staff/nurse-practitioner-urgent-care-portland-oregon-please-apply-for-details-job-id-74427?utm_source=github&utm_medium=np-jobs-list) |  | Dec 7 |
 | HealthCare Support | [Contract Nurse Practitioner - NP - Portland, OR](https://nursingjobs.now/jobs/healthcare-support/contract-nurse-practitioner-np-portland-or?utm_source=github&utm_medium=np-jobs-list) | $85-$95/hr | Nov 5 |
 | Compassus | [Nurse Practitioner - Hospice](https://nursingjobs.now/jobs/compassus/nurse-practitioner-hospice?utm_source=github&utm_medium=np-jobs-list) | $117,632- $199,976 per year | Oct 20 |
+| Compassus | [Palliative Care Nurse Practitioner](https://nursingjobs.now/jobs/compassus/palliative-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | $118,414-$205,757/yr | Oct 8 |

@@ -1,26 +1,29 @@
 ---
 title: "Nurse Practitioner Jobs in Maryland (2027)"
-description: "131 open nurse practitioner jobs in Maryland, at University of Maryland Medical System, GHR Healthcare, Johns Hopkins Medicine and others, with the pay each posting states. Updated every day."
+description: "134 open nurse practitioner jobs in Maryland, at Johns Hopkins Medicine, Allara Health, Adventist HealthCare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Maryland (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Maryland by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=MD&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Baltimore](../cities/baltimore-md.md) (6), [Silver Spring](../cities/silver-spring-md.md) (6)
+By city: [Baltimore](../cities/baltimore-md.md) (8), [Silver Spring](../cities/silver-spring-md.md) (6)
 
-Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) (104), [Washington, DC](https://nursingjobs.now/occupations/nurse-practitioner/in/washington-dc?utm_source=github&utm_medium=np-jobs-list) (82), [Baltimore, MD](https://nursingjobs.now/occupations/nurse-practitioner/in/baltimore-md?utm_source=github&utm_medium=np-jobs-list) (58), [Hagerstown, MD](https://nursingjobs.now/occupations/nurse-practitioner/in/hagerstown-md?utm_source=github&utm_medium=np-jobs-list) (14).
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) (107), [Washington, DC](https://nursingjobs.now/occupations/nurse-practitioner/in/washington-dc?utm_source=github&utm_medium=np-jobs-list) (82), [Baltimore, MD](https://nursingjobs.now/occupations/nurse-practitioner/in/baltimore-md?utm_source=github&utm_medium=np-jobs-list) (60), [Hagerstown, MD](https://nursingjobs.now/occupations/nurse-practitioner/in/hagerstown-md?utm_source=github&utm_medium=np-jobs-list) (14).
 
-**131 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $65.00 and $71.49, with $71.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/maryland?utm_source=github&utm_medium=np-jobs-list).
+**134 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $64.81 and $71.49, with $69.74 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/maryland?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Frederick, MD |  | Sep 22 |
+| University of Maryland Medical System | [Nurse Practitioner](https://nursingjobs.now/jobs/university-of-maryland-medical-system/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Baltimore, MD |  | Dec 29 |
+| University of Maryland Medical System | [Nurse Practitioner - Cardiac Surgery](https://nursingjobs.now/jobs/university-of-maryland-medical-system/nurse-practitioner-cardiac-surgery?utm_source=github&utm_medium=np-jobs-list) | Baltimore, MD |  | Dec 29 |
+| University of Maryland Medical System | [Nurse Practitioner - Coordinated Care Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/nurse-practitioner-coordinated-care-center?utm_source=github&utm_medium=np-jobs-list) | Baltimore, MD |  | Dec 29 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Maryland |  | Dec 28 |
-| University of Maryland Medical System | [Neonatal Nurse Practitioner (NNP)- PRN](https://nursingjobs.now/jobs/university-of-maryland-medical-system/neonatal-nurse-practitioner-nnp-prn?utm_source=github&utm_medium=np-jobs-list) | Towson, MD |  | Dec 28 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Catonsville, Towson and 2 more, MD |  | Dec 23 |
 | Compass Health Center | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/compass-health-center/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Silver Spring, MD |  | Dec 23 |
 | American Physiatry | [Nurse Practitioner](https://nursingjobs.now/jobs/american-physiatry/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Frederick, MD |  | Dec 23 |
@@ -30,12 +33,10 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | Healing Partners | [Nurse Practitioner](https://nursingjobs.now/jobs/healing-partners/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Hagerstown, Silver Spring and 1 more, MD | $100,000-$150,000/yr | Dec 23 |
 | Johns Hopkins Medicine | [Nurse Practitioner I - PRN - OCC HEALTH - Bethesda, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/nurse-practitioner-i-prn-occ-health-bethesda-md?utm_source=github&utm_medium=np-jobs-list) | Bethesda, MD |  | Dec 22 |
 | Advantia Health | [Women's Health Nurse Practitioner (WHNP)](https://nursingjobs.now/jobs/advantia-health/women-s-health-nurse-practitioner-whnp?utm_source=github&utm_medium=np-jobs-list) | Frederick and Silver Spring, MD | $100,000-$136,500/yr | Dec 21 |
-| University of Maryland Medical System | [Wound Care, Nurse Practitioner - Easton, MD](https://nursingjobs.now/jobs/university-of-maryland-medical-system/wound-care-nurse-practitioner-easton-md?utm_source=github&utm_medium=np-jobs-list) | Easton, MD |  | Dec 21 |
 | Luminis Health | [Outpatient Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/luminis-health/outpatient-psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Annapolis, MD | $19 - $23/hour | Dec 18 |
 | Adventist HealthCare | [Occupational Health Nurse Practitioner (NP), Variable Part-Time, Employee Health Clinic](https://nursingjobs.now/jobs/adventist-healthcare/occupational-health-nurse-practitioner-np-variable-part-time-employee-health-clinic?utm_source=github&utm_medium=np-jobs-list) | Gaithersburg, MD | $46.18 - $71.24/hour | Dec 18 |
 | Thriveworks | [Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Maryland |  | Dec 18 |
 | Trinity Health | [Nurse Practitioner](https://nursingjobs.now/jobs/trinity-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Gaithersburg, MD |  | Dec 18 |
-| University of Maryland Medical System | [Nurse Practitioner](https://nursingjobs.now/jobs/university-of-maryland-medical-system/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Baltimore, MD | $57/hr-$85/hr | Dec 18 |
 | Neurosprout ABA | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/neurosprout-aba/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Glen Burnie, MD | $80-$90/hr | Dec 17 |
 | Adventist HealthCare | [Cardiology Nurse Practitioner, Day Shift, Cardiac Associates](https://nursingjobs.now/jobs/adventist-healthcare/cardiology-nurse-practitioner-day-shift-cardiac-associates?utm_source=github&utm_medium=np-jobs-list) | Rockville and Silver Spring, MD | $105,664.42 - $158,496.00/year | Dec 17 |
 | Adventist HealthCare | [Cardiology Nurse Practitioner (NP), Day Shift, Adventist Medical Group](https://nursingjobs.now/jobs/adventist-healthcare/cardiology-nurse-practitioner-np-day-shift-adventist-medical-group?utm_source=github&utm_medium=np-jobs-list) | Silver Spring and Rockville, MD | $105,664.42 - $158,496.00/year | Dec 17 |

@@ -5,9 +5,9 @@ description: "Open nurse practitioner jobs at Deaconess Health System, with the 
 
 # Deaconess Health System: nurse practitioner jobs (2027)
 
-**7 open nurse practitioner jobs at Deaconess Health System, from its own job site. Updated Dec 29, 2026.** [Deaconess Health System on NursingJobs.Now](https://nursingjobs.now/employers/deaconess-health-system?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**7 open nurse practitioner jobs at Deaconess Health System, from its own job site. Updated Dec 30, 2026.** [Deaconess Health System on NursingJobs.Now](https://nursingjobs.now/employers/deaconess-health-system?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All nurse practitioner jobs](../README.md)
 

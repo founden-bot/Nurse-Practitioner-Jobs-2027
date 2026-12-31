@@ -5,9 +5,9 @@ description: "10 open nurse practitioner jobs in Las Vegas, Nevada, with the pay
 
 # Nurse Practitioner Jobs in Las Vegas, NV (2027)
 
-**10 open nurse practitioner jobs in Las Vegas, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 10 nurse practitioner jobs in the Las Vegas, NV area](https://nursingjobs.now/occupations/nurse-practitioner/in/las-vegas-nv?utm_source=github&utm_medium=np-jobs-list).
+**10 open nurse practitioner jobs in Las Vegas, NV, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 11 nurse practitioner jobs in the Las Vegas, NV area](https://nursingjobs.now/occupations/nurse-practitioner/in/las-vegas-nv?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Nevada](../states/nevada.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NV&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 

@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in Nebraska (2027)"
-description: "27 open nurse practitioner jobs in Nebraska, at Comprehensive Rehab Consultants, Children's Nebraska, Bryan Health and others, with the pay each posting states. Updated every day."
+description: "27 open nurse practitioner jobs in Nebraska, at Children's Nebraska, Comprehensive Rehab Consultants, Bryan Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Nebraska (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Nebraska by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NE&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ By city: [Omaha](../cities/omaha-ne.md) (10), [Lincoln](../cities/lincoln-ne.md)
 
 Every open job by city area, with pay and employers: [Omaha, NE](https://nursingjobs.now/occupations/nurse-practitioner/in/omaha-ne?utm_source=github&utm_medium=np-jobs-list) (13), [Lincoln, NE](https://nursingjobs.now/occupations/nurse-practitioner/in/lincoln-ne?utm_source=github&utm_medium=np-jobs-list) (6).
 
-**27 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $74.38 and $76.25, with $75.00 in the middle. The 26 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/nebraska?utm_source=github&utm_medium=np-jobs-list).
+**27 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $74.38 and $76.25, with $75.00 in the middle. The 26 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/nebraska?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

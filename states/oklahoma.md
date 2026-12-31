@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in Oklahoma (2027)"
-description: "58 open nurse practitioner jobs in Oklahoma, at Saint Francis Health System, INTEGRIS Health, Advantmed and others, with the pay each posting states. Updated every day."
+description: "58 open nurse practitioner jobs in Oklahoma, at Ardent Health, INTEGRIS Health, Saint Francis Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Oklahoma (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Oklahoma by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=OK&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,16 +15,15 @@ By city: [Tulsa](../cities/tulsa-ok.md) (13), [Oklahoma City](../cities/oklahoma
 
 Every open job by city area, with pay and employers: [Tulsa, OK](https://nursingjobs.now/occupations/nurse-practitioner/in/tulsa-ok?utm_source=github&utm_medium=np-jobs-list) (24), [Oklahoma City, OK](https://nursingjobs.now/occupations/nurse-practitioner/in/oklahoma-city-ok?utm_source=github&utm_medium=np-jobs-list) (15), [Fort Smith, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/fort-smith-ar?utm_source=github&utm_medium=np-jobs-list) (7).
 
-**58 open in Oklahoma. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $69.53 and $75.63, with $72.35 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/oklahoma?utm_source=github&utm_medium=np-jobs-list).
+**58 open in Oklahoma. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $69.53 and $75.63, with $72.35 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/oklahoma?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Enid, OK |  | Sep 22 |
+| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Tulsa and Oklahoma City, OK | $78,331-$224,952/yr | Dec 29 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Oklahoma |  | Dec 28 |
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Hospital Medicine - Tulsa, OK](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-tulsa-ok?utm_source=github&utm_medium=np-jobs-list) | Tulsa, OK |  | Dec 28 |
-| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Tulsa and Oklahoma City, OK | $78,331-$224,952/yr | Dec 28 |
 | CVS Health | [Nurse Practitioner (Spanish Required)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-spanish-required?utm_source=github&utm_medium=np-jobs-list) | Oklahoma City, OK | $78,331-$224,952/yr | Dec 28 |
-| Medical Director Services | [Nurse Practitioner (NP)](https://nursingjobs.now/jobs/medical-director-services/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Tulsa, OK |  | Dec 28 |
 | Saint Francis Health System | [Hematology and Oncology, APRN, CNP II, Outpatient](https://nursingjobs.now/jobs/saint-francis-health-system/hematology-and-oncology-aprn-cnp-ii-outpatient?utm_source=github&utm_medium=np-jobs-list) | Oklahoma |  | Dec 24 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Opportunity in Oklahoma - Tulsa, OK](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-opportunity-in-oklahoma-tulsa-ok?utm_source=github&utm_medium=np-jobs-list) | Tulsa, OK |  | Dec 24 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Oklahoma City, Yukon and 1 more, OK |  | Dec 23 |
@@ -32,6 +31,7 @@ Every open job by city area, with pay and employers: [Tulsa, OK](https://nursing
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Muskogee and Norman, OK | $118,000-$164,000/yr | Dec 23 |
 | Heart to Heart Hospice | [Nurse Practitioner](https://nursingjobs.now/jobs/heart-to-heart-hospice/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Durant, OK |  | Dec 22 |
 | Thriveworks | [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Oklahoma | $61,000-$123,000/yr | Dec 18 |
+| Medical Director Services | [Nurse Practitioner (NP)](https://nursingjobs.now/jobs/medical-director-services/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Tulsa, OK |  | Dec 17 |
 | Holon Health | [Telehealth Nurse Practitioner (Substance Use Disorder) - OK](https://nursingjobs.now/jobs/holon-health/telehealth-nurse-practitioner-substance-use-disorder-ok?utm_source=github&utm_medium=np-jobs-list) | Oklahoma City, OK | $72-$78/hr | Dec 16 |
 | Ardent Health | [Full-time Nurse Practitioner / Established Urgent Care / Garnett Rd /](https://nursingjobs.now/jobs/ardent-health/full-time-nurse-practitioner-established-urgent-care-garnett-rd?utm_source=github&utm_medium=np-jobs-list) | Tulsa, OK |  | Dec 16 |
 | LifeStance Health | [Psychiatric Nurse Practitioner (PMHNP) - Outpatient](https://nursingjobs.now/jobs/lifestance-health/psychiatric-nurse-practitioner-pmhnp-outpatient?utm_source=github&utm_medium=np-jobs-list) | Edmond and Tulsa, OK | $155,000 - $205,000/year | Dec 15 |

@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in West Virginia (2027)"
-description: "42 open nurse practitioner jobs in West Virginia, at Vohra Wound Physicians, UnitedHealth Group, Marshall Health and others, with the pay each posting states. Updated every day."
+description: "41 open nurse practitioner jobs in West Virginia, at CommuniCare Health Services, Marshall Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in West Virginia (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in West Virginia by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=WV&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ By city: [Morgantown](../cities/morgantown-wv.md) (5)
 
 Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/nurse-practitioner/in/washington-dc?utm_source=github&utm_medium=np-jobs-list) (82), [Hagerstown, MD](https://nursingjobs.now/occupations/nurse-practitioner/in/hagerstown-md?utm_source=github&utm_medium=np-jobs-list) (14), [Charleston, WV](https://nursingjobs.now/occupations/nurse-practitioner/in/charleston-wv?utm_source=github&utm_medium=np-jobs-list) (8), [Huntington, WV](https://nursingjobs.now/occupations/nurse-practitioner/in/huntington-wv?utm_source=github&utm_medium=np-jobs-list) (8).
 
-**42 open in West Virginia. Updated Dec 29, 2026.** The 29 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/west-virginia?utm_source=github&utm_medium=np-jobs-list).
+**41 open in West Virginia. Updated Dec 30, 2026.** The 29 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/west-virginia?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -25,7 +25,6 @@ Every open job by city area, with pay and employers: [Washington, DC](https://nu
 | CareMed | [Part Time / PRN Wound Care Nurse Practitioner - Logan, WV](https://nursingjobs.now/jobs/caremed/part-time-prn-wound-care-nurse-practitioner-logan-wv?utm_source=github&utm_medium=np-jobs-list) | Logan, WV |  | Dec 24 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Beckley and Martinsburg, WV |  | Dec 23 |
 | Ascension Recovery Services | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Morgantown, WV |  | Dec 23 |
-| WVU Medicine | [CCMC Nurse Practitioner OR](https://nursingjobs.now/jobs/wvu-medicine/ccmc-nurse-practitioner-or?utm_source=github&utm_medium=np-jobs-list) | Parkersburg, WV |  | Dec 22 |
 | UnitedHealth Group | [Nurse Practitioner, Optum HouseCalls - Statewide Traveler - West Virginia](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-optum-housecalls-statewide-traveler-west-virginia?utm_source=github&utm_medium=np-jobs-list) | Clarksburg, WV |  | Dec 18 |
 | UnitedHealth Group | [Nurse Practitioner - Part Time - HouseCalls - Fayette and Raleigh Counties, WV](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-part-time-housecalls-fayette-and-raleigh-counties-wv?utm_source=github&utm_medium=np-jobs-list) | Fayetteville, WV |  | Dec 18 |
 | WVU Medicine | [CCMC General Surgery NP](https://nursingjobs.now/jobs/wvu-medicine/ccmc-general-surgery-np?utm_source=github&utm_medium=np-jobs-list) | Parkersburg, WV |  | Dec 18 |
@@ -39,6 +38,7 @@ Every open job by city area, with pay and employers: [Washington, DC](https://nu
 | WVU Medicine | [Nurse Practitioner Pre Op 1 South](https://nursingjobs.now/jobs/wvu-medicine/nurse-practitioner-pre-op-1-south?utm_source=github&utm_medium=np-jobs-list) | Wheeling, WV |  | Dec 7 |
 | Weatherby Healthcare | [Locums NP - Cardiovascular - Cardiothoracic Surgery Job in West Virginia - Morgantown, WV](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiovascular-cardiothoracic-surgery-job-in-west-virginia-morgantown-wv?utm_source=github&utm_medium=np-jobs-list) | Morgantown, WV | $105 - $138/hour | Nov 30 |
 | Ascension Recovery Services | [Nurse Practitioner](https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Morgantown, WV |  | Nov 6 |
+| WVU Medicine | [PRN Nurse Practitioner](https://nursingjobs.now/jobs/wvu-medicine/prn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Ripley, WV |  | Oct 29 |
 | Weatherby Healthcare | [Locums NP - Hematology Oncology Opportunity - Buckhannon, WV](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hematology-oncology-opportunity-buckhannon-wv?utm_source=github&utm_medium=np-jobs-list) | Buckhannon, WV | $85 - $110/hour | Oct 15 |
 | Marshall Health | [Nurse Practitioner - Marshall Internal Medicine Inpatient Rehabilitation](https://nursingjobs.now/jobs/marshall-health/nurse-practitioner-marshall-internal-medicine-inpatient-rehabilitation?utm_source=github&utm_medium=np-jobs-list) | Huntington, WV |  | Sep 9 |
 | CommuniCare Health Services | [Nurse Practitioner, Adult and/or Gerontology, Part Time](https://nursingjobs.now/jobs/communicare-health-services/nurse-practitioner-adult-and-or-gerontology-part-time?utm_source=github&utm_medium=np-jobs-list) | Rainelle, WV |  | Aug 28 |

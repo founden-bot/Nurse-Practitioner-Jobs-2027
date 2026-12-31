@@ -1,28 +1,31 @@
 ---
 title: "Nurse Practitioner Jobs in Connecticut (2027)"
-description: "53 open nurse practitioner jobs in Connecticut, at UConn Health Community Network Medical Group, Cross Country Healthcare, Hartford HealthCare and others, with the pay each posting states. Updated every day."
+description: "52 open nurse practitioner jobs in Connecticut, at Allara Health, Hartford HealthCare, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Connecticut (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Connecticut by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=CT&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-Every open job by city area, with pay and employers: [Hartford, CT](https://nursingjobs.now/occupations/nurse-practitioner/in/hartford-ct?utm_source=github&utm_medium=np-jobs-list) (17), [Bridgeport, CT](https://nursingjobs.now/occupations/nurse-practitioner/in/bridgeport-ct?utm_source=github&utm_medium=np-jobs-list) (11), [Waterbury, CT](https://nursingjobs.now/occupations/nurse-practitioner/in/waterbury-ct?utm_source=github&utm_medium=np-jobs-list) (10).
+By city: [Hartford](../cities/hartford-ct.md) (5)
 
-**53 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $68.00 and $97.50, with $80.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/connecticut?utm_source=github&utm_medium=np-jobs-list).
+Every open job by city area, with pay and employers: [Hartford, CT](https://nursingjobs.now/occupations/nurse-practitioner/in/hartford-ct?utm_source=github&utm_medium=np-jobs-list) (17), [Bridgeport, CT](https://nursingjobs.now/occupations/nurse-practitioner/in/bridgeport-ct?utm_source=github&utm_medium=np-jobs-list) (10), [Waterbury, CT](https://nursingjobs.now/occupations/nurse-practitioner/in/waterbury-ct?utm_source=github&utm_medium=np-jobs-list) (10).
+
+**52 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $67.25 and $104.38, with $82.75 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/connecticut?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Job in Connecticut - Middletown, CT](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-job-in-connecticut-middletown-ct?utm_source=github&utm_medium=np-jobs-list) | Middletown, CT | $80 - $115/hour | Oct 7 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Hartford, CT](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-hartford-ct?utm_source=github&utm_medium=np-jobs-list) | Hartford, CT |  | Jun 19 |
+| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Waterbury, CT |  | Dec 29 |
+| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | New Britain and New Haven, CT | $78,331-$224,952/yr | Dec 29 |
+| The MedServ Group | [Dermatology Nurse Practitioner](https://nursingjobs.now/jobs/the-medserv-group/dermatology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | New Britain, Redding and 1 more, CT |  | Dec 29 |
 | VITAS Healthcare | [Nurse Practitioner Non-Exempt](https://nursingjobs.now/jobs/vitas-healthcare/nurse-practitioner-non-exempt?utm_source=github&utm_medium=np-jobs-list) | Middlebury, CT |  | Dec 28 |
 | Compassus | [Nurse Practitioner - PPV](https://nursingjobs.now/jobs/compassus/nurse-practitioner-ppv?utm_source=github&utm_medium=np-jobs-list) | Rocky Hill, CT |  | Dec 28 |
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Waterbury, CT |  | Dec 28 |
-| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | New Britain and New Haven, CT | $78,331-$224,952/yr | Dec 28 |
-| The MedServ Group | [Dermatology Nurse Practitioner](https://nursingjobs.now/jobs/the-medserv-group/dermatology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | New Britain, Redding and 1 more, CT |  | Dec 28 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | New London and Middletown, CT |  | Dec 23 |
 | American Physiatry | [Nurse Practitioner](https://nursingjobs.now/jobs/american-physiatry/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Norwalk, CT |  | Dec 23 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Trumbull and North Windham, CT | $118,000-$164,000/yr | Dec 23 |
@@ -49,12 +52,11 @@ Every open job by city area, with pay and employers: [Hartford, CT](https://nurs
 | Hartford HealthCare | [Behavioral Health - Torrington - Nurse Practitioner APRN](https://nursingjobs.now/jobs/hartford-healthcare/behavioral-health-torrington-nurse-practitioner-aprn?utm_source=github&utm_medium=np-jobs-list) | Torrington, CT |  | Nov 11 |
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Oncology - Farmington, CT](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-oncology-farmington-ct?utm_source=github&utm_medium=np-jobs-list) | Farmington, CT |  | Nov 11 |
 | Hartford HealthCare | [Nurse Practitioner (APRN) Behavioral Health / Mental Health – Emergency Department - Hartford, CT](https://nursingjobs.now/jobs/hartford-healthcare/nurse-practitioner-aprn-behavioral-health-mental-health-emergency-department-hartford-ct?utm_source=github&utm_medium=np-jobs-list) | Hartford, CT |  | Nov 3 |
-| Southwest Community Health Center | [APRN Family Practice - Per Diem](https://nursingjobs.now/jobs/southwest-community-health-center/aprn-family-practice-per-diem?utm_source=github&utm_medium=np-jobs-list) | Bridgeport, CT | $80/hr | Oct 6 |
 | ARC Health Partners | [High Earning Potential / PMHNP / Remote and/or Onsite Opportunities – Connecticut](https://nursingjobs.now/jobs/arc-health-partners/high-earning-potential-pmhnp-remote-and-or-onsite-opportunities-connecticut?utm_source=github&utm_medium=np-jobs-list) | Connecticut |  | Sep 30 |
 | UConn Health Community Network Medical Group | [Great Pediatric Nurse Practitioner Opportunity in CT](https://nursingjobs.now/jobs/uconn-health-community-network-medical-group/great-pediatric-nurse-practitioner-opportunity-in-ct?utm_source=github&utm_medium=np-jobs-list) | Waterbury, CT |  | Sep 30 |
 | UConn Health Community Network Medical Group | [CVU APRN/NP and/or PA-UConn Health Waterbury](https://nursingjobs.now/jobs/uconn-health-community-network-medical-group/cvu-aprn-np-and-or-pa-uconn-health-waterbury?utm_source=github&utm_medium=np-jobs-list) | Waterbury, CT |  | Sep 1 |
 | Midi Health | [Nurse Practitioner - Connecticut (Remote)](https://nursingjobs.now/jobs/midi-health/nurse-practitioner-connecticut-remote?utm_source=github&utm_medium=np-jobs-list) | Connecticut | $55 - $75 / hour | Aug 25 |
 | Marathon Health | [Nurse Practitioner - Stamford, CT](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-stamford-ct?utm_source=github&utm_medium=np-jobs-list) | Stamford, CT | $60.00 - $76.00/hr | Jun 29 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Hartford, CT](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-hartford-ct?utm_source=github&utm_medium=np-jobs-list) | Hartford, CT |  | Jun 19 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Connecticut](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-connecticut?utm_source=github&utm_medium=np-jobs-list) | Bridgeport, CT | $180K - $215K | Jun 18 |
+| Ethos Care | [Psychiatric Mental Health Nurse Practitioner - CT](https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-ct?utm_source=github&utm_medium=np-jobs-list) | Hartford, CT |  | Sep 29, 2022 |
 

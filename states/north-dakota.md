@@ -1,22 +1,26 @@
 ---
 title: "Nurse Practitioner Jobs in North Dakota (2027)"
-description: "20 open nurse practitioner jobs in North Dakota, at Advantmed, Valor Healthcare, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
+description: "22 open nurse practitioner jobs in North Dakota, at Advantmed, Valor Healthcare, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in North Dakota (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in North Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=ND&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Bismarck](../cities/bismarck-nd.md) (5), [Fargo](../cities/fargo-nd.md) (5)
 
-**20 open in North Dakota. Updated Dec 29, 2026.** The 16 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/north-dakota?utm_source=github&utm_medium=np-jobs-list).
+Every open job by city area, with pay and employers: [Bismarck, ND](https://nursingjobs.now/occupations/nurse-practitioner/in/bismarck-nd?utm_source=github&utm_medium=np-jobs-list) (7).
+
+**22 open in North Dakota. Updated Dec 30, 2026.** The 18 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/north-dakota?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| UnitedHealth Group | [Part-Time Nurse Practitioner, HouseCalls - Grand Forks County, ND](https://nursingjobs.now/jobs/unitedhealth-group/part-time-nurse-practitioner-housecalls-grand-forks-county-nd?utm_source=github&utm_medium=np-jobs-list) | Grand Forks, ND |  | Dec 29 |
+| UnitedHealth Group | [Part-Time Nurse Practitioner, HouseCalls - Morton, Burleigh Counties ND](https://nursingjobs.now/jobs/unitedhealth-group/part-time-nurse-practitioner-housecalls-morton-burleigh-counties-nd?utm_source=github&utm_medium=np-jobs-list) | Mandan, ND |  | Dec 29 |
 | LMMC | [Nurse Practitioner](https://nursingjobs.now/jobs/lmmc/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | North Dakota, ND |  | Dec 28 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | North Dakota |  | Dec 28 |
 | Valor Healthcare | [Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/valor-healthcare/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Williston, ND |  | Dec 20 |

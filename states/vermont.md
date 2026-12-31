@@ -1,19 +1,19 @@
 ---
 title: "Nurse Practitioner Jobs in Vermont (2027)"
-description: "17 open nurse practitioner jobs in Vermont, at MedElite Group, UVM Health, Brattleboro Memorial Hospital and others, with the pay each posting states. Updated every day."
+description: "17 open nurse practitioner jobs in Vermont, at Northeastern Vermont Regional Hospital, Brattleboro Memorial Hospital, MedElite Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Vermont (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Vermont by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=VT&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 Every open job by city area, with pay and employers: [Burlington, VT](https://nursingjobs.now/occupations/nurse-practitioner/in/burlington-vt?utm_source=github&utm_medium=np-jobs-list) (8).
 
-**17 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $71.25 and $80.54, with $76.40 in the middle. The 17 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/vermont?utm_source=github&utm_medium=np-jobs-list).
+**17 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $71.25 and $80.54, with $76.40 in the middle. The 17 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/vermont?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -27,11 +27,11 @@ Every open job by city area, with pay and employers: [Burlington, VT](https://nu
 | Novella Infusion | [Nurse Practitioner - Two days a week - Burlington, VT](https://nursingjobs.now/jobs/novella-infusion/nurse-practitioner-two-days-a-week-burlington-vt?utm_source=github&utm_medium=np-jobs-list) | Burlington, VT | $65-$70/hr | Dec 3 |
 | Premier Rehab & Healthcare at Burlington | [Physician or Nurse Practitioner](https://nursingjobs.now/jobs/premier-rehab-and-healthcare-at-burlington/physician-or-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Burlington, VT |  | Dec 3 |
 | UVM Health | [Memory Care (Neurology) Nurse Practitioner - UVMMC](https://nursingjobs.now/jobs/uvm-health/memory-care-neurology-nurse-practitioner-uvmmc?utm_source=github&utm_medium=np-jobs-list) | Colchester, VT | $67.20 - $93.87/hour | Nov 24 |
-| Brattleboro Memorial Hospital | [Nurse Practitioner - Primary Care](https://nursingjobs.now/jobs/brattleboro-memorial-hospital/nurse-practitioner-primary-care?utm_source=github&utm_medium=np-jobs-list) | Brattleboro, VT | $125000-$150000/yr | Nov 11 |
+| Brattleboro Memorial Hospital | [Primary Care Nurse Practitioner / Full Time / Brattleboro Memorial Hospital](https://nursingjobs.now/jobs/brattleboro-memorial-hospital/primary-care-nurse-practitioner-full-time-brattleboro-memorial-hospital?utm_source=github&utm_medium=np-jobs-list) | Brattleboro, VT | $125000-$150000/yr | Nov 11 |
 | Northeastern Vermont Regional Hospital | [Nurse Practitioner - Hospitalist (Nocturnist)](https://nursingjobs.now/jobs/northeastern-vermont-regional-hospital/nurse-practitioner-hospitalist-nocturnist?utm_source=github&utm_medium=np-jobs-list) | St. Johnsbury, VT | $175000-$185000/year | Nov 11 |
 | Gifford Health Care | [Nurse Practitioner](https://nursingjobs.now/jobs/gifford-health-care/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Randolph, VT | $50-$82/hr | Sep 30 |
 | Lamoille Health Partners | [Nurse Practitioner](https://nursingjobs.now/jobs/lamoille-health-partners/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Morrisville, VT | $118500-$150000/yr | Sep 25 |
-| Brattleboro Memorial Hospital | [NURSE PRACTITIONER (Urology)](https://nursingjobs.now/jobs/brattleboro-memorial-hospital/nurse-practitioner-urology?utm_source=github&utm_medium=np-jobs-list) | Brattleboro, VT | $115000-$135000/yr | Sep 9 |
+| Brattleboro Memorial Hospital | [Urology Nurse Practitioner / Full Time / Brattleboro Memorial Hospital](https://nursingjobs.now/jobs/brattleboro-memorial-hospital/urology-nurse-practitioner-full-time-brattleboro-memorial-hospital?utm_source=github&utm_medium=np-jobs-list) | Brattleboro, VT | $115000-$135000/yr | Sep 9 |
 | Northeastern Vermont Regional Hospital | [Nurse Practitioner](https://nursingjobs.now/jobs/northeastern-vermont-regional-hospital/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | St. Johnsbury, VT | $70.33-$82.47/hr | Aug 25 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Vermont](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-vermont?utm_source=github&utm_medium=np-jobs-list) | Vermont | $180K - $215K | Mar 20 |
 

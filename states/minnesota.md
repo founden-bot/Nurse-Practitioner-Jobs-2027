@@ -1,28 +1,28 @@
 ---
 title: "Nurse Practitioner Jobs in Minnesota (2027)"
-description: "57 open nurse practitioner jobs in Minnesota, at Vohra Wound Physicians, Allina Health, Children's Minnesota and others, with the pay each posting states. Updated every day."
+description: "58 open nurse practitioner jobs in Minnesota, at Fairview Health Services, HealthPartners, Vohra Wound Physicians and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Minnesota (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Minnesota by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=MN&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Minneapolis](../cities/minneapolis-mn.md) (9), [Duluth](../cities/duluth-mn.md) (5), [St. Paul](../cities/st-paul-mn.md) (5)
+By city: [Minneapolis](../cities/minneapolis-mn.md) (8), [Duluth](../cities/duluth-mn.md) (5), [St. Paul](../cities/st-paul-mn.md) (5)
 
-Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/nurse-practitioner/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=np-jobs-list) (34), [Sioux Falls, SD](https://nursingjobs.now/occupations/nurse-practitioner/in/sioux-falls-sd?utm_source=github&utm_medium=np-jobs-list) (8).
+Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/nurse-practitioner/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=np-jobs-list) (35), [Sioux Falls, SD](https://nursingjobs.now/occupations/nurse-practitioner/in/sioux-falls-sd?utm_source=github&utm_medium=np-jobs-list) (8).
 
-**57 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $73.55 and $103.38, with $88.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/minnesota?utm_source=github&utm_medium=np-jobs-list).
+**58 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $73.55 and $103.38, with $88.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/minnesota?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locum Tenens NP - Neurosurgery Job in Minnesota - Duluth, MN](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neurosurgery-job-in-minnesota-duluth-mn?utm_source=github&utm_medium=np-jobs-list) | Duluth, MN | $90 - $119/hour | Oct 7 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Sleepy Eye, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-sleepy-eye-mn?utm_source=github&utm_medium=np-jobs-list) | Sleepy Eye, MN |  | Sep 25 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Worthington, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-worthington-mn?utm_source=github&utm_medium=np-jobs-list) | Worthington, MN |  | Aug 10 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Jackson, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-jackson-mn?utm_source=github&utm_medium=np-jobs-list) | Jackson, MN |  | Aug 10 |
+| HealthPartners | [Palliative Care Nurse Practitioner - Oncology](https://nursingjobs.now/jobs/healthpartners/palliative-care-nurse-practitioner-oncology?utm_source=github&utm_medium=np-jobs-list) | Stillwater, MN | $111000-$166600/yr | Dec 29 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Minnesota |  | Dec 28 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Duluth, MN |  | Dec 23 |
 | Allina Health | [Nurse Practitioner - Women's Health](https://nursingjobs.now/jobs/allina-health/nurse-practitioner-women-s-health?utm_source=github&utm_medium=np-jobs-list) | Eagan and St. Paul, MN | $129,400 to $145,000 per year | Dec 23 |
@@ -55,8 +55,8 @@ Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](
 | ARC Health Partners | [High Earning Potential / PMHNP / Remote and/or Onsite Opportunities – Minnesota](https://nursingjobs.now/jobs/arc-health-partners/high-earning-potential-pmhnp-remote-and-or-onsite-opportunities-minnesota?utm_source=github&utm_medium=np-jobs-list) | Minnesota |  | Sep 30 |
 | Sanford Health | [APP - Nurse Practitioner / Dermatology / Thief River Falls](https://nursingjobs.now/jobs/sanford-health/app-nurse-practitioner-dermatology-thief-river-falls?utm_source=github&utm_medium=np-jobs-list) | Thief River Falls, MN |  | Sep 15 |
 | DaVita | [Nurse Practitioner- Minneapolis/St Paul, MN- Hybrid Remote](https://nursingjobs.now/jobs/davita/nurse-practitioner-minneapolis-st-paul-mn-hybrid-remote?utm_source=github&utm_medium=np-jobs-list) | Minneapolis, MN | $118000-$160000/yr | Sep 14 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Jackson, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-jackson-mn?utm_source=github&utm_medium=np-jobs-list) | Jackson, MN |  | Aug 10 |
 | Weatherby Healthcare | [Locums NP - Cardiovascular - Cardiothoracic Surgery Job Opportunity in Minnesota - Duluth, MN](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiovascular-cardiothoracic-surgery-job-opportunity-in-minnesota-duluth-mn?utm_source=github&utm_medium=np-jobs-list) | Duluth, MN | $110 - $125/hour | Jul 29 |
 | GuideStar Eldercare | [Psychiatric Mental Health Nurse Practitioner](https://nursingjobs.now/jobs/guidestar-eldercare/psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Minneapolis, MN |  | Jul 20 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Minnesota](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-minnesota?utm_source=github&utm_medium=np-jobs-list) | Rochester, MN | $180K - $215K | Mar 20 |
-| Midi Health | [Nurse Practitioner - Minnesota (MN) (Remote)](https://nursingjobs.now/jobs/midi-health/nurse-practitioner-minnesota-mn-remote?utm_source=github&utm_medium=np-jobs-list) | Minneapolis, MN | $55 - $75 / hour | Sep 19, 2024 |
 

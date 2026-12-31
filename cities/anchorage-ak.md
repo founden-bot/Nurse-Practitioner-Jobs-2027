@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in Anchorage, AK (2027)"
-description: "12 open nurse practitioner jobs in Anchorage, Alaska, with the pay each posting states. Updated every day."
+description: "11 open nurse practitioner jobs in Anchorage, Alaska, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Anchorage, AK (2027)
 
-**12 open nurse practitioner jobs in Anchorage, AK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 14 nurse practitioner jobs in the Anchorage, AK area](https://nursingjobs.now/occupations/nurse-practitioner/in/anchorage-ak?utm_source=github&utm_medium=np-jobs-list).
+**11 open nurse practitioner jobs in Anchorage, AK, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 13 nurse practitioner jobs in the Anchorage, AK area](https://nursingjobs.now/occupations/nurse-practitioner/in/anchorage-ak?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Alaska](../states/alaska.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=AK&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
@@ -19,9 +19,8 @@ description: "12 open nurse practitioner jobs in Anchorage, Alaska, with the pay
 | Compassus | [Hospice Nurse Practitioner - PPV](https://nursingjobs.now/jobs/compassus/hospice-nurse-practitioner-ppv?utm_source=github&utm_medium=np-jobs-list) |  | Dec 10 |
 | Weatherby Healthcare | [Locums NP - Internal Medicine Position - Anchorage, AK](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-internal-medicine-position-anchorage-ak?utm_source=github&utm_medium=np-jobs-list) |  | Dec 10 |
 | Mosaic Health | [Nurse Practitioner (Primary Care) – Anchorage, Alaska / Vera Whole Health](https://nursingjobs.now/jobs/mosaic-health/nurse-practitioner-primary-care-anchorage-alaska-vera-whole-health?utm_source=github&utm_medium=np-jobs-list) | $119,313.00 - $178,968.00/year | Dec 8 |
-| Mosaic Health | [Nurse Practitioner](https://nursingjobs.now/jobs/mosaic-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | $119,313.00 - $178,968.00/year | Sep 29 |
 | Alaska Native Tribal Health Consortium | [Nurse Practitioner - Oncology - PRN](https://nursingjobs.now/jobs/alaska-native-tribal-health-consortium/nurse-practitioner-oncology-prn?utm_source=github&utm_medium=np-jobs-list) |  | Sep 25 |
 | Mosaic Health | [Nurse Practitioner - Primary Care - Anchorage, AK - Vera Whole Health](https://nursingjobs.now/jobs/mosaic-health/nurse-practitioner-primary-care-anchorage-ak-vera-whole-health?utm_source=github&utm_medium=np-jobs-list) | $108,466.00 - $162,698.00/year | Sep 9 |
 | Alaska Native Tribal Health Consortium | [Advanced Nurse Practitioner - Endocrinology - PRN](https://nursingjobs.now/jobs/alaska-native-tribal-health-consortium/advanced-nurse-practitioner-endocrinology-prn?utm_source=github&utm_medium=np-jobs-list) |  | May 1 |
-| Marathon Health | [Nurse Practitioner - Anchorage, AK](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-anchorage-ak?utm_source=github&utm_medium=np-jobs-list) |  | Mar 5 |
+| Marathon Health | [Nurse Practitioner - Anchorage, AK](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-anchorage-ak?utm_source=github&utm_medium=np-jobs-list) |  | Mar 5, 2026 |
 | Alaska Native Tribal Health Consortium | [Nurse Practitioner - Hospitalist - $15,000 Sign On Bonus](https://nursingjobs.now/jobs/alaska-native-tribal-health-consortium/nurse-practitioner-hospitalist-15-000-sign-on-bonus?utm_source=github&utm_medium=np-jobs-list) |  | Feb 19, 2026 |

@@ -1,21 +1,21 @@
 ---
 title: "Nurse Practitioner Jobs in Wisconsin (2027)"
-description: "71 open nurse practitioner jobs in Wisconsin, at Weatherby Healthcare, Mercyhealth, Marathon Health and others, with the pay each posting states. Updated every day."
+description: "71 open nurse practitioner jobs in Wisconsin, at Weatherby Healthcare, Marathon Health, Mercyhealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Wisconsin (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Wisconsin by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=WI&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Milwaukee](../cities/milwaukee-wi.md) (6)
 
-Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/nurse-practitioner/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=np-jobs-list) (34), [Milwaukee, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/milwaukee-wi?utm_source=github&utm_medium=np-jobs-list) (18), [Janesville, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/janesville-wi?utm_source=github&utm_medium=np-jobs-list) (12), [Madison, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/madison-wi?utm_source=github&utm_medium=np-jobs-list) (8).
+Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/nurse-practitioner/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=np-jobs-list) (35), [Milwaukee, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/milwaukee-wi?utm_source=github&utm_medium=np-jobs-list) (18), [Janesville, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/janesville-wi?utm_source=github&utm_medium=np-jobs-list) (12), [Madison, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/madison-wi?utm_source=github&utm_medium=np-jobs-list) (8).
 
-**71 open in Wisconsin. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $64.08 and $86.25, with $74.50 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/wisconsin?utm_source=github&utm_medium=np-jobs-list).
+**71 open in Wisconsin. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $64.08 and $86.25, with $74.50 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/wisconsin?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -23,8 +23,6 @@ Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](
 | Weatherby Healthcare | [Locums NP - Emergency Medicine Opportunity in Wisconsin - Medford, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-opportunity-in-wisconsin-medford-wi?utm_source=github&utm_medium=np-jobs-list) | Medford, WI | $75 - $121/hour | Nov 9 |
 | Weatherby Healthcare | [Locums NP - Emergency Medicine Opportunity in Wisconsin - Rhinelander, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-opportunity-in-wisconsin-rhinelander-wi?utm_source=github&utm_medium=np-jobs-list) | Rhinelander, WI | $75 - $121/hour | Oct 22 |
 | Weatherby Healthcare | [Locums NP - Neurosurgery Position in Wisconsin - Wausau, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neurosurgery-position-in-wisconsin-wausau-wi?utm_source=github&utm_medium=np-jobs-list) | Wausau, WI | $90 - $119/hour | Oct 20 |
-| Weatherby Healthcare | [Locum Tenens NP - Urology Position in Wisconsin - Marshfield, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-urology-position-in-wisconsin-marshfield-wi?utm_source=github&utm_medium=np-jobs-list) | Marshfield, WI | $75 - $100/hour | Oct 13 |
-| Weatherby Healthcare | [Locums NP - Emergency Medicine Position in Wisconsin - Marshfield, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-position-in-wisconsin-marshfield-wi?utm_source=github&utm_medium=np-jobs-list) | Marshfield, WI | $75 - $121/hour | Sep 2 |
 | Weatherby Healthcare | [Locums NP - Urgent Care Job in Wisconsin - Rhinelander, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-urgent-care-job-in-wisconsin-rhinelander-wi?utm_source=github&utm_medium=np-jobs-list) | Rhinelander, WI | $75 - $95/hour | Feb 6, 2026 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Platteville,WI](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-platteville-wi?utm_source=github&utm_medium=np-jobs-list) | Platteville, WI |  | Sep 23, 2025 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Wisconsin |  | Dec 28 |
@@ -43,7 +41,7 @@ Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](
 | UnitedHealth Group | [FCP Nurse Practitioner](https://nursingjobs.now/jobs/unitedhealth-group/fcp-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Milwaukee, WI | $109,500 - $164,000/year | Dec 16 |
 | Mercyhealth | [Neonatal Nurse Practitioner - Rockford, IL $145,000 - $165,000](https://nursingjobs.now/jobs/mercyhealth/neonatal-nurse-practitioner-rockford-il-145-000-165-000?utm_source=github&utm_medium=np-jobs-list) | Janesville, WI | $145,000 - $165,000/year | Dec 15 |
 | Mercyhealth | [PRN Neonatal Nurse Practitioner - Janesville, WI](https://nursingjobs.now/jobs/mercyhealth/prn-neonatal-nurse-practitioner-janesville-wi?utm_source=github&utm_medium=np-jobs-list) | Janesville, WI | $69 - $80 hourly | Dec 15 |
-| Relief Mental Health | [Psychiatric Nurse Practitioner (PMHNP) - Middleton](https://nursingjobs.now/jobs/relief-mental-health/psychiatric-nurse-practitioner-pmhnp-middleton?utm_source=github&utm_medium=np-jobs-list) | Middleton, WI | $120000-$150000/yr | Dec 13 |
+| Relief Mental Health | [PMHNP - Middleton](https://nursingjobs.now/jobs/relief-mental-health/pmhnp-middleton?utm_source=github&utm_medium=np-jobs-list) | Middleton, WI | $120000-$150000/yr | Dec 13 |
 | Marathon Health | [PRN Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Dodgeville, WI | $52-$77/hr | Dec 11 |
 | Weatherby Healthcare | [Locum Tenens NP - Emergency Medicine Opportunity - Medford, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-emergency-medicine-opportunity-medford-wi?utm_source=github&utm_medium=np-jobs-list) | Medford, WI |  | Dec 11 |
 | Weatherby Healthcare | [Locums NP - Cardiology Position - Wausau, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiology-position-wausau-wi?utm_source=github&utm_medium=np-jobs-list) | Wausau, WI |  | Dec 11 |

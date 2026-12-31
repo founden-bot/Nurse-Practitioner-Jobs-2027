@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in Arizona (2027)"
-description: "130 open nurse practitioner jobs in Arizona, at Weatherby Healthcare, UnitedHealth Group, CVS Health and others, with the pay each posting states. Updated every day."
+description: "129 open nurse practitioner jobs in Arizona, at Allara Health, CVS Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Arizona (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Arizona by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=AZ&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,18 +15,20 @@ By city: [Tucson](../cities/tucson-az.md) (11), [Phoenix](../cities/phoenix-az.m
 
 Every open job by city area, with pay and employers: [Tucson, AZ](https://nursingjobs.now/occupations/nurse-practitioner/in/tucson-az?utm_source=github&utm_medium=np-jobs-list) (66), [Phoenix, AZ](https://nursingjobs.now/occupations/nurse-practitioner/in/phoenix-az?utm_source=github&utm_medium=np-jobs-list) (38).
 
-**130 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $70.38 and $90.00, with $84.00 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/arizona?utm_source=github&utm_medium=np-jobs-list).
+**129 open in Arizona. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $70.38 and $90.00, with $84.00 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/arizona?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locums NP - Neurology Position in Arizona - Prescott, AZ](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neurology-position-in-arizona-prescott-az?utm_source=github&utm_medium=np-jobs-list) | Prescott, AZ | $80 - $100/hour | Nov 20 |
 | Kingman Regional Medical Center | [Pulmonology Nurse Practitioner](https://nursingjobs.now/jobs/kingman-regional-medical-center/pulmonology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Kingman, AZ |  | Nov 17 |
-| Weatherby Healthcare | [Locum Tenens NP - Neonatology Position in Arizona - Tucson, AZ](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-position-in-arizona-tucson-az?utm_source=github&utm_medium=np-jobs-list) | Tucson, AZ | $80 - $105/hour | Oct 13 |
-| Compassus | [Nurse Practitioner - PPV](https://nursingjobs.now/jobs/compassus/nurse-practitioner-ppv?utm_source=github&utm_medium=np-jobs-list) | Yuma, AZ |  | Dec 28 |
+| Optima Medical | [Nurse Practitioner – New Grads Welcome](https://nursingjobs.now/jobs/optima-medical/nurse-practitioner-new-grads-welcome?utm_source=github&utm_medium=np-jobs-list) | Prescott, Prescott Valley and 4 more, AZ |  | Jul 27 |
+| HealthCare Support | [Direct Hire Nurse Practitioner - NP - Tucson, AZ](https://nursingjobs.now/jobs/healthcare-support/direct-hire-nurse-practitioner-np-tucson-az?utm_source=github&utm_medium=np-jobs-list) | Tucson, AZ |  | Dec 29 |
+| HealthCare Support | [Direct Hire Nurse Practitioner - NP - Casa Grande, AZ](https://nursingjobs.now/jobs/healthcare-support/direct-hire-nurse-practitioner-np-casa-grande-az?utm_source=github&utm_medium=np-jobs-list) | Casa Grande, AZ |  | Dec 29 |
+| HealthCare Support | [Direct Hire Nurse Practitioner - NP - Peoria, AZ](https://nursingjobs.now/jobs/healthcare-support/direct-hire-nurse-practitioner-np-peoria-az?utm_source=github&utm_medium=np-jobs-list) | Peoria, AZ |  | Dec 29 |
+| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Tucson, AZ |  | Dec 29 |
+| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Tucson and Phoenix, AZ | $78,331-$224,952/yr | Dec 29 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Arizona |  | Dec 28 |
 | ArchWell Health | [Physicians - Nurse Practitioner](https://nursingjobs.now/jobs/archwell-health/physicians-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Tucson, AZ |  | Dec 28 |
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Tucson, AZ |  | Dec 28 |
-| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Tucson and Phoenix, AZ | $78,331-$224,952/yr | Dec 28 |
 | UnitedHealth Group | [Part-time Nurse Practitioner, HouseCalls - Graham County, AZ](https://nursingjobs.now/jobs/unitedhealth-group/part-time-nurse-practitioner-housecalls-graham-county-az?utm_source=github&utm_medium=np-jobs-list) | Safford, AZ |  | Dec 24 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Show Low and Green Valley, AZ |  | Dec 23 |
 | Copa Health | [Psych Nurse Practitioner West Valley](https://nursingjobs.now/jobs/copa-health/psych-nurse-practitioner-west-valley?utm_source=github&utm_medium=np-jobs-list) | Peoria, AZ |  | Dec 23 |
@@ -53,13 +55,11 @@ Every open job by city area, with pay and employers: [Tucson, AZ](https://nursin
 | VitalCaring | [Palliative Nurse Practitioner - PRN](https://nursingjobs.now/jobs/vitalcaring/palliative-nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Chandler, AZ |  | Dec 10 |
 | Warrior Vets Medical Services | [Nurse Practitioner - WarriorVets Medical Services, PLLC -Sierra Vista, AZ](https://nursingjobs.now/jobs/warrior-vets-medical-services/nurse-practitioner-warriorvets-medical-services-pllc-sierra-vista-az?utm_source=github&utm_medium=np-jobs-list) | Sierra Vista, AZ | up to $150 Per Hour | Dec 10 |
 | Cell Staff | [Nurse Practitioner - Corrections - Phoenix, AZ - $4077.00 - Job ID: 74416](https://nursingjobs.now/jobs/cell-staff/nurse-practitioner-corrections-phoenix-az-4077-00-job-id-74416?utm_source=github&utm_medium=np-jobs-list) | Phoenix, AZ |  | Dec 10 |
-| HealthCare Support | [Direct Hire Nurse Practitioner - NP - Peoria, AZ](https://nursingjobs.now/jobs/healthcare-support/direct-hire-nurse-practitioner-np-peoria-az?utm_source=github&utm_medium=np-jobs-list) | Peoria, AZ |  | Dec 9 |
 | Community Medical Services | [Part Time Nurse Practitioner](https://nursingjobs.now/jobs/community-medical-services/part-time-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Phoenix, AZ |  | Dec 7 |
-| VitalCaring | [Hospice Nurse Practitioner](https://nursingjobs.now/jobs/vitalcaring/hospice-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Tucson, AZ |  | Dec 7 |
 | City of Hope | [Nurse Practitioner](https://nursingjobs.now/jobs/city-of-hope/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Prescott, AZ |  | Dec 4 |
 | Weatherby Healthcare | [Locum Tenens Radiology or Interventional Radiology Nurse Practitioner Job - Phoenix, AZ](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-radiology-or-interventional-radiology-nurse-practitioner-job-phoenix-az?utm_source=github&utm_medium=np-jobs-list) | Phoenix, AZ |  | Dec 4 |
 | Community Medical Services | [Nurse Practitioner](https://nursingjobs.now/jobs/community-medical-services/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Phoenix, AZ |  | Dec 2 |
 | El Rio Health | [Rural Urgent Care Nurse Practitioner (Elk Ridge) - Williams - SDC](https://nursingjobs.now/jobs/el-rio-health/rural-urgent-care-nurse-practitioner-elk-ridge-williams-sdc?utm_source=github&utm_medium=np-jobs-list) | Williams, AZ |  | Dec 2 |
 | UnitedHealth Group | [Hospice Nurse Practitioner Per Diem (PRN) - Sierra Vista, AZ](https://nursingjobs.now/jobs/unitedhealth-group/hospice-nurse-practitioner-per-diem-prn-sierra-vista-az?utm_source=github&utm_medium=np-jobs-list) | Sierra Vista, AZ | $52.64 - $78.85 per hour | Dec 1 |
-| HealthCare Support | [Direct Hire Nurse Practitioner - NP - Casa Grande, AZ](https://nursingjobs.now/jobs/healthcare-support/direct-hire-nurse-practitioner-np-casa-grande-az?utm_source=github&utm_medium=np-jobs-list) | Casa Grande, AZ |  | Nov 30 |
+| VitalCaring | [Hospice Nurse Practitioner - PRN](https://nursingjobs.now/jobs/vitalcaring/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Tucson, AZ |  | Nov 25 |
 

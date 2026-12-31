@@ -1,13 +1,13 @@
 ---
 title: "Pediatric Nurse Practitioner (PNP) Jobs (2027)"
-description: "36 open jobs whose title says pediatric nurse practitioner (PNP), with the place and the pay each posting states. Updated every day."
+description: "34 open jobs whose title says pediatric nurse practitioner (PNP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Pediatric Nurse Practitioner (PNP) Jobs (2027)
 
-**36 open jobs whose title names this work, in 19 states and Washington, DC. Updated Dec 29, 2026.**
+**34 open jobs whose title names this work, in 18 states and Washington, DC. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Pediatric nurse practitioner (PNP) pay, state by state](https://nursingjobs.now/salaries/pediatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -15,12 +15,10 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CHRISTUS Health | [Nurse Practitioner - Outpatient Pediatrics - Santa Fe, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-outpatient-pediatrics-santa-fe-nm?utm_source=github&utm_medium=np-jobs-list) | Santa Fe, NM |  | Dec 23 |
 | Weatherby Healthcare | [Locum Tenens NP - Pediatrics Job in California - Visalia, CA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-pediatrics-job-in-california-visalia-ca?utm_source=github&utm_medium=np-jobs-list) | Visalia, CA |  | Dec 2 |
 | Weatherby Healthcare | [Locums NP - Pediatric Hospitalist Job Opportunity in Pennsylvania - Philadelphia, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-pediatric-hospitalist-job-opportunity-in-pennsylvania-philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) | Philadelphia, PA | $70 - $90/hour | Dec 2 |
-| CHRISTUS Health | [PNP, Pediatric Nurse Practitioner - PRN - Beaumont, TX](https://nursingjobs.now/jobs/christus-health/pnp-pediatric-nurse-practitioner-prn-beaumont-tx?utm_source=github&utm_medium=np-jobs-list) | Beaumont, TX |  | Oct 27 |
-| CHRISTUS Health | [Nurse Practitioner - Pediatrics - Alamogordo, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-pediatrics-alamogordo-nm?utm_source=github&utm_medium=np-jobs-list) | Alamogordo, NM |  | Jul 22 |
 | University of Mississippi Medical Center | [PRN - Nurse Practitioner - Pediatric Critical Care - Department of Pediatrics](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/prn-nurse-practitioner-pediatric-critical-care-department-of-pediatrics?utm_source=github&utm_medium=np-jobs-list) | Jackson, MS |  | Dec 28 |
+| CHRISTUS Health | [Nurse Practitioner - Outpatient Pediatrics - Santa Fe, NM](https://nursingjobs.now/jobs/christus-health/nurse-practitioner-outpatient-pediatrics-santa-fe-nm?utm_source=github&utm_medium=np-jobs-list) | Santa Fe, NM |  | Dec 23 |
 | GHR Healthcare | [Travel NP Pediatrics- Oakland, California - Oakland, CA](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-pediatrics-oakland-california-oakland-ca?utm_source=github&utm_medium=np-jobs-list) | Oakland, CA | $5600-$6000/wk | Dec 22 |
 | MultiCare Health System | [ARNP Peds Hematology](https://nursingjobs.now/jobs/multicare-health-system/arnp-peds-hematology?utm_source=github&utm_medium=np-jobs-list) | Tacoma, WA | $153,922.00 - $161,373.00/year | Dec 22 |
 | Shriners Children's | [Pediatric Nurse Practitioner - Inpatient](https://nursingjobs.now/jobs/shriners-childrens/pediatric-nurse-practitioner-inpatient?utm_source=github&utm_medium=np-jobs-list) | Philadelphia, PA |  | Dec 22 |

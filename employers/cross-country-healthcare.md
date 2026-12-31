@@ -5,9 +5,9 @@ description: "Open nurse practitioner jobs at Cross Country Healthcare, with the
 
 # Cross Country Healthcare: nurse practitioner jobs (2027)
 
-**30 open nurse practitioner jobs at Cross Country Healthcare, from its own job site. Updated Dec 29, 2026.** [Cross Country Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**31 open nurse practitioner jobs at Cross Country Healthcare, from its own job site. Updated Dec 30, 2026.** [Cross Country Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All nurse practitioner jobs](../README.md)
 
@@ -17,7 +17,8 @@ description: "Open nurse practitioner jobs at Cross Country Healthcare, with the
 | [Locum Tenens Nurse Practitioner - Hospital Medicine - Cadillac, MI](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-cadillac-mi?utm_source=github&utm_medium=np-jobs-list) | Cadillac, MI |  | Dec 23 |
 | [Locum Tenens Nurse Practitioner - Emergency Medicine - La Grande, OR](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-emergency-medicine-la-grande-or?utm_source=github&utm_medium=np-jobs-list) | La Grande, OR |  | Dec 22 |
 | [Locum Tenens Nurse Practitioner - Emergency Medicine - Lafayette, LA](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-emergency-medicine-lafayette-la?utm_source=github&utm_medium=np-jobs-list) | Lafayette, LA |  | Dec 22 |
-| [Locum Tenens Nurse Practitioner - Urgent Care - Baytown, TX](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-urgent-care-baytown-tx?utm_source=github&utm_medium=np-jobs-list) | Baytown, TX |  | Dec 22 |
+| [Locum Tenens Nurse Practitioner - Hospital Medicine - Meridian, MS](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-meridian-ms?utm_source=github&utm_medium=np-jobs-list) | Meridian, MS |  | Dec 22 |
+| [Locum Tenens Nurse Practitioner - Hospital Medicine - Southaven, MS](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-southaven-ms?utm_source=github&utm_medium=np-jobs-list) | Southaven, MS |  | Dec 22 |
 | [Locum Tenens Nurse Practitioner - Cardiology - Fredericksburg, VA](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-cardiology-fredericksburg-va?utm_source=github&utm_medium=np-jobs-list) | Fredericksburg, VA |  | Dec 21 |
 | [Locum Tenens Nurse Practitioner - Emergency Medicine - Norton, VA](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-emergency-medicine-norton-va?utm_source=github&utm_medium=np-jobs-list) | Norton, VA |  | Dec 21 |
 | [Locum Tenens Nurse Practitioner - Neonatal - Hershey, PA](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-neonatal-hershey-pa?utm_source=github&utm_medium=np-jobs-list) | Hershey, PA |  | Dec 21 |

@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in Utah (2027)"
-description: "20 open nurse practitioner jobs in Utah, at LifeStance Health, First Step House, Intermountain Health and others, with the pay each posting states. Updated every day."
+description: "20 open nurse practitioner jobs in Utah, at LifeStance Health, First Step House, GHR Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Utah (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New nurse practitioner jobs in Utah by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=UT&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,15 +15,15 @@ By city: [Salt Lake City](../cities/salt-lake-city-ut.md) (11)
 
 Every open job by city area, with pay and employers: [Salt Lake City, UT](https://nursingjobs.now/occupations/nurse-practitioner/in/salt-lake-city-ut?utm_source=github&utm_medium=np-jobs-list) (17).
 
-**20 open in Utah. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $64.38 and $71.38, with $69.19 in the middle. The 20 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/utah?utm_source=github&utm_medium=np-jobs-list).
+**20 open in Utah. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $64.38 and $71.38, with $69.19 in the middle. The 20 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/utah?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifeStance Health | [Psychiatric Mental Health Nurse Practitioner- Outpatient](https://nursingjobs.now/jobs/lifestance-health/psychiatric-mental-health-nurse-practitioner-outpatient?utm_source=github&utm_medium=np-jobs-list) | Draper and Lehi, UT | $169,000-$251,000/yr | Dec 29 |
 | Volunteers Of America, Utah | [Psychiatric Nurse Practitioner (PMHNP) - Full Time & Part Time](https://nursingjobs.now/jobs/volunteers-of-america-utah/psychiatric-nurse-practitioner-pmhnp-full-time-part-time?utm_source=github&utm_medium=np-jobs-list) | Salt Lake City, UT | $130000-$140000/yr | Dec 25 |
 | GHR Healthcare | [Travel NP Primary Care- Salt Lake City, Utah - Salt Lake City, UT](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-primary-care-salt-lake-city-utah-salt-lake-city-ut?utm_source=github&utm_medium=np-jobs-list) | Salt Lake City, UT | $3620-$4280/wk | Dec 23 |
 | GHR Healthcare | [Travel NP Neonatal- Salt Lake City, Utah - Salt Lake City, UT](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-neonatal-salt-lake-city-utah-salt-lake-city-ut?utm_source=github&utm_medium=np-jobs-list) | Salt Lake City, UT | $3960-$4250/wk | Dec 18 |
 | LifeStance Health | [Psychiatric Mental Health Nurse Practitioner with experience - Outpatient](https://nursingjobs.now/jobs/lifestance-health/psychiatric-mental-health-nurse-practitioner-with-experience-outpatient?utm_source=github&utm_medium=np-jobs-list) | Pleasant Grove and Salt Lake City, UT | $196000-251000 per year | Dec 17 |
-| LifeStance Health | [Psychiatric Mental Health Nurse Practitioner - Outpatient](https://nursingjobs.now/jobs/lifestance-health/psychiatric-mental-health-nurse-practitioner-outpatient?utm_source=github&utm_medium=np-jobs-list) | Lehi and Draper, UT | $169,000-$251,000/yr | Dec 17 |
 | Allevio Care | [Nurse Practitioner](https://nursingjobs.now/jobs/allevio-care/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Tooele, UT |  | Dec 17 |
 | Intermountain Health | [Nurse Practitioner Urology](https://nursingjobs.now/jobs/intermountain-health/nurse-practitioner-urology?utm_source=github&utm_medium=np-jobs-list) | Murray, UT | $62.24 - $79.52/hour | Dec 17 |
 | First Step House | [Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/first-step-house/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Salt Lake City, UT | $120000-$135000/yr | Dec 9 |
