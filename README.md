@@ -23,7 +23,7 @@ Open to US applicants. Check each listing for required experience, state restric
 - [Nurse Practitioner](https://nursingjobs.now/jobs/turing/nurse-practitioner?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=np-jobs-list) · Turing · Rate not listed
 - [Nurse Practitioner / Physician Assistant](https://nursingjobs.now/jobs/appliedwork/nurse-practitioner-physician-assistant?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=np-jobs-list) · Applied Work · Rate not listed
 - [Nurse Practitioner](https://nursingjobs.now/jobs/ixo/nurse-practitioner?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=np-jobs-list) · IXO · $84–$132/hr
-- [Nurse Practitioner](https://nursingjobs.now/jobs/superannotate/nurse-practitioner?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=np-jobs-list) · SuperAnnotate (SME) · up to $90/hr
+- [Nurse Practitioner](https://nursingjobs.now/jobs/superannotate/nurse-practitioner?at=e4a26875-8e37-424b-871c-a4b5b00cfcd7&utm_campaign=us-clinical-openings&utm_source=github&utm_medium=np-jobs-list) · SuperAnnotate (SME) · up to $90/hr
 
 [Compare the posted rates and estimate income for your hours](https://nursingjobs.now/remote-clinical-ai-jobs?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=np-jobs-list)
 
