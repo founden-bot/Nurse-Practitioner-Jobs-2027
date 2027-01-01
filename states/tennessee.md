@@ -1,28 +1,30 @@
 ---
 title: "Nurse Practitioner Jobs in Tennessee (2027)"
-description: "113 open nurse practitioner jobs in Tennessee, at Marathon Health, Erlanger Health, Segue Health and others, with the pay each posting states. Updated every day."
+description: "115 open nurse practitioner jobs in Tennessee, at Segue Health, Erlanger Health, Marathon Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Tennessee (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New nurse practitioner jobs in Tennessee by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=TN&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Memphis](../cities/memphis-tn.md) (7), [Chattanooga](../cities/chattanooga-tn.md) (6)
+By city: [Memphis](../cities/memphis-tn.md) (8), [Chattanooga](../cities/chattanooga-tn.md) (6)
 
-Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (37), [Nashville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/nashville-tn?utm_source=github&utm_medium=np-jobs-list) (29), [Knoxville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/knoxville-tn?utm_source=github&utm_medium=np-jobs-list) (13), [Chattanooga, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/chattanooga-tn?utm_source=github&utm_medium=np-jobs-list) (10), [Clarksville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/clarksville-tn?utm_source=github&utm_medium=np-jobs-list) (9), [Jackson, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/jackson-tn?utm_source=github&utm_medium=np-jobs-list) (6).
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (38), [Nashville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/nashville-tn?utm_source=github&utm_medium=np-jobs-list) (29), [Knoxville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/knoxville-tn?utm_source=github&utm_medium=np-jobs-list) (13), [Chattanooga, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/chattanooga-tn?utm_source=github&utm_medium=np-jobs-list) (10), [Clarksville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/clarksville-tn?utm_source=github&utm_medium=np-jobs-list) (9), [Jackson, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/jackson-tn?utm_source=github&utm_medium=np-jobs-list) (6).
 
-**113 open in Tennessee. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $57.65 and $77.75, with $68.00 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/tennessee?utm_source=github&utm_medium=np-jobs-list).
+**115 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $57.70 and $80.00, with $71.50 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/tennessee?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locums NP - Obstetrics - Gynecology Position in Tennessee - Knoxville, TN](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-obstetrics-gynecology-position-in-tennessee-knoxville-tn?utm_source=github&utm_medium=np-jobs-list) | Knoxville, TN |  | Dec 2 |
-| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Elizabethton and Johnson City, TN |  | Dec 30 |
+| Baptist Memorial Health Care | [RN-Nurse Practitioner Stroke](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner-stroke?utm_source=github&utm_medium=np-jobs-list) | Memphis, TN |  | Sep 30 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Greeneville, Elizabethton and 1 more, TN |  | Dec 31 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Sweetwater, TN | $75-$100/hr | Dec 31 |
+| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Memphis and Knoxville, TN |  | Dec 31 |
 | TinkBird Healthcare Staffing | [Nurse Practitioner - Urgent Care](https://nursingjobs.now/jobs/tinkbird-healthcare-staffing/nurse-practitioner-urgent-care?utm_source=github&utm_medium=np-jobs-list) | Hixson and Chattanooga, TN |  | Dec 30 |
-| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Memphis and Knoxville, TN | $118,000-$164,000/yr | Dec 30 |
 | UnitedHealth Group | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Kingsport, TN | $41.16-$69/hr | Dec 30 |
 | Methodist Le Bonheur Healthcare | [Primary Care NP](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/primary-care-np?utm_source=github&utm_medium=np-jobs-list) | Cordova, TN |  | Dec 29 |
 | Warrior Vets Medical Services | [Nurse Practitioner - WarriorVets Medical Services, PLLC. - Chattanooga, TN](https://nursingjobs.now/jobs/warrior-vets-medical-services/nurse-practitioner-warriorvets-medical-services-pllc-chattanooga-tn?utm_source=github&utm_medium=np-jobs-list) | Chattanooga, TN | up to $150 per hour | Dec 28 |
@@ -43,7 +45,6 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Segue Health | [Adult Nurse Practitioner- In-home Post-Discharge care (Strawberry Plains, TN & Dandridge, TN)](https://nursingjobs.now/jobs/segue-health/adult-nurse-practitioner-in-home-post-discharge-care-strawberry-plains-tn-dandridge-tn?utm_source=github&utm_medium=np-jobs-list) | Knoxville, TN | $115,000 - $135,000/year | Dec 18 |
 | Segue Health | [Adult Nurse Practitioner – Post-Discharge In-Home Care: Tipton Couny TN](https://nursingjobs.now/jobs/segue-health/adult-nurse-practitioner-post-discharge-in-home-care-tipton-couny-tn?utm_source=github&utm_medium=np-jobs-list) | Memphis, TN | $115,000 - $135,000/year | Dec 18 |
 | Addus HomeCare | [Nurse Practitioner- PRN Palliative](https://nursingjobs.now/jobs/addus-homecare/nurse-practitioner-prn-palliative?utm_source=github&utm_medium=np-jobs-list) | Jackson, Columbia and 1 more, TN |  | Dec 17 |
-| Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Sweetwater, TN | $75-$100/hr | Dec 17 |
 | Chestnut Health | [Nurse Practitioner](https://nursingjobs.now/jobs/chestnut-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Johnson City, Cookeville and 2 more, TN |  | Dec 17 |
 | Marathon Health | [Nurse Practitioner- (Full Time with Benefits and Flex Time) Dyersburg, TN](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-full-time-with-benefits-and-flex-time-dyersburg-tn?utm_source=github&utm_medium=np-jobs-list) | Dyersburg, TN | $130,000 - $160,000/yr | Dec 17 |
 | Acadia Healthcare | [Nurse Practitioner- Psych](https://nursingjobs.now/jobs/acadia-healthcare/nurse-practitioner-psych?utm_source=github&utm_medium=np-jobs-list) | Louisville, TN | $57.70 per hour | Dec 16 |

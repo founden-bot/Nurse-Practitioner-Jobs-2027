@@ -1,24 +1,25 @@
 ---
 title: "Nurse Practitioner Jobs in Mississippi (2027)"
-description: "65 open nurse practitioner jobs in Mississippi, at UnitedHealth Group, University of Mississippi Medical Center, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
+description: "65 open nurse practitioner jobs in Mississippi, at Baptist Memorial Health Care, UnitedHealth Group, University of Mississippi Medical Center and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Mississippi (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New nurse practitioner jobs in Mississippi by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=MS&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Jackson](../cities/jackson-ms.md) (6)
 
-Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (37), [Jackson, MS](https://nursingjobs.now/occupations/nurse-practitioner/in/jackson-ms?utm_source=github&utm_medium=np-jobs-list) (17), [Gulfport, MS](https://nursingjobs.now/occupations/nurse-practitioner/in/gulfport-ms?utm_source=github&utm_medium=np-jobs-list) (13).
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (38), [Jackson, MS](https://nursingjobs.now/occupations/nurse-practitioner/in/jackson-ms?utm_source=github&utm_medium=np-jobs-list) (17), [Gulfport, MS](https://nursingjobs.now/occupations/nurse-practitioner/in/gulfport-ms?utm_source=github&utm_medium=np-jobs-list) (13).
 
-**65 open in Mississippi. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $62.15 and $69.38, with $66.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/mississippi?utm_source=github&utm_medium=np-jobs-list).
+**65 open in Mississippi. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $62.15 and $69.38, with $66.50 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/mississippi?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Baptist Memorial Health Care | [RN-Nurse Practitioner- BMG Oxford Endocrine Clinic](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner-bmg-oxford-endocrine-clinic?utm_source=github&utm_medium=np-jobs-list) | Oxford, MS |  | Oct 28 |
 | Baptist Memorial Health Care | [RN-Nurse Practitioner](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Columbus and Calhoun City, MS |  | Dec 30 |
 | UnitedHealth Group | [House Calls: Nurse Practitioner - Panola, Tallahatchie, and Yalobusha Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-panola-tallahatchie-and-yalobusha-counties-ms?utm_source=github&utm_medium=np-jobs-list) | Batesville, MS |  | Dec 29 |
 | UnitedHealth Group | [HouseCalls: Part Time: Nurse Practitioner - Harrison and Jackson Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/housecalls-part-time-nurse-practitioner-harrison-and-jackson-counties-ms?utm_source=github&utm_medium=np-jobs-list) | Biloxi, MS |  | Dec 29 |

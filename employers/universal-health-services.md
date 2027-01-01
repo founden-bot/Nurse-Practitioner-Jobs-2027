@@ -5,9 +5,9 @@ description: "Open nurse practitioner jobs at Universal Health Services, with th
 
 # Universal Health Services: nurse practitioner jobs (2027)
 
-**20 open nurse practitioner jobs at Universal Health Services, from its own job site. Updated Dec 31, 2026.** [Universal Health Services on NursingJobs.Now](https://nursingjobs.now/employers/universal-health-services?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**19 open nurse practitioner jobs at Universal Health Services, from its own job site. Updated Jan 1, 2027.** [Universal Health Services on NursingJobs.Now](https://nursingjobs.now/employers/universal-health-services?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All nurse practitioner jobs](../README.md)
 
@@ -29,7 +29,6 @@ description: "Open nurse practitioner jobs at Universal Health Services, with th
 | [MI / OP/PHP PMHNP opportunity / Full Time W2](https://nursingjobs.now/jobs/universal-health-services/mi-op-php-pmhnp-opportunity-full-time-w2?utm_source=github&utm_medium=np-jobs-list) | Grand Rapids, MI | $145000-$165000/yr | Dec 17 |
 | [Neurology NP / Physician Owned Practice / 6 weeks PTO / Nevada – Reno – Tahoe](https://nursingjobs.now/jobs/universal-health-services/neurology-np-physician-owned-practice-6-weeks-pto-nevada-reno-tahoe?utm_source=github&utm_medium=np-jobs-list) | Reno, NV | $130k - $165k/year | Dec 17 |
 | [Psychiatric NP (PMHNP) / Outpatient & IOP / Eastside Seattle, Washington](https://nursingjobs.now/jobs/universal-health-services/psychiatric-np-pmhnp-outpatient-iop-eastside-seattle-washington?utm_source=github&utm_medium=np-jobs-list) | Kirkland, WA | $150,000-$185,000/year | Dec 17 |
-| [Psychiatric Nurse Practitioner for PRN / Arbour Hospital / Jamaica Plain, Massachusetts](https://nursingjobs.now/jobs/universal-health-services/psychiatric-nurse-practitioner-for-prn-arbour-hospital-jamaica-plain-massachusetts?utm_source=github&utm_medium=np-jobs-list) | Boston, MA | $90.00/hour | Dec 17 |
 | [Nurse Practitioner](https://nursingjobs.now/jobs/universal-health-services/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK |  | Dec 11 |
 | [Psych Nurse Practitioner - Inpatient (Contract)](https://nursingjobs.now/jobs/universal-health-services/psych-nurse-practitioner-inpatient-contract?utm_source=github&utm_medium=np-jobs-list) | Fayetteville, AR |  | Oct 23 |
 | [Psychiatric Nurse Practitioner (PMHNP) Inpatient](https://nursingjobs.now/jobs/universal-health-services/psychiatric-nurse-practitioner-pmhnp-inpatient?utm_source=github&utm_medium=np-jobs-list) | Gulfport, MS |  | Oct 12 |

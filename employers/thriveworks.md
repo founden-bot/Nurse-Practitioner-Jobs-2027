@@ -5,9 +5,9 @@ description: "Open nurse practitioner jobs at Thriveworks, with the pay each pos
 
 # Thriveworks: nurse practitioner jobs (2027)
 
-**5 open nurse practitioner jobs at Thriveworks, from its own job site. Updated Dec 31, 2026.** [Thriveworks on NursingJobs.Now](https://nursingjobs.now/employers/thriveworks?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**5 open nurse practitioner jobs at Thriveworks, from its own job site. Updated Jan 1, 2027.** [Thriveworks on NursingJobs.Now](https://nursingjobs.now/employers/thriveworks?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All nurse practitioner jobs](../README.md)
 

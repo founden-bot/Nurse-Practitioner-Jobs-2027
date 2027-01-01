@@ -1,27 +1,26 @@
 ---
 title: "Nurse Practitioner Jobs in Arkansas (2027)"
-description: "80 open nurse practitioner jobs in Arkansas, at UnitedHealth Group, CareMed, Baptist Health (Arkansas) and others, with the pay each posting states. Updated every day."
+description: "81 open nurse practitioner jobs in Arkansas, at Saint Bernards Medical Center, Baptist Health (Arkansas), Mercy and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Arkansas (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New nurse practitioner jobs in Arkansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=AR&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Fort Smith](../cities/fort-smith-ar.md) (7), [Little Rock](../cities/little-rock-ar.md) (6)
+By city: [Fort Smith](../cities/fort-smith-ar.md) (6), [Little Rock](../cities/little-rock-ar.md) (6)
 
-Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (37), [Little Rock, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/little-rock-ar?utm_source=github&utm_medium=np-jobs-list) (19), [Fayetteville, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/fayetteville-ar?utm_source=github&utm_medium=np-jobs-list) (10), [Fort Smith, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/fort-smith-ar?utm_source=github&utm_medium=np-jobs-list) (8), [Jonesboro, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/jonesboro-ar?utm_source=github&utm_medium=np-jobs-list) (6).
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (38), [Little Rock, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/little-rock-ar?utm_source=github&utm_medium=np-jobs-list) (19), [Fayetteville, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/fayetteville-ar?utm_source=github&utm_medium=np-jobs-list) (12), [Fort Smith, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/fort-smith-ar?utm_source=github&utm_medium=np-jobs-list) (7).
 
-**80 open in Arkansas. Updated Dec 31, 2026.** The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/arkansas?utm_source=github&utm_medium=np-jobs-list).
+**81 open in Arkansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $55.00 and $80.25, with $62.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/arkansas?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Weatherby Healthcare | [Locums NP - Cardiology Job in Arkansas - Fort Smith, AR](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiology-job-in-arkansas-fort-smith-ar?utm_source=github&utm_medium=np-jobs-list) | Fort Smith, AR |  | Dec 10 |
-| Baptist Memorial Health Care | [RN-Nurse Practitioner](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Jonesboro, AR |  | Dec 30 |
-| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Benton, AR | $118,000-$164,000/yr | Dec 30 |
+| Advantmed | [Field Nurse Practitioner - Benton County, Arkansas](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-benton-county-arkansas?utm_source=github&utm_medium=np-jobs-list) | Bentonville, AR |  | Dec 31 |
+| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Benton, AR |  | Dec 31 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Fort Smith, AR |  | Dec 30 |
 | Thriveworks | [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Arkansas | $61,000-$123,000/yr | Dec 30 |
 | UnitedHealth Group | [Nurse Practitioner Hospice](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-hospice?utm_source=github&utm_medium=np-jobs-list) | Fort Smith, AR |  | Dec 30 |
@@ -54,6 +53,7 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Community Clinic (Northwest Arkansas) | [Psychiatric Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/community-clinic-northwest-arkansas/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Siloam Springs, AR |  | Nov 11 |
 | Saint Bernards Medical Center | [APRN (FNP Preferred) or PA - Clayridge Emergency Staffing Company](https://nursingjobs.now/jobs/saint-bernards-medical-center/aprn-fnp-preferred-or-pa-clayridge-emergency-staffing-company?utm_source=github&utm_medium=np-jobs-list) | Jonesboro, AR |  | Nov 11 |
 | Jefferson Regional | [Nurse Practitioner - APRN - Crossett Clinic - FT](https://nursingjobs.now/jobs/jefferson-regional/nurse-practitioner-aprn-crossett-clinic-ft?utm_source=github&utm_medium=np-jobs-list) | Crossett, AR |  | Nov 6 |
+| CompHealth | [Locums NP - Emergency Medicine Job in Arkansas - Bentonville, AR](https://nursingjobs.now/jobs/comphealth/locums-np-emergency-medicine-job-in-arkansas-bentonville-ar?utm_source=github&utm_medium=np-jobs-list) | Bentonville, AR | $75-$121/hr | Nov 6 |
 | White River Health | [Advanced Nurse Practitioner- Internal Med Clinic](https://nursingjobs.now/jobs/white-river-health/advanced-nurse-practitioner-internal-med-clinic?utm_source=github&utm_medium=np-jobs-list) | Batesville, AR |  | Nov 4 |
 | White River Health | [Advanced Nurse Practitioner-Southside Clinic](https://nursingjobs.now/jobs/white-river-health/advanced-nurse-practitioner-southside-clinic?utm_source=github&utm_medium=np-jobs-list) | Batesville, AR |  | Oct 28 |
 | Fast Pace Health | [Family Nurse Practitioner - $10k Sign-on Bonus](https://nursingjobs.now/jobs/fast-pace-health/family-nurse-practitioner-10k-sign-on-bonus?utm_source=github&utm_medium=np-jobs-list) | Russellville, AR |  | Oct 27 |

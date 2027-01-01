@@ -1,18 +1,19 @@
 ---
 title: "Nurse Practitioner Jobs in Louisville, KY (2027)"
-description: "7 open nurse practitioner jobs in Louisville, Kentucky, with the pay each posting states. Updated every day."
+description: "8 open nurse practitioner jobs in Louisville, Kentucky, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Louisville, KY (2027)
 
-**7 open nurse practitioner jobs in Louisville, KY, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 32 nurse practitioner jobs in the Louisville, KY area](https://nursingjobs.now/occupations/nurse-practitioner/in/louisville-ky?utm_source=github&utm_medium=np-jobs-list).
+**8 open nurse practitioner jobs in Louisville, KY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 32 nurse practitioner jobs in the Louisville, KY area](https://nursingjobs.now/occupations/nurse-practitioner/in/louisville-ky?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Kentucky](../states/kentucky.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=KY&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Kentucky](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-kentucky?utm_source=github&utm_medium=np-jobs-list) | $180K - $215K | Dec 31 |
 | Park DuValle Community Health Centers | [Psychiatric-Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/park-duvalle-community-health-centers/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) |  | Dec 29 |
 | American Physiatry | [Nurse Practitioner (Part-Time)](https://nursingjobs.now/jobs/american-physiatry/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) |  | Dec 23 |
 | LifeStance Health | [Psychiatric Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) |  | Dec 23 |

@@ -1,35 +1,37 @@
 ---
 title: "Nurse Practitioner Jobs in Oklahoma (2027)"
-description: "62 open nurse practitioner jobs in Oklahoma, at Ardent Health, INTEGRIS Health, Saint Francis Health System and others, with the pay each posting states. Updated every day."
+description: "69 open nurse practitioner jobs in Oklahoma, at INTEGRIS Health, Ardent Health, Advantmed and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Oklahoma (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New nurse practitioner jobs in Oklahoma by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=OK&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Tulsa](../cities/tulsa-ok.md) (15), [Oklahoma City](../cities/oklahoma-city-ok.md) (10)
+By city: [Tulsa](../cities/tulsa-ok.md) (15), [Oklahoma City](../cities/oklahoma-city-ok.md) (9)
 
-Every open job by city area, with pay and employers: [Tulsa, OK](https://nursingjobs.now/occupations/nurse-practitioner/in/tulsa-ok?utm_source=github&utm_medium=np-jobs-list) (26), [Oklahoma City, OK](https://nursingjobs.now/occupations/nurse-practitioner/in/oklahoma-city-ok?utm_source=github&utm_medium=np-jobs-list) (17), [Fort Smith, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/fort-smith-ar?utm_source=github&utm_medium=np-jobs-list) (8).
+Every open job by city area, with pay and employers: [Tulsa, OK](https://nursingjobs.now/occupations/nurse-practitioner/in/tulsa-ok?utm_source=github&utm_medium=np-jobs-list) (28), [Oklahoma City, OK](https://nursingjobs.now/occupations/nurse-practitioner/in/oklahoma-city-ok?utm_source=github&utm_medium=np-jobs-list) (20), [Fort Smith, AR](https://nursingjobs.now/occupations/nurse-practitioner/in/fort-smith-ar?utm_source=github&utm_medium=np-jobs-list) (7).
 
-**62 open in Oklahoma. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $69.53 and $75.63, with $72.35 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/oklahoma?utm_source=github&utm_medium=np-jobs-list).
+**69 open in Oklahoma. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $69.53 and $75.63, with $72.35 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/oklahoma?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Tulsa and Oklahoma City, OK | $78,331-$224,952/yr | Dec 29 |
+| CVS Health | [Nurse Practitioner (Spanish Required)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-spanish-required?utm_source=github&utm_medium=np-jobs-list) | Oklahoma City, OK | $78,331-$224,952/yr | Dec 28 |
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Enid, OK |  | Sep 22 |
-| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Oklahoma City, Yukon and 1 more, OK |  | Dec 30 |
-| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Muskogee and Norman, OK | $118,000-$164,000/yr | Dec 30 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Oklahoma City, Yukon and 1 more, OK |  | Dec 31 |
+| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Muskogee and Norman, OK |  | Dec 31 |
+| Access Medical Clinic | [Clinic Nurse Practitioner](https://nursingjobs.now/jobs/access-medical-clinic/clinic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Ponca City, OK |  | Dec 30 |
+| Access Medical Clinic | [Clinic Nurse Practitioner PRN](https://nursingjobs.now/jobs/access-medical-clinic/clinic-nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Ponca City, OK |  | Dec 30 |
 | Saint Francis Health System | [APRN, CNP II, Cardiology Outreach](https://nursingjobs.now/jobs/saint-francis-health-system/aprn-cnp-ii-cardiology-outreach?utm_source=github&utm_medium=np-jobs-list) | Tulsa, OK |  | Dec 30 |
 | Saint Francis Health System | [APRN, CNP III](https://nursingjobs.now/jobs/saint-francis-health-system/aprn-cnp-iii?utm_source=github&utm_medium=np-jobs-list) | Tulsa, OK |  | Dec 30 |
 | Saint Francis Health System | [Pulmonary Critical Care, APRN, CNP III, Days](https://nursingjobs.now/jobs/saint-francis-health-system/pulmonary-critical-care-aprn-cnp-iii-days?utm_source=github&utm_medium=np-jobs-list) | Muskogee, OK |  | Dec 30 |
 | Thriveworks | [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Oklahoma | $61,000-$123,000/yr | Dec 30 |
-| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Tulsa and Oklahoma City, OK | $78,331-$224,952/yr | Dec 29 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Oklahoma |  | Dec 28 |
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Hospital Medicine - Tulsa, OK](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-tulsa-ok?utm_source=github&utm_medium=np-jobs-list) | Tulsa, OK |  | Dec 28 |
-| CVS Health | [Nurse Practitioner (Spanish Required)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-spanish-required?utm_source=github&utm_medium=np-jobs-list) | Oklahoma City, OK | $78,331-$224,952/yr | Dec 28 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Opportunity in Oklahoma - Tulsa, OK](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-opportunity-in-oklahoma-tulsa-ok?utm_source=github&utm_medium=np-jobs-list) | Tulsa, OK |  | Dec 24 |
 | Ascension Recovery Services | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Pawnee, OK |  | Dec 23 |
 | Heart to Heart Hospice | [Nurse Practitioner](https://nursingjobs.now/jobs/heart-to-heart-hospice/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Durant, OK |  | Dec 22 |
@@ -57,6 +59,4 @@ Every open job by city area, with pay and employers: [Tulsa, OK](https://nursing
 | Advantmed | [Field Nurse Practitioner - Tulsa County, OK](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-tulsa-county-ok?utm_source=github&utm_medium=np-jobs-list) | Tulsa, OK |  | Oct 16 |
 | Oklahoma Department of Mental Health and Substance Abuse Services | [Nurse Practitioner](https://nursingjobs.now/jobs/oklahoma-department-of-mental-health-and-substance-abuse/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Vinita, OK | $145,000.00/year | Oct 5 |
 | Marathon Health | [PRN NP - Lawton, OK](https://nursingjobs.now/jobs/marathon-health/prn-np-lawton-ok?utm_source=github&utm_medium=np-jobs-list) | Lawton, OK | $62.00-76.00/hr | Aug 20 |
-| Integrity Care Group | [Nurse Practitioner](https://nursingjobs.now/jobs/integrity-care-group/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Shawnee, OK |  | Aug 13 |
-| Medical Edge Recruitment | [Nurse Practitioner – Post Acute Care / Oklahoma City, OK / SNF Rounding - Oklahoma City, OK](https://nursingjobs.now/jobs/medical-edge-recruitment/nurse-practitioner-post-acute-care-oklahoma-city-ok-snf-rounding-oklahoma-city-ok?utm_source=github&utm_medium=np-jobs-list) | Oklahoma City, OK |  | Jun 3 |
 

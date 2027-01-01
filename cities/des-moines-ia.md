@@ -5,15 +5,15 @@ description: "8 open nurse practitioner jobs in Des Moines, Iowa, with the pay e
 
 # Nurse Practitioner Jobs in Des Moines, IA (2027)
 
-**8 open nurse practitioner jobs in Des Moines, IA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 19 nurse practitioner jobs in the Des Moines, IA area](https://nursingjobs.now/occupations/nurse-practitioner/in/des-moines-ia?utm_source=github&utm_medium=np-jobs-list).
+**8 open nurse practitioner jobs in Des Moines, IA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 19 nurse practitioner jobs in the Des Moines, IA area](https://nursingjobs.now/occupations/nurse-practitioner/in/des-moines-ia?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Iowa](../states/iowa.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=IA&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Affinity Hospice Management | [Hospice Nurse Practitioner NP prn](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-nurse-practitioner-np-prn?utm_source=github&utm_medium=np-jobs-list) |  | Dec 16 |
+| Affinity Hospice Management | [Hospice Nurse Practitioner NP prn](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-nurse-practitioner-np-prn?utm_source=github&utm_medium=np-jobs-list) |  | Dec 26 |
 | Aria Care Partners | [Nurse Practitioner](https://nursingjobs.now/jobs/aria-care-partners/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 14 |
 | UnitedHealth Group | [Nurse Practitioner - HouseCalls - Statewide Traveler, IA](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-statewide-traveler-ia?utm_source=github&utm_medium=np-jobs-list) |  | Dec 4 |
 | LifeStance Health | [PMHNP - Psychiatric Mental Health Nurse Practitioner](https://nursingjobs.now/jobs/lifestance-health/pmhnp-psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | $175,000-$275,000/yr | Nov 30 |

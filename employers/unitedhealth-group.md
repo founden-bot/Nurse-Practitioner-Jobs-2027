@@ -5,16 +5,17 @@ description: "Open nurse practitioner jobs at UnitedHealth Group, with the pay e
 
 # UnitedHealth Group: nurse practitioner jobs (2027)
 
-**66 open nurse practitioner jobs at UnitedHealth Group, from its own job site. Updated Dec 31, 2026.** [UnitedHealth Group on NursingJobs.Now](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**64 open nurse practitioner jobs at UnitedHealth Group, from its own job site. Updated Jan 1, 2027.** [UnitedHealth Group on NursingJobs.Now](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All nurse practitioner jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Palliative Nurse Practitioner (NP) Part-Time](https://nursingjobs.now/jobs/unitedhealth-group/palliative-nurse-practitioner-np-part-time?utm_source=github&utm_medium=np-jobs-list) | Hackensack, NJ | $70 - $75 per hour | Dec 29 |
+| [Palliative Nurse Practitioner (NP) Part-Time](https://nursingjobs.now/jobs/unitedhealth-group/palliative-nurse-practitioner-np-part-time?utm_source=github&utm_medium=np-jobs-list) | Hackensack, NJ |  | Dec 31 |
 | [Palliative Care Nurse Practitioner](https://nursingjobs.now/jobs/unitedhealth-group/palliative-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Alexandria and Opelousas, LA |  | Dec 15 |
+| [Advanced Practice Clinician (NP-MNA/PA) - Evening Virtual Video - Part-time / Atrius Health](https://nursingjobs.now/jobs/unitedhealth-group/advanced-practice-clinician-np-mna-pa-evening-virtual-video-part-time-atrius-health?utm_source=github&utm_medium=np-jobs-list) | Auburndale, MA | $54.00 - $83.00 per hour | Dec 31 |
 | [Full-time HouseCalls Nurse Practitioner - Bexar and Medina Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-bexar-and-medina-counties-tx?utm_source=github&utm_medium=np-jobs-list) | San Antonio, TX |  | Dec 30 |
 | [Full-time HouseCalls Nurse Practitioner - Dallas and Ellis Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-dallas-and-ellis-counties-tx?utm_source=github&utm_medium=np-jobs-list) | Dallas, TX |  | Dec 30 |
 | [Full-time HouseCalls Nurse Practitioner - Grayson and Fannin Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-grayson-and-fannin-counties-tx?utm_source=github&utm_medium=np-jobs-list) | Sherman, TX |  | Dec 30 |
@@ -55,7 +56,6 @@ description: "Open nurse practitioner jobs at UnitedHealth Group, with the pay e
 | [Nurse Practitioner Senior Community Care - Morris and Passaic Counties, NJ](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-senior-community-care-morris-and-passaic-counties-nj?utm_source=github&utm_medium=np-jobs-list) | Morristown, NJ |  | Dec 23 |
 | [Nurse Practitioner, HouseCalls - Hawaii Statewide Traveler](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-hawaii-statewide-traveler?utm_source=github&utm_medium=np-jobs-list) | Honolulu, HI |  | Dec 23 |
 | [Nurse Practitioner, HouseCalls Regional Traveler - AZ, CA, HI, ID, MT, NV, OR, UT, WA, WY](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-regional-traveler-az-ca-hi-id-mt-nv-or-ut-wa-wy?utm_source=github&utm_medium=np-jobs-list) | Phoenix, AZ |  | Dec 23 |
-| [Psychiatric Nurse Practitioner (MNA) / Atrius Health](https://nursingjobs.now/jobs/unitedhealth-group/psychiatric-nurse-practitioner-mna-atrius-health?utm_source=github&utm_medium=np-jobs-list) | Quincy, MA | $110,955.00 - $199,115.00/year | Dec 23 |
 | [Hospice Nurse Practitioner Per Diem](https://nursingjobs.now/jobs/unitedhealth-group/hospice-nurse-practitioner-per-diem?utm_source=github&utm_medium=np-jobs-list) | Greenville, NC | $43.58-$69/hr | Dec 22 |
 | [Nurse Practitioner, HouseCalls - Part Time - Plymouth and Woodbury Counties, IA](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-part-time-plymouth-and-woodbury-counties-ia?utm_source=github&utm_medium=np-jobs-list) | Sioux City, IA |  | Dec 22 |
 | [Nurse Practitioner, HouseCalls- Barton, Jasper , Missouri](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-barton-jasper-missouri?utm_source=github&utm_medium=np-jobs-list) | Joplin, MO |  | Dec 22 |
@@ -76,6 +76,4 @@ description: "Open nurse practitioner jobs at UnitedHealth Group, with the pay e
 | [NP - Senior Community Care in Providence - Kent and Washington Counties, RI](https://nursingjobs.now/jobs/unitedhealth-group/np-senior-community-care-in-providence-kent-and-washington-counties-ri?utm_source=github&utm_medium=np-jobs-list) | Providence, RI |  | Dec 4 |
 | [Nurse Practitioner - HouseCalls - Statewide Traveler, IA](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-statewide-traveler-ia?utm_source=github&utm_medium=np-jobs-list) | Des Moines, IA |  | Dec 4 |
 | [Hospice NP - PRN - Hospice - Newark, DE](https://nursingjobs.now/jobs/unitedhealth-group/hospice-np-prn-hospice-newark-de?utm_source=github&utm_medium=np-jobs-list) | Newark, DE | $55.00 to $65.00 per hour | Dec 3 |
-| [PRN Nurse Practitioner - Hospice](https://nursingjobs.now/jobs/unitedhealth-group/prn-nurse-practitioner-hospice?utm_source=github&utm_medium=np-jobs-list) | Baker City, OR |  | Dec 3 |
-| [Nurse Practitioner - Per Diem - Senior Care](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-per-diem-senior-care?utm_source=github&utm_medium=np-jobs-list) | Salisbury, MD | $53.00 - $79.00 per hour | Dec 2 |
 | [NP Hospice Nurse Practitioner](https://nursingjobs.now/jobs/unitedhealth-group/np-hospice-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Auburn, ME | $46.00 to $69.00 per hour | Nov 30 |

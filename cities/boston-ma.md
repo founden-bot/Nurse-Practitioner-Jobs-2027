@@ -5,14 +5,15 @@ description: "12 open nurse practitioner jobs in Boston, Massachusetts, with the
 
 # Nurse Practitioner Jobs in Boston, MA (2027)
 
-**12 open nurse practitioner jobs in Boston, MA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 168 nurse practitioner jobs in the Boston, MA area](https://nursingjobs.now/occupations/nurse-practitioner/in/boston-ma?utm_source=github&utm_medium=np-jobs-list).
+**12 open nurse practitioner jobs in Boston, MA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 169 nurse practitioner jobs in the Boston, MA area](https://nursingjobs.now/occupations/nurse-practitioner/in/boston-ma?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Massachusetts](../states/massachusetts.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=MA&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| CompHealth | [Locums NP - Emergency Medicine Job in Massachusetts - Boston, MA](https://nursingjobs.now/jobs/comphealth/locums-np-emergency-medicine-job-in-massachusetts-boston-ma?utm_source=github&utm_medium=np-jobs-list) | $75-$121/hr | Dec 1 |
 | Astrya Global | [Locum Advanced Practice - Surgical Nurse Practitioner (SNP)](https://nursingjobs.now/jobs/astrya-global/locum-advanced-practice-surgical-nurse-practitioner-snp?utm_source=github&utm_medium=np-jobs-list) |  | Dec 30 |
 | Boston Children's Hospital | [Nurse Practitioner – Fetal Care and Surgery Center (Flex)](https://nursingjobs.now/jobs/boston-childrens-hospital/nurse-practitioner-fetal-care-and-surgery-center-flex?utm_source=github&utm_medium=np-jobs-list) | $124800-$200262.4/yr | Dec 30 |
 | Beth Israel Lahey Health | [Nurse Practitioner - Inpatient Diabetes (Full Time)](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-practitioner-inpatient-diabetes-full-time?utm_source=github&utm_medium=np-jobs-list) | $133,120.00 - $230,000.00/year | Dec 29 |
@@ -24,4 +25,3 @@ description: "12 open nurse practitioner jobs in Boston, Massachusetts, with the
 | Boston Children's Hospital | [Nurse Practitioner, General Surgery (Open to 20-36 hours)](https://nursingjobs.now/jobs/boston-childrens-hospital/nurse-practitioner-general-surgery-open-to-20-36-hours?utm_source=github&utm_medium=np-jobs-list) | $112320-$180236.16/yr | Dec 28 |
 | Boston Medical Center | [Nurse Practitioner, Radiation Oncology 40 hours Days - BMC Main Campus (MNA)](https://nursingjobs.now/jobs/boston-medical-center/nurse-practitioner-radiation-oncology-40-hours-days-bmc-main-campus-mna?utm_source=github&utm_medium=np-jobs-list) | $55.29 - $112.02/hour | Dec 23 |
 | Boston Children's Hospital | [Nurse Practitioner, Emergency Medicine (34.5)](https://nursingjobs.now/jobs/boston-childrens-hospital/nurse-practitioner-emergency-medicine-34-5?utm_source=github&utm_medium=np-jobs-list) | $107640-$172726.32/yr | Dec 18 |
-| Universal Health Services | [Psychiatric Nurse Practitioner for PRN / Arbour Hospital / Jamaica Plain, Massachusetts](https://nursingjobs.now/jobs/universal-health-services/psychiatric-nurse-practitioner-for-prn-arbour-hospital-jamaica-plain-massachusetts?utm_source=github&utm_medium=np-jobs-list) | $90.00/hour | Dec 17 |

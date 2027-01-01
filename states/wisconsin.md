@@ -1,31 +1,34 @@
 ---
 title: "Nurse Practitioner Jobs in Wisconsin (2027)"
-description: "74 open nurse practitioner jobs in Wisconsin, at Weatherby Healthcare, Marathon Health, Mercyhealth and others, with the pay each posting states. Updated every day."
+description: "83 open nurse practitioner jobs in Wisconsin, at Weatherby Healthcare, CompHealth, Marathon Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Wisconsin (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New nurse practitioner jobs in Wisconsin by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=WI&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Milwaukee](../cities/milwaukee-wi.md) (5)
+Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/nurse-practitioner/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=np-jobs-list) (39), [Milwaukee, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/milwaukee-wi?utm_source=github&utm_medium=np-jobs-list) (19), [Janesville, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/janesville-wi?utm_source=github&utm_medium=np-jobs-list) (12), [Madison, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/madison-wi?utm_source=github&utm_medium=np-jobs-list) (8).
 
-Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/nurse-practitioner/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=np-jobs-list) (35), [Milwaukee, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/milwaukee-wi?utm_source=github&utm_medium=np-jobs-list) (19), [Janesville, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/janesville-wi?utm_source=github&utm_medium=np-jobs-list) (12), [Madison, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/madison-wi?utm_source=github&utm_medium=np-jobs-list) (8).
-
-**74 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $63.83 and $85.63, with $74.50 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/wisconsin?utm_source=github&utm_medium=np-jobs-list).
+**83 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $64.08 and $87.50, with $76.00 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/wisconsin?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Spero Health | [Addiction Medicine Nurse Practitioner](https://nursingjobs.now/jobs/spero-health/addiction-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Janesville, WI |  | Dec 16 |
+| CompHealth | [Neonatal NP Opening in Central WI - Perm Position - New Grads Welcome - Relocation & 25K Bonus! - Marshfield, WI](https://nursingjobs.now/jobs/comphealth/neonatal-np-opening-in-central-wi-perm-position-new-grads-welcome-relocation-25k-bonus?utm_source=github&utm_medium=np-jobs-list) | Marshfield, WI |  | Dec 3 |
+| CompHealth | [Locum Tenens NP - Urology Job in Wisconsin - Stevens Point, WI](https://nursingjobs.now/jobs/comphealth/locum-tenens-np-urology-job-in-wisconsin-stevens-point-wi?utm_source=github&utm_medium=np-jobs-list) | Stevens Point, WI | $75-$100/hr | Dec 2 |
 | Weatherby Healthcare | [Locums NP - Emergency Medicine Opportunity in Wisconsin - Medford, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-opportunity-in-wisconsin-medford-wi?utm_source=github&utm_medium=np-jobs-list) | Medford, WI | $75 - $121/hour | Nov 9 |
+| Weatherby Healthcare | [Locums NP - Neurosurgery Position in Wisconsin - Wausau, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neurosurgery-position-in-wisconsin-wausau-wi?utm_source=github&utm_medium=np-jobs-list) | Wausau, WI | $90 - $119/hour | Oct 20 |
 | Weatherby Healthcare | [Locum Tenens NP - Urology Position in Wisconsin - Marshfield, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-urology-position-in-wisconsin-marshfield-wi?utm_source=github&utm_medium=np-jobs-list) | Marshfield, WI | $75 - $100/hour | Oct 13 |
 | Weatherby Healthcare | [Locums NP - Emergency Medicine Position in Wisconsin - Marshfield, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-position-in-wisconsin-marshfield-wi?utm_source=github&utm_medium=np-jobs-list) | Marshfield, WI | $75 - $121/hour | Sep 2 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Platteville,WI](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-platteville-wi?utm_source=github&utm_medium=np-jobs-list) | Platteville, WI |  | Sep 23, 2025 |
+| Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Wisconsin](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-wisconsin?utm_source=github&utm_medium=np-jobs-list) | Madison, WI | $180K - $215K | Dec 31 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Minocqua, WI | $75-$100/hr | Dec 31 |
+| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Mukwonago, WI |  | Dec 31 |
 | Astrya Global | [Locum Advanced Practice - Acute Care Nurse Practitioner (ACNP)](https://nursingjobs.now/jobs/astrya-global/locum-advanced-practice-acute-care-nurse-practitioner-acnp?utm_source=github&utm_medium=np-jobs-list) | Fond du Lac, WI |  | Dec 30 |
-| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Mukwonago, WI | $118,000-$164,000/yr | Dec 30 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Wisconsin |  | Dec 28 |
 | ArchWell Health | [Physicians - Nurse Practitioner](https://nursingjobs.now/jobs/archwell-health/physicians-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Milwaukee, WI |  | Dec 28 |
 | Compass Health Center | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/compass-health-center/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Brookfield, WI |  | Dec 23 |
@@ -33,8 +36,8 @@ Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](
 | Marathon Health | [PRN NP](https://nursingjobs.now/jobs/marathon-health/prn-np?utm_source=github&utm_medium=np-jobs-list) | Green Bay, WI | $52-$91/hr | Dec 22 |
 | Rogers Behavioral Health | [Nurse Practitioner - Psychiatry (Oconomowoc)](https://nursingjobs.now/jobs/rogers-behavioral-health/nurse-practitioner-psychiatry-oconomowoc?utm_source=github&utm_medium=np-jobs-list) | Oconomowoc, WI |  | Dec 22 |
 | Wood Violet Recovery | [Nurse Practitioner](https://nursingjobs.now/jobs/wood-violet-recovery/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Dodgeville, WI | $65-$70/hr | Dec 18 |
+| CompHealth | [Locums NP - Emergency Medicine Job - Rhinelander, WI](https://nursingjobs.now/jobs/comphealth/locums-np-emergency-medicine-job-rhinelander-wi?utm_source=github&utm_medium=np-jobs-list) | Rhinelander, WI | $75-$121/hr | Dec 18 |
 | Weatherby Healthcare | [Locums NP - Emergency Medicine Job - Rhinelander, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-job-rhinelander-wi?utm_source=github&utm_medium=np-jobs-list) | Rhinelander, WI |  | Dec 18 |
-| Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Minocqua, WI | $75-$100/hr | Dec 17 |
 | ComplexCare Solutions | [Nurse Practitioner (Per Diem)](https://nursingjobs.now/jobs/complexcare-solutions/nurse-practitioner-per-diem?utm_source=github&utm_medium=np-jobs-list) | Kenosha, Shawano and 9 more, WI |  | Dec 17 |
 | Advocate Health | [Nurse Practitioner - Hybrid Post Acute - Full Time](https://nursingjobs.now/jobs/advocate-health/nurse-practitioner-hybrid-post-acute-full-time?utm_source=github&utm_medium=np-jobs-list) | West Allis, WI | $51.05-$76.6/hr | Dec 17 |
 | Marathon Health | [Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Evansville, WI | $72,000-$160,000/yr | Dec 17 |
@@ -59,8 +62,4 @@ Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](
 | Relief Mental Health | [Outpatient PMHNP](https://nursingjobs.now/jobs/relief-mental-health/outpatient-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Middleton, WI | $57.69-$71/hr | Nov 23 |
 | Sanford Health | [APP - Nurse Practitioner / Endocrinology](https://nursingjobs.now/jobs/sanford-health/app-nurse-practitioner-endocrinology?utm_source=github&utm_medium=np-jobs-list) | Weston, WI |  | Nov 20 |
 | Premise Health | [Family Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Schofield, WI |  | Nov 16 |
-| Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Family Medicine - Schofield, WI](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-family-medicine-schofield-wi?utm_source=github&utm_medium=np-jobs-list) | Schofield, WI |  | Nov 13 |
-| Advocate Health | [Nurse Practitioner - Full Time - Primary Care/Weight Management- Experienced Preferred](https://nursingjobs.now/jobs/advocate-health/nurse-practitioner-full-time-primary-care-weight-management-experienced-preferred?utm_source=github&utm_medium=np-jobs-list) | Hubertus, WI | $51.05-$76.6/hr | Nov 6 |
-| Carease Health - WI | [Adult Nurse Practitioner](https://nursingjobs.now/jobs/carease-health-wi/adult-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Madison, WI | $12000-$14000/yr | Oct 30 |
-| Ascension | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/ascension/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Milwaukee, WI |  | Oct 28 |
 

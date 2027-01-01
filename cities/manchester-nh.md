@@ -5,9 +5,9 @@ description: "7 open nurse practitioner jobs in Manchester, New Hampshire, with 
 
 # Nurse Practitioner Jobs in Manchester, NH (2027)
 
-**7 open nurse practitioner jobs in Manchester, NH, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 30 nurse practitioner jobs in the Manchester, NH area](https://nursingjobs.now/occupations/nurse-practitioner/in/manchester-nh?utm_source=github&utm_medium=np-jobs-list).
+**7 open nurse practitioner jobs in Manchester, NH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 31 nurse practitioner jobs in the Manchester, NH area](https://nursingjobs.now/occupations/nurse-practitioner/in/manchester-nh?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in New Hampshire](../states/new-hampshire.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NH&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 

@@ -1,34 +1,34 @@
 ---
 title: "Nurse Practitioner Jobs in Kansas (2027)"
-description: "63 open nurse practitioner jobs in Kansas, at Ascension, CVS Health, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
+description: "64 open nurse practitioner jobs in Kansas, at Ascension, GuideStar Eldercare, CVS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Kansas (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New nurse practitioner jobs in Kansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=KS&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Wichita](../cities/wichita-ks.md) (6)
 
-Every open job by city area, with pay and employers: [Kansas City, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/kansas-city-mo?utm_source=github&utm_medium=np-jobs-list) (24), [Wichita, KS](https://nursingjobs.now/occupations/nurse-practitioner/in/wichita-ks?utm_source=github&utm_medium=np-jobs-list) (10), [Topeka, KS](https://nursingjobs.now/occupations/nurse-practitioner/in/topeka-ks?utm_source=github&utm_medium=np-jobs-list) (7), [St. Joseph, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/st-joseph-mo?utm_source=github&utm_medium=np-jobs-list) (6).
+Every open job by city area, with pay and employers: [Kansas City, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/kansas-city-mo?utm_source=github&utm_medium=np-jobs-list) (25), [Wichita, KS](https://nursingjobs.now/occupations/nurse-practitioner/in/wichita-ks?utm_source=github&utm_medium=np-jobs-list) (10), [Topeka, KS](https://nursingjobs.now/occupations/nurse-practitioner/in/topeka-ks?utm_source=github&utm_medium=np-jobs-list) (7), [St. Joseph, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/st-joseph-mo?utm_source=github&utm_medium=np-jobs-list) (6).
 
-**63 open in Kansas. Updated Dec 31, 2026.** The 39 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/kansas?utm_source=github&utm_medium=np-jobs-list).
+**64 open in Kansas. Updated Jan 1, 2027.** The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/kansas?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Topeka and Kansas City, KS | $78,331-$224,952/yr | Dec 29 |
 | Weatherby Healthcare | [Locum Tenens NP - Hospitalist Opportunity in Kansas - Junction City, KS](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-hospitalist-opportunity-in-kansas-junction-city-ks?utm_source=github&utm_medium=np-jobs-list) | Junction City, KS | $75 - $100/hour | Dec 7 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Opportunity in Kansas - Topeka, KS](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-opportunity-in-kansas-topeka-ks?utm_source=github&utm_medium=np-jobs-list) | Topeka, KS | $110 - $125/hour | Nov 12 |
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Pittsburg, KS |  | Sep 22 |
+| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Wichita, KS |  | Dec 31 |
 | Ascension | [NP Urgent Care NE](https://nursingjobs.now/jobs/ascension/np-urgent-care-ne?utm_source=github&utm_medium=np-jobs-list) | Manhattan, KS |  | Dec 30 |
 | CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Leawood and Overland Park, KS |  | Dec 30 |
-| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Wichita, KS | $118,000-$164,000/yr | Dec 30 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Hesston, KS |  | Dec 30 |
 | Thriveworks | [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Kansas | $61,000-$123,000/yr | Dec 30 |
 | The University of Kansas Health System | [ED APRN PRN](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ed-aprn-prn?utm_source=github&utm_medium=np-jobs-list) | Great Bend, KS |  | Dec 29 |
-| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Topeka and Kansas City, KS | $78,331-$224,952/yr | Dec 29 |
 | LMH Health | [Nurse Practitioner - Lawrence OBGYN Specialists](https://nursingjobs.now/jobs/lmh-health/nurse-practitioner-lawrence-obgyn-specialists?utm_source=github&utm_medium=np-jobs-list) | Lawrence, KS |  | Dec 29 |
 | LMMC | [Nurse Practitioner](https://nursingjobs.now/jobs/lmmc/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Wichita, KS |  | Dec 28 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Kansas |  | Dec 28 |
@@ -36,6 +36,7 @@ Every open job by city area, with pay and employers: [Kansas City, MO](https://n
 | CVS Health | [In-Home Nurse Practitioner Part Time - Kansas City, KS](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-part-time-kansas-city-ks?utm_source=github&utm_medium=np-jobs-list) | Kansas | $37.66 - $81.11/hour | Dec 21 |
 | The University of Kansas Health System | [APRN - Clinic - E](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/aprn-clinic-e?utm_source=github&utm_medium=np-jobs-list) | Great Bend, KS |  | Dec 20 |
 | Alteas Health | [Nurse Practitioner](https://nursingjobs.now/jobs/alteas-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Overland Park, KS | $72,000-$140,000/yr | Dec 17 |
+| GHR Healthcare | [NP General - Lenexa, KS](https://nursingjobs.now/jobs/ghr-healthcare-llc/np-general-lenexa-ks?utm_source=github&utm_medium=np-jobs-list) | Lenexa, KS | $3260-$3870/wk | Dec 17 |
 | GHR Healthcare | [Travel NP General- Lenexa, Kansas - Lenexa, KS](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-general-lenexa-kansas-lenexa-ks?utm_source=github&utm_medium=np-jobs-list) | Lenexa, KS | $3260-$3870/wk | Dec 17 |
 | Thriveworks | [Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Kansas |  | Dec 17 |
 | GuideStar Eldercare | [Nurse Practitioner](https://nursingjobs.now/jobs/guidestar-eldercare/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Kansas City, KS |  | Dec 16 |

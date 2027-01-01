@@ -5,9 +5,9 @@ description: "6 open nurse practitioner jobs in Chattanooga, Tennessee, with the
 
 # Nurse Practitioner Jobs in Chattanooga, TN (2027)
 
-**6 open nurse practitioner jobs in Chattanooga, TN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 10 nurse practitioner jobs in the Chattanooga, TN area](https://nursingjobs.now/occupations/nurse-practitioner/in/chattanooga-tn?utm_source=github&utm_medium=np-jobs-list).
+**6 open nurse practitioner jobs in Chattanooga, TN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 10 nurse practitioner jobs in the Chattanooga, TN area](https://nursingjobs.now/occupations/nurse-practitioner/in/chattanooga-tn?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Tennessee](../states/tennessee.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=TN&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 

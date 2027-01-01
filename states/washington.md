@@ -1,29 +1,34 @@
 ---
 title: "Nurse Practitioner Jobs in Washington (2027)"
-description: "150 open nurse practitioner jobs in Washington, at Weatherby Healthcare, State of Washington (Veterans Homes & State Hospitals), Sound Physicians and others, with the pay each posting states. Updated every day."
+description: "187 open nurse practitioner jobs in Washington, at Weatherby Healthcare, MedSource Consultants, MultiCare Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Washington (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New nurse practitioner jobs in Washington by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=WA&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Kirkland](../cities/kirkland-wa.md) (5), [Tacoma](../cities/tacoma-wa.md) (5)
+By city: [Kirkland](../cities/kirkland-wa.md) (5)
 
-Every open job by city area, with pay and employers: [Seattle, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/seattle-wa?utm_source=github&utm_medium=np-jobs-list) (59), [Portland, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-or?utm_source=github&utm_medium=np-jobs-list) (53), [Spokane, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/spokane-wa?utm_source=github&utm_medium=np-jobs-list) (14), [Kennewick, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/kennewick-wa?utm_source=github&utm_medium=np-jobs-list) (13), [Bellingham, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/bellingham-wa?utm_source=github&utm_medium=np-jobs-list) (9), [Olympia, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/olympia-wa?utm_source=github&utm_medium=np-jobs-list) (8).
+Every open job by city area, with pay and employers: [Seattle, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/seattle-wa?utm_source=github&utm_medium=np-jobs-list) (72), [Portland, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-or?utm_source=github&utm_medium=np-jobs-list) (60), [Spokane, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/spokane-wa?utm_source=github&utm_medium=np-jobs-list) (19), [Kennewick, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/kennewick-wa?utm_source=github&utm_medium=np-jobs-list) (17), [Bellingham, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/bellingham-wa?utm_source=github&utm_medium=np-jobs-list) (10), [Olympia, WA](https://nursingjobs.now/occupations/nurse-practitioner/in/olympia-wa?utm_source=github&utm_medium=np-jobs-list) (8).
 
-**150 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $74.25 and $87.37, with $79.10 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/washington?utm_source=github&utm_medium=np-jobs-list).
+**187 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $74.52 and $90.00, with $81.49 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/washington?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CompHealth | [Locum Tenens OB-GYN, Family Medicine, or Women's Health Nurse Practitioner Job Opportunity - Seattle, WA](https://nursingjobs.now/jobs/comphealth/locum-tenens-ob-gyn-family-medicine-or-women-s-health-nurse-practitioner-job-opportunity?utm_source=github&utm_medium=np-jobs-list) | Seattle, WA | $70-$95/hr | Dec 17 |
 | Weatherby Healthcare | [Locums NP - General Surgery Position in Washington - Bellingham, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-general-surgery-position-in-washington-bellingham-wa?utm_source=github&utm_medium=np-jobs-list) | Bellingham, WA |  | Dec 10 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiology Job in Washington - Bellingham, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiology-job-in-washington-bellingham-wa?utm_source=github&utm_medium=np-jobs-list) | Bellingham, WA | $85 - $110/hour | Nov 30 |
 | Weatherby Healthcare | [Locums NP - Psychiatry Position in Washington - Auburn, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-psychiatry-position-in-washington-auburn-wa?utm_source=github&utm_medium=np-jobs-list) | Auburn, WA | $80 - $100/hour | Nov 30 |
+| CompHealth | [Experienced Podiatry Nurse Practitioner needed off the coast of Seattle, WA - Sign-On Bonus - Coupeville, WA](https://nursingjobs.now/jobs/comphealth/experienced-podiatry-nurse-practitioner-needed-off-the-coast-of-seattle-wa-sign-on-bonus?utm_source=github&utm_medium=np-jobs-list) | Coupeville, WA | $140000-$150000/yr | Nov 6 |
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Port Angeles, Kennewick and 1 more, WA |  | Sep 22 |
-| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Moses Lake and Kent, WA |  | Dec 30 |
+| CompHealth | [Family Nurse Practitioner (Perm FNP) -- Central WA Cascades - Relo & more! - Moses Lake, WA](https://nursingjobs.now/jobs/comphealth/family-nurse-practitioner-perm-fnp-central-wa-cascades-relo-more-moses-lake-wa?utm_source=github&utm_medium=np-jobs-list) | Moses Lake, WA | $131000-$152000/yr | Jul 28 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Moses Lake and Kent, WA |  | Dec 31 |
+| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Seattle, WA |  | Dec 31 |
+| Sea Mar Community Health Centers | [ARNP](https://nursingjobs.now/jobs/sea-mar-community-health-centers/arnp?utm_source=github&utm_medium=np-jobs-list) | Marysville, Lynnwood and 5 more, WA | $79,350-$132,250/yr | Dec 31 |
 | Astrya Global | [Locum Advanced Practice - Family Nurse Practitioner (FNP)](https://nursingjobs.now/jobs/astrya-global/locum-advanced-practice-family-nurse-practitioner-fnp?utm_source=github&utm_medium=np-jobs-list) | Elma and Aberdeen, WA |  | Dec 30 |
 | TinkBird Healthcare Staffing | [Nurse Practitioner - Family Practice](https://nursingjobs.now/jobs/tinkbird-healthcare-staffing/nurse-practitioner-family-practice?utm_source=github&utm_medium=np-jobs-list) | Seattle, WA |  | Dec 30 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Redmond, WA |  | Dec 30 |
@@ -43,7 +48,6 @@ Every open job by city area, with pay and employers: [Seattle, WA](https://nursi
 | State of Washington (Veterans Homes & State Hospitals) | [Advanced Registered Nurse Practitioner (ARNP) Lead, Psychiatric Mental Health - Chehalis](https://nursingjobs.now/jobs/washington-state-nursing/advanced-registered-nurse-practitioner-arnp-lead-psychiatric-mental-health-chehalis?utm_source=github&utm_medium=np-jobs-list) | Lewis County – Chehalis, WA | $136,092-$223,020/yr | Dec 22 |
 | MultiCare Health System | [ARNP Peds Hematology](https://nursingjobs.now/jobs/multicare-health-system/arnp-peds-hematology?utm_source=github&utm_medium=np-jobs-list) | Tacoma, WA | $153,922.00 - $161,373.00/year | Dec 22 |
 | MultiCare Health System | [Nurse Practitioner (ARNP) - Palliative Care](https://nursingjobs.now/jobs/multicare-health-system/nurse-practitioner-arnp-palliative-care?utm_source=github&utm_medium=np-jobs-list) | Tacoma, WA | $155,800-$167,200/yr | Dec 22 |
-| Sea Mar Community Health Centers | [ARNP](https://nursingjobs.now/jobs/sea-mar-community-health-centers/arnp?utm_source=github&utm_medium=np-jobs-list) | Lynnwood, Marysville and 5 more, WA | $80,168-$132,250/yr | Dec 22 |
 | Sea Mar Community Health Centers | [ARNP - Salary](https://nursingjobs.now/jobs/sea-mar-community-health-centers/arnp-salary?utm_source=github&utm_medium=np-jobs-list) | Battle Ground, Federal Way and 7 more, WA | $81,960-$131,250/yr | Dec 22 |
 | Sound Physicians | [Hospitalist Acute Care Nurse Practitioner (Nocturnist)](https://nursingjobs.now/jobs/sound-physicians/hospitalist-acute-care-nurse-practitioner-nocturnist?utm_source=github&utm_medium=np-jobs-list) | Puyallup, WA |  | Dec 22 |
 | GHR Healthcare | [NP Primary Care - Tacoma, WA](https://nursingjobs.now/jobs/ghr-healthcare-llc/np-primary-care-tacoma-wa?utm_source=github&utm_medium=np-jobs-list) | Tacoma, WA |  | Dec 21 |
@@ -61,6 +65,4 @@ Every open job by city area, with pay and employers: [Seattle, WA](https://nursi
 | King County Public Health (Seattle) | [Advanced Registered Nurse Practitioner - Jail Health Services](https://nursingjobs.now/jobs/king-county-public-health/advanced-registered-nurse-practitioner-jail-health-services?utm_source=github&utm_medium=np-jobs-list) | King County Correctional Facility and Kent, WA | $61.66-$86.80/hr | Dec 17 |
 | State of Washington (Veterans Homes & State Hospitals) | [Advanced Registered Nurse Practitioner (ARNP) - Chehalis](https://nursingjobs.now/jobs/washington-state-nursing/advanced-registered-nurse-practitioner-arnp-chehalis?utm_source=github&utm_medium=np-jobs-list) | Lewis County – Chehalis, WA | $59.27-$97.14/hr | Dec 17 |
 | Clarvida | [Nurse Practitioner Part Time](https://nursingjobs.now/jobs/clarvida/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Tri-Cities, WA | $70-$80/hour | Dec 17 |
-| GHR Healthcare | [Travel NP Primary Care- Tacoma, Washington - Tacoma, WA](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-primary-care-tacoma-washington-tacoma-wa?utm_source=github&utm_medium=np-jobs-list) | Tacoma, WA | $140,000-$160,000/year | Dec 17 |
-| Olympia Orthopaedic Associates | [Nurse Practitioner: Neurosurgery](https://nursingjobs.now/jobs/olympia-orthopaedic-associates/nurse-practitioner-neurosurgery?utm_source=github&utm_medium=np-jobs-list) | Olympia, WA | $100000-$175000/yr | Dec 15 |
 

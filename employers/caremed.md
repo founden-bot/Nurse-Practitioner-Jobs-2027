@@ -5,15 +5,15 @@ description: "Open nurse practitioner jobs at CareMed, with the pay each posting
 
 # CareMed: nurse practitioner jobs (2027)
 
-**19 open nurse practitioner jobs at CareMed, from its own job site. Updated Dec 31, 2026.** [CareMed on NursingJobs.Now](https://nursingjobs.now/employers/caremed?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**19 open nurse practitioner jobs at CareMed, from its own job site. Updated Jan 1, 2027.** [CareMed on NursingJobs.Now](https://nursingjobs.now/employers/caremed?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All nurse practitioner jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [PT Primary Nurse Practitioner - Toledo, OH](https://nursingjobs.now/jobs/caremed/pt-primary-nurse-practitioner-toledo-oh?utm_source=github&utm_medium=np-jobs-list) | Toledo, OH |  | Dec 27 |
+| [PT / FT Primary Nurse Practitioner - Toledo, OH](https://nursingjobs.now/jobs/caremed/pt-ft-primary-nurse-practitioner-toledo-oh?utm_source=github&utm_medium=np-jobs-list) | Toledo, OH |  | Dec 27 |
 | [Part Time Wound Care Nurse Practitioner - Jackson, OH](https://nursingjobs.now/jobs/caremed/part-time-wound-care-nurse-practitioner-jackson-oh?utm_source=github&utm_medium=np-jobs-list) | Jackson, OH |  | Dec 27 |
 | [Part Time Wound Care Nurse Practitioner - Portsmouth, OH](https://nursingjobs.now/jobs/caremed/part-time-wound-care-nurse-practitioner-portsmouth-oh?utm_source=github&utm_medium=np-jobs-list) | Portsmouth, OH |  | Dec 27 |
 | [Per Diem Wound Care Nurse Practitioner - Ottawa, KS](https://nursingjobs.now/jobs/caremed/per-diem-wound-care-nurse-practitioner-ottawa-ks?utm_source=github&utm_medium=np-jobs-list) | Ottawa, KS |  | Dec 27 |

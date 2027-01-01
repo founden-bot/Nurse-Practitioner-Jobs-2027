@@ -1,25 +1,27 @@
 ---
 title: "Nurse Practitioner Jobs in New Hampshire (2027)"
-description: "49 open nurse practitioner jobs in New Hampshire, at SolutionHealth, CHE Behavioral, ConvenientMD and others, with the pay each posting states. Updated every day."
+description: "52 open nurse practitioner jobs in New Hampshire, at CompHealth, CHE Behavioral, ConvenientMD and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New Hampshire (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New nurse practitioner jobs in New Hampshire by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NH&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Manchester](../cities/manchester-nh.md) (7)
+By city: [Manchester](../cities/manchester-nh.md) (7), [Littleton](../cities/littleton-nh.md) (5)
 
-Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/nurse-practitioner/in/boston-ma?utm_source=github&utm_medium=np-jobs-list) (168), [Manchester, NH](https://nursingjobs.now/occupations/nurse-practitioner/in/manchester-nh?utm_source=github&utm_medium=np-jobs-list) (30).
+Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/nurse-practitioner/in/boston-ma?utm_source=github&utm_medium=np-jobs-list) (169), [Manchester, NH](https://nursingjobs.now/occupations/nurse-practitioner/in/manchester-nh?utm_source=github&utm_medium=np-jobs-list) (31).
 
-**49 open in New Hampshire. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $71.52 and $97.50, with $92.50 in the middle. The 35 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-hampshire?utm_source=github&utm_medium=np-jobs-list).
+**52 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $76.76 and $96.25, with $92.50 in the middle. The 38 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-hampshire?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Lebanon and Concord, NH |  | Dec 30 |
+| CompHealth | [Locum Tenens NP - Neonatology Position in New Hampshire - Peterborough, NH](https://nursingjobs.now/jobs/comphealth/locum-tenens-np-neonatology-position-in-new-hampshire-peterborough-nh?utm_source=github&utm_medium=np-jobs-list) | Peterborough, NH | $80-$105/hr | Nov 16 |
+| CompHealth | [Family Nurse Practitioner --Scenic Small-town New Hampshire/NH--Loan Repay & Relo - Jaffrey, NH](https://nursingjobs.now/jobs/comphealth/family-nurse-practitioner-scenic-small-town-new-hampshire-nh-loan-repay-relo-jaffrey-nh?utm_source=github&utm_medium=np-jobs-list) | Jaffrey, NH |  | Aug 4 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Lebanon and Concord, NH |  | Dec 31 |
 | LifeStance Health | [Psychiatric Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Exeter, Concord and 8 more, NH |  | Dec 30 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | New Hampshire |  | Dec 28 |
 | ConvenientMD | [New Grad - Family Nurse Practitioner (FNP) - Urgent Care](https://nursingjobs.now/jobs/convenientmd/new-grad-family-nurse-practitioner-fnp-urgent-care?utm_source=github&utm_medium=np-jobs-list) | Belmont, Exeter and 5 more, NH |  | Dec 28 |
@@ -47,6 +49,7 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Concord Hospital | [APRN - Pulmonary / Critical Care Nights (Laconia)](https://nursingjobs.now/jobs/concord-hospital/aprn-pulmonary-critical-care-nights-laconia?utm_source=github&utm_medium=np-jobs-list) | Laconia, NH |  | Nov 12 |
 | North Country Healthcare | [Psychiatric Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/north-country-healthcare/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Littleton, NH |  | Nov 6 |
 | Martin's Point Health Care | [Nurse Practitioner - Primary Care](https://nursingjobs.now/jobs/martins-point-health-care/nurse-practitioner-primary-care?utm_source=github&utm_medium=np-jobs-list) | Portsmouth, NH | $135,000 - $160,000/year | Nov 6 |
+| CompHealth | [Perm Primary Care Nurse Practitioner needed in New Hampshire - Work/Life Balance! - Littleton, NH](https://nursingjobs.now/jobs/comphealth/perm-primary-care-nurse-practitioner-needed-in-new-hampshire-work-life-balance-littleton?utm_source=github&utm_medium=np-jobs-list) | Littleton, NH |  | Oct 12 |
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Urgent Care - Hudson, NH](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-urgent-care-hudson-nh?utm_source=github&utm_medium=np-jobs-list) | Hudson, NH |  | Oct 1 |
 | Weatherby Healthcare | [Locum Tenens Cardiology or Invasive Cardiology Nurse Practitioner Job Opportunity in New Hampshire - Manchester, NH](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-cardiology-or-invasive-cardiology-nurse-practitioner-job-opportunity-in-new?utm_source=github&utm_medium=np-jobs-list) | Manchester, NH | $85 - $110/hour | Sep 21 |
 | Covenant Health (New England) | [Women's Health Nurse Practitioner](https://nursingjobs.now/jobs/covenant-health-new-england/women-s-health-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Nashua, NH |  | Sep 9 |

@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in Denver, CO (2027)"
-description: "10 open nurse practitioner jobs in Denver, Colorado, with the pay each posting states. Updated every day."
+description: "9 open nurse practitioner jobs in Denver, Colorado, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Denver, CO (2027)
 
-**10 open nurse practitioner jobs in Denver, CO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 42 nurse practitioner jobs in the Denver, CO area](https://nursingjobs.now/occupations/nurse-practitioner/in/denver-co?utm_source=github&utm_medium=np-jobs-list).
+**9 open nurse practitioner jobs in Denver, CO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 43 nurse practitioner jobs in the Denver, CO area](https://nursingjobs.now/occupations/nurse-practitioner/in/denver-co?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Colorado](../states/colorado.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=CO&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
@@ -22,4 +22,3 @@ description: "10 open nurse practitioner jobs in Denver, Colorado, with the pay 
 | AccentCare | [Nurse Practitioner, Palliative Care](https://nursingjobs.now/jobs/accentcare/nurse-practitioner-palliative-care?utm_source=github&utm_medium=np-jobs-list) |  | Dec 7 |
 | Relief Mental Health | [Behavioral Health PMHNP](https://nursingjobs.now/jobs/relief-mental-health/behavioral-health-pmhnp?utm_source=github&utm_medium=np-jobs-list) | $57.69-$75/hr | Nov 23 |
 | Relief Mental Health | [Psychiatric Mental Health Nurse Practitioner](https://nursingjobs.now/jobs/relief-mental-health/psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Nov 23 |
-| Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Hospital Medicine - Denver, CO](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-denver-co?utm_source=github&utm_medium=np-jobs-list) | $90.00-$95.00 per hour | Nov 3 |

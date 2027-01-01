@@ -5,15 +5,15 @@ description: "5 open nurse practitioner jobs in St. Paul, Minnesota, with the pa
 
 # Nurse Practitioner Jobs in St. Paul, MN (2027)
 
-**5 open nurse practitioner jobs in St. Paul, MN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 35 nurse practitioner jobs in the Minneapolis-St. Paul, MN area](https://nursingjobs.now/occupations/nurse-practitioner/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=np-jobs-list).
+**5 open nurse practitioner jobs in St. Paul, MN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 39 nurse practitioner jobs in the Minneapolis-St. Paul, MN area](https://nursingjobs.now/occupations/nurse-practitioner/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Minnesota](../states/minnesota.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=MN&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | $118,000-$164,000/yr | Dec 30 |
+| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 31 |
 | Allina Health | [Nurse Practitioner - Women's Health](https://nursingjobs.now/jobs/allina-health/nurse-practitioner-women-s-health?utm_source=github&utm_medium=np-jobs-list) | $129,400 to $145,000 per year | Dec 23 |
 | Fairview Health Services | [Nurse Practitioner - SOC Triage Hospitalist](https://nursingjobs.now/jobs/fairview-health-services/nurse-practitioner-soc-triage-hospitalist?utm_source=github&utm_medium=np-jobs-list) | $127670.4-$184433.6/yr | Dec 15 |
 | HealthPartners | [Neonatal Nurse Practitioner - Per Diem](https://nursingjobs.now/jobs/healthpartners/neonatal-nurse-practitioner-per-diem?utm_source=github&utm_medium=np-jobs-list) | $86-$100/hr | Dec 3 |

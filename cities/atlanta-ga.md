@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in Atlanta, GA (2027)"
-description: "9 open nurse practitioner jobs in Atlanta, Georgia, with the pay each posting states. Updated every day."
+description: "7 open nurse practitioner jobs in Atlanta, Georgia, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Atlanta, GA (2027)
 
-**9 open nurse practitioner jobs in Atlanta, GA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 51 nurse practitioner jobs in the Atlanta, GA area](https://nursingjobs.now/occupations/nurse-practitioner/in/atlanta-ga?utm_source=github&utm_medium=np-jobs-list).
+**7 open nurse practitioner jobs in Atlanta, GA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 60 nurse practitioner jobs in the Atlanta, GA area](https://nursingjobs.now/occupations/nurse-practitioner/in/atlanta-ga?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Georgia](../states/georgia.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=GA&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
@@ -19,6 +19,4 @@ description: "9 open nurse practitioner jobs in Atlanta, Georgia, with the pay e
 | Emory Healthcare | [Memory Care Advance Practice Provider, PA / NP](https://nursingjobs.now/jobs/emory-healthcare/memory-care-advance-practice-provider-pa-np?utm_source=github&utm_medium=np-jobs-list) |  | Dec 17 |
 | Piedmont Healthcare | [CVICU Variable Nights - Nurse Practitioner/Physican Assistant – Piedmont Atlanta](https://nursingjobs.now/jobs/piedmont-healthcare/cvicu-variable-nights-nurse-practitioner-physican-assistant-piedmont-atlanta?utm_source=github&utm_medium=np-jobs-list) |  | Dec 17 |
 | Removery | [Nurse Practitioner](https://nursingjobs.now/jobs/removery/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | $55-60/hr | Dec 17 |
-| Removery | [Nurse Practitioner - Part-time](https://nursingjobs.now/jobs/removery/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | $60/hr | Dec 17 |
 | VITAS Healthcare | [Nurse Practitioner](https://nursingjobs.now/jobs/vitas-healthcare/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 17 |
-| Marathon Health | [PRN Family Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | $55-$90/hr | Dec 15 |

@@ -1,13 +1,13 @@
 ---
 title: "Nurse Practitioner Jobs in Anchorage, AK (2027)"
-description: "12 open nurse practitioner jobs in Anchorage, Alaska, with the pay each posting states. Updated every day."
+description: "13 open nurse practitioner jobs in Anchorage, Alaska, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Anchorage, AK (2027)
 
-**12 open nurse practitioner jobs in Anchorage, AK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 14 nurse practitioner jobs in the Anchorage, AK area](https://nursingjobs.now/occupations/nurse-practitioner/in/anchorage-ak?utm_source=github&utm_medium=np-jobs-list).
+**13 open nurse practitioner jobs in Anchorage, AK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 15 nurse practitioner jobs in the Anchorage, AK area](https://nursingjobs.now/occupations/nurse-practitioner/in/anchorage-ak?utm_source=github&utm_medium=np-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Alaska](../states/alaska.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=AK&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md)
 
@@ -16,6 +16,7 @@ description: "12 open nurse practitioner jobs in Anchorage, Alaska, with the pay
 | MedSource Consultants | [Nurse Practitioner - Family](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner-family?utm_source=github&utm_medium=np-jobs-list) |  | Dec 22 |
 | Universal Health Services | [Child Adolescent Psychiatric NP / PMHNP / Anchorage, Alaska](https://nursingjobs.now/jobs/universal-health-services/child-adolescent-psychiatric-np-pmhnp-anchorage-alaska?utm_source=github&utm_medium=np-jobs-list) | $170,000 - $190,000/year | Dec 17 |
 | Acadia Healthcare | [Nurse Practitioner - Addiction Medicine](https://nursingjobs.now/jobs/acadia-healthcare/nurse-practitioner-addiction-medicine?utm_source=github&utm_medium=np-jobs-list) | $55-$90/hr | Dec 16 |
+| CompHealth | [Locum Tenens Adult, Family, or Internal Medicine Nurse Practitioner Job - Anchorage, AK](https://nursingjobs.now/jobs/comphealth/locum-tenens-adult-family-or-internal-medicine-nurse-practitioner-job-anchorage-ak?utm_source=github&utm_medium=np-jobs-list) | $70-$90/hr | Dec 11 |
 | Universal Health Services | [Nurse Practitioner](https://nursingjobs.now/jobs/universal-health-services/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 11 |
 | Compassus | [Hospice Nurse Practitioner - PPV](https://nursingjobs.now/jobs/compassus/hospice-nurse-practitioner-ppv?utm_source=github&utm_medium=np-jobs-list) |  | Dec 10 |
 | Weatherby Healthcare | [Locums NP - Internal Medicine Position - Anchorage, AK](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-internal-medicine-position-anchorage-ak?utm_source=github&utm_medium=np-jobs-list) |  | Dec 10 |

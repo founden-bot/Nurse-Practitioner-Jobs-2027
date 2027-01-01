@@ -1,21 +1,21 @@
 ---
 title: "Nurse Practitioner Jobs in Alaska (2027)"
-description: "25 open nurse practitioner jobs in Alaska, at Cell Staff, Mosaic Health, Alaska Native Tribal Health Consortium and others, with the pay each posting states. Updated every day."
+description: "26 open nurse practitioner jobs in Alaska, at Mosaic Health, Cell Staff, Alaska Native Tribal Health Consortium and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Alaska (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New nurse practitioner jobs in Alaska by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=AK&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Anchorage](../cities/anchorage-ak.md) (12)
+By city: [Anchorage](../cities/anchorage-ak.md) (13)
 
-Every open job by city area, with pay and employers: [Anchorage, AK](https://nursingjobs.now/occupations/nurse-practitioner/in/anchorage-ak?utm_source=github&utm_medium=np-jobs-list) (14).
+Every open job by city area, with pay and employers: [Anchorage, AK](https://nursingjobs.now/occupations/nurse-practitioner/in/anchorage-ak?utm_source=github&utm_medium=np-jobs-list) (15).
 
-**25 open in Alaska. Updated Dec 31, 2026.** The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/alaska?utm_source=github&utm_medium=np-jobs-list).
+**26 open in Alaska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $70.00 and $76.25, with $72.50 in the middle. The 26 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/alaska?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ Every open job by city area, with pay and employers: [Anchorage, AK](https://nur
 | Universal Health Services | [Child Adolescent Psychiatric NP / PMHNP / Anchorage, Alaska](https://nursingjobs.now/jobs/universal-health-services/child-adolescent-psychiatric-np-pmhnp-anchorage-alaska?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK | $170,000 - $190,000/year | Dec 17 |
 | Acadia Healthcare | [Nurse Practitioner - Addiction Medicine](https://nursingjobs.now/jobs/acadia-healthcare/nurse-practitioner-addiction-medicine?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK | $55-$90/hr | Dec 16 |
 | Universal Health Services | [Nurse Practitioner](https://nursingjobs.now/jobs/universal-health-services/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK |  | Dec 11 |
+| CompHealth | [Locum Tenens Adult, Family, or Internal Medicine Nurse Practitioner Job - Anchorage, AK](https://nursingjobs.now/jobs/comphealth/locum-tenens-adult-family-or-internal-medicine-nurse-practitioner-job-anchorage-ak?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK | $70-$90/hr | Dec 11 |
 | Compassus | [Hospice Nurse Practitioner - PPV](https://nursingjobs.now/jobs/compassus/hospice-nurse-practitioner-ppv?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK |  | Dec 10 |
 | Weatherby Healthcare | [Locums NP - Internal Medicine Position - Anchorage, AK](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-internal-medicine-position-anchorage-ak?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK |  | Dec 10 |
 | Mosaic Health | [Nurse Practitioner (Primary Care) – Anchorage, Alaska / Vera Whole Health](https://nursingjobs.now/jobs/mosaic-health/nurse-practitioner-primary-care-anchorage-alaska-vera-whole-health?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK | $119,313.00 - $178,968.00/year | Dec 8 |

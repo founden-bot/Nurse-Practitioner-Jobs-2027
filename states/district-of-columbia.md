@@ -1,21 +1,21 @@
 ---
 title: "Nurse Practitioner Jobs in District of Columbia (2027)"
-description: "29 open nurse practitioner jobs in District of Columbia, at Allara Health, Universal Health Services, Sound Physicians and others, with the pay each posting states. Updated every day."
+description: "29 open nurse practitioner jobs in District of Columbia, at Universal Health Services, Allara Health, Sound Physicians and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in District of Columbia (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New nurse practitioner jobs in District of Columbia by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=DC&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Washington](../cities/washington-dc.md) (21)
 
-Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/nurse-practitioner/in/washington-dc?utm_source=github&utm_medium=np-jobs-list) (81).
+Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/nurse-practitioner/in/washington-dc?utm_source=github&utm_medium=np-jobs-list) (83).
 
-**29 open in District of Columbia. Updated Dec 31, 2026.** The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/district-of-columbia?utm_source=github&utm_medium=np-jobs-list).
+**29 open in District of Columbia. Updated Jan 1, 2027.** The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/district-of-columbia?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

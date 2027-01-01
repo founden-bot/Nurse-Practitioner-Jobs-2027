@@ -5,9 +5,9 @@ description: "Open nurse practitioner jobs at MedSource Consultants, with the pa
 
 # MedSource Consultants: nurse practitioner jobs (2027)
 
-**15 open nurse practitioner jobs at MedSource Consultants, from its own job site. Updated Dec 31, 2026.** [MedSource Consultants on NursingJobs.Now](https://nursingjobs.now/employers/medsource-consultants?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**15 open nurse practitioner jobs at MedSource Consultants, from its own job site. Updated Jan 1, 2027.** [MedSource Consultants on NursingJobs.Now](https://nursingjobs.now/employers/medsource-consultants?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All nurse practitioner jobs](../README.md)
 
@@ -24,7 +24,7 @@ description: "Open nurse practitioner jobs at MedSource Consultants, with the pa
 | [Pulmonolgy Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/pulmonolgy-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Somerset, KY |  | Dec 29 |
 | [Wound Care Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/wound-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Fort Mohave, AZ |  | Dec 29 |
 | [Nurse Practitioner - Family](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner-family?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK |  | Dec 22 |
-| [Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Modesto and Redding, CA |  | Dec 21 |
+| [Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Loveland and Colorado Springs, CO |  | Dec 21 |
 | [Advanced Practice (NP)](https://nursingjobs.now/jobs/medsource-consultants/advanced-practice-np?utm_source=github&utm_medium=np-jobs-list) | Anderson, IN |  | Dec 16 |
 | [Nurse Practitioner/Psychiatry](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner-psychiatry?utm_source=github&utm_medium=np-jobs-list) | Augusta, ME |  | Dec 1 |
 | [Family Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/family-psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Maine |  | Nov 3 |

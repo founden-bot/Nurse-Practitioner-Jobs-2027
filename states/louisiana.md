@@ -1,25 +1,27 @@
 ---
 title: "Nurse Practitioner Jobs in Louisiana (2027)"
-description: "86 open nurse practitioner jobs in Louisiana, at UnitedHealth Group, Fast Pace Health, FMOL Health and others, with the pay each posting states. Updated every day."
+description: "90 open nurse practitioner jobs in Louisiana, at UnitedHealth Group, FMOL Health, Fast Pace Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Louisiana (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New nurse practitioner jobs in Louisiana by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=LA&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Lafayette](../cities/lafayette-la.md) (6), [Shreveport](../cities/shreveport-la.md) (5)
+By city: [Lafayette](../cities/lafayette-la.md) (6), [New Orleans](../cities/new-orleans-la.md) (5)
 
-Every open job by city area, with pay and employers: [New Orleans, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/new-orleans-la?utm_source=github&utm_medium=np-jobs-list) (22), [Lafayette, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/lafayette-la?utm_source=github&utm_medium=np-jobs-list) (14), [Baton Rouge, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/baton-rouge-la?utm_source=github&utm_medium=np-jobs-list) (12), [Shreveport, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/shreveport-la?utm_source=github&utm_medium=np-jobs-list) (9), [Lake Charles, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/lake-charles-la?utm_source=github&utm_medium=np-jobs-list) (7), [Alexandria, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/alexandria-la?utm_source=github&utm_medium=np-jobs-list) (5), [Houma, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/houma-la?utm_source=github&utm_medium=np-jobs-list) (5).
+Every open job by city area, with pay and employers: [New Orleans, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/new-orleans-la?utm_source=github&utm_medium=np-jobs-list) (23), [Lafayette, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/lafayette-la?utm_source=github&utm_medium=np-jobs-list) (15), [Baton Rouge, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/baton-rouge-la?utm_source=github&utm_medium=np-jobs-list) (12), [Shreveport, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/shreveport-la?utm_source=github&utm_medium=np-jobs-list) (9), [Lake Charles, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/lake-charles-la?utm_source=github&utm_medium=np-jobs-list) (7), [Slidell, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/slidell-la?utm_source=github&utm_medium=np-jobs-list) (6), [Alexandria, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/alexandria-la?utm_source=github&utm_medium=np-jobs-list) (5), [Houma, LA](https://nursingjobs.now/occupations/nurse-practitioner/in/houma-la?utm_source=github&utm_medium=np-jobs-list) (5).
 
-**86 open in Louisiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $71.12 and $83.75, with $75.00 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/louisiana?utm_source=github&utm_medium=np-jobs-list).
+**90 open in Louisiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $73.06 and $99.75, with $83.75 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/louisiana?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CompHealth | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Job in Louisiana - New Orleans, LA](https://nursingjobs.now/jobs/comphealth/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-in-louisiana-new-orleans-la?utm_source=github&utm_medium=np-jobs-list) | New Orleans, LA | $105-$138/hr | Dec 16 |
 | UnitedHealth Group | [Palliative Care Nurse Practitioner](https://nursingjobs.now/jobs/unitedhealth-group/palliative-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Alexandria and Opelousas, LA |  | Dec 15 |
+| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Covington, LA |  | Dec 31 |
 | Compassus | [Nurse Practitioner - PPV](https://nursingjobs.now/jobs/compassus/nurse-practitioner-ppv?utm_source=github&utm_medium=np-jobs-list) | Lafayette, LA |  | Dec 28 |
 | UnitedHealth Group | [Full-time HouseCalls Nurse Practitioner - Iberia, Lafayette, St. Mary Parishes, LA](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-iberia-lafayette-st-mary-parishes-la?utm_source=github&utm_medium=np-jobs-list) | Plaquemine, LA |  | Dec 28 |
 | UnitedHealth Group | [Full-time HouseCalls Nurse Practitioner - Louisiana Statewide Traveler](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-louisiana-statewide-traveler?utm_source=github&utm_medium=np-jobs-list) | Lake Charles, LA |  | Dec 28 |
@@ -58,6 +60,4 @@ Every open job by city area, with pay and employers: [New Orleans, LA](https://n
 | RestorixHealth | [At-Home Nurse Practitioner - New Orleans, LA - Part-Time](https://nursingjobs.now/jobs/restorixhealth/at-home-nurse-practitioner-new-orleans-la-part-time?utm_source=github&utm_medium=np-jobs-list) | New Orleans, LA |  | Nov 6 |
 | HCO Behavioral Health | [Psychiatric Nurse Practitioner - Telehealth Position](https://nursingjobs.now/jobs/hco-behavioral-health/psychiatric-nurse-practitioner-telehealth-position?utm_source=github&utm_medium=np-jobs-list) | New Orleans, LA |  | Nov 5 |
 | MedElite Group | [Nephrology Nurse Practitioner](https://nursingjobs.now/jobs/medelite-group/nephrology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Oak Grove, LA |  | Nov 4 |
-| Weatherby Healthcare | [Locums NP - Neonatology Position - Shreveport, LA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neonatology-position-shreveport-la?utm_source=github&utm_medium=np-jobs-list) | Shreveport, LA | $80 - $105/hour | Nov 4 |
-| Willis-Knighton Health System | [Nurse Practitioner](https://nursingjobs.now/jobs/willis-knighton-health-system/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Shreveport, LA |  | Oct 29 |
 

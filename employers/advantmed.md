@@ -5,14 +5,16 @@ description: "Open nurse practitioner jobs at Advantmed, with the pay each posti
 
 # Advantmed: nurse practitioner jobs (2027)
 
-**16 open nurse practitioner jobs at Advantmed, from its own job site. Updated Dec 31, 2026.** [Advantmed on NursingJobs.Now](https://nursingjobs.now/employers/advantmed?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
+**18 open nurse practitioner jobs at Advantmed, from its own job site. Updated Jan 1, 2027.** [Advantmed on NursingJobs.Now](https://nursingjobs.now/employers/advantmed?utm_source=github&utm_medium=np-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All nurse practitioner jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Field Nurse Practitioner - Bannock County, Idaho](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-bannock-county-idaho?utm_source=github&utm_medium=np-jobs-list) | Pocatello, ID |  | Dec 31 |
+| [Field Nurse Practitioner - Benton County, Arkansas](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-benton-county-arkansas?utm_source=github&utm_medium=np-jobs-list) | Bentonville, AR |  | Dec 31 |
 | [Field Nurse Practitioner - Kootenai County, Idaho](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-kootenai-county-idaho?utm_source=github&utm_medium=np-jobs-list) | Coeur d'Alene, ID |  | Dec 24 |
 | [Field Nurse Practitioner - Nassau County, NY](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-nassau-county-ny?utm_source=github&utm_medium=np-jobs-list) | Hempstead, NY |  | Dec 22 |
 | [Field Nurse Practitioner - Baton Rouge Parish, LA](https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-baton-rouge-parish-la?utm_source=github&utm_medium=np-jobs-list) | Baton Rouge, LA |  | Dec 9 |

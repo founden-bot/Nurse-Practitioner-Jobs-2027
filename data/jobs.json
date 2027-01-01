@@ -1,29 +1,29 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-31",
- "note": "\"Posted on\" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.",
+ "updated": "2027-01-01",
+ "note": "\"Posted on\" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.",
  "open_jobs_by_state": {
   "Alabama": {
-   "nurse-practitioner": 64
+   "nurse-practitioner": 67
   },
   "Alaska": {
-   "nurse-practitioner": 25
+   "nurse-practitioner": 26
   },
   "Arizona": {
-   "nurse-practitioner": 134
+   "nurse-practitioner": 143
   },
   "Arkansas": {
-   "nurse-practitioner": 80
+   "nurse-practitioner": 81
   },
   "California": {
-   "nurse-practitioner": 337
+   "nurse-practitioner": 371
   },
   "Colorado": {
-   "nurse-practitioner": 84
+   "nurse-practitioner": 91
   },
   "Connecticut": {
-   "nurse-practitioner": 58
+   "nurse-practitioner": 63
   },
   "Delaware": {
    "nurse-practitioner": 32
@@ -32,130 +32,130 @@
    "nurse-practitioner": 29
   },
   "Florida": {
-   "nurse-practitioner": 335
+   "nurse-practitioner": 343
   },
   "Georgia": {
-   "nurse-practitioner": 102
+   "nurse-practitioner": 110
   },
   "Hawaii": {
    "nurse-practitioner": 22
   },
   "Idaho": {
-   "nurse-practitioner": 22
+   "nurse-practitioner": 24
   },
   "Illinois": {
-   "nurse-practitioner": 181
+   "nurse-practitioner": 192
   },
   "Indiana": {
-   "nurse-practitioner": 168
+   "nurse-practitioner": 174
   },
   "Iowa": {
-   "nurse-practitioner": 55
+   "nurse-practitioner": 56
   },
   "Kansas": {
-   "nurse-practitioner": 63
+   "nurse-practitioner": 64
   },
   "Kentucky": {
    "nurse-practitioner": 96
   },
   "Louisiana": {
-   "nurse-practitioner": 86
+   "nurse-practitioner": 90
   },
   "Maine": {
-   "nurse-practitioner": 44
+   "nurse-practitioner": 49
   },
   "Maryland": {
-   "nurse-practitioner": 134
+   "nurse-practitioner": 138
   },
   "Massachusetts": {
-   "nurse-practitioner": 237
+   "nurse-practitioner": 241
   },
   "Michigan": {
-   "nurse-practitioner": 56
+   "nurse-practitioner": 62
   },
   "Minnesota": {
-   "nurse-practitioner": 60
+   "nurse-practitioner": 65
   },
   "Mississippi": {
    "nurse-practitioner": 65
   },
   "Missouri": {
-   "nurse-practitioner": 169
+   "nurse-practitioner": 177
   },
   "Montana": {
-   "nurse-practitioner": 23
-  },
-  "Nebraska": {
    "nurse-practitioner": 28
   },
+  "Nebraska": {
+   "nurse-practitioner": 29
+  },
   "Nevada": {
-   "nurse-practitioner": 38
+   "nurse-practitioner": 40
   },
   "New Hampshire": {
-   "nurse-practitioner": 49
+   "nurse-practitioner": 52
   },
   "New Jersey": {
-   "nurse-practitioner": 170
+   "nurse-practitioner": 175
   },
   "New Mexico": {
-   "nurse-practitioner": 89
+   "nurse-practitioner": 96
   },
   "New York": {
-   "nurse-practitioner": 324
+   "nurse-practitioner": 327
   },
   "North Carolina": {
-   "nurse-practitioner": 147
+   "nurse-practitioner": 174
   },
   "North Dakota": {
-   "nurse-practitioner": 24
+   "nurse-practitioner": 27
   },
   "Ohio": {
-   "nurse-practitioner": 222
+   "nurse-practitioner": 230
   },
   "Oklahoma": {
-   "nurse-practitioner": 62
+   "nurse-practitioner": 69
   },
   "Oregon": {
-   "nurse-practitioner": 84
+   "nurse-practitioner": 93
   },
   "Pennsylvania": {
-   "nurse-practitioner": 247
+   "nurse-practitioner": 259
   },
   "Rhode Island": {
-   "nurse-practitioner": 42
+   "nurse-practitioner": 43
   },
   "South Carolina": {
-   "nurse-practitioner": 71
+   "nurse-practitioner": 72
   },
   "South Dakota": {
-   "nurse-practitioner": 11
+   "nurse-practitioner": 13
   },
   "Tennessee": {
-   "nurse-practitioner": 113
+   "nurse-practitioner": 115
   },
   "Texas": {
-   "nurse-practitioner": 406
+   "nurse-practitioner": 419
   },
   "Utah": {
-   "nurse-practitioner": 20
+   "nurse-practitioner": 23
   },
   "Vermont": {
-   "nurse-practitioner": 18
+   "nurse-practitioner": 19
   },
   "Virginia": {
-   "nurse-practitioner": 138
+   "nurse-practitioner": 149
   },
   "Washington": {
-   "nurse-practitioner": 150
+   "nurse-practitioner": 187
   },
   "West Virginia": {
-   "nurse-practitioner": 41
+   "nurse-practitioner": 46
   },
   "Wisconsin": {
-   "nurse-practitioner": 74
+   "nurse-practitioner": 83
   },
   "Wyoming": {
-   "nurse-practitioner": 6
+   "nurse-practitioner": 9
   }
  },
  "jobs": [
@@ -173,6 +173,7 @@
     "IL",
     "IN",
     "KS",
+    "LA",
     "MD",
     "MI",
     "MN",
@@ -189,11 +190,22 @@
     "TN",
     "TX",
     "VA",
+    "WA",
     "WI"
    ],
-   "pay": "$118,000–$164,000/yr",
-   "posted_on": "2026-12-30",
+   "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP Trauma Surgery - Montgomery, AL",
+   "employer": "GHR Healthcare",
+   "where": "Montgomery, AL",
+   "states": [
+    "AL"
+   ],
+   "pay": "$3620-$4290/wk",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-trauma-surgery-montgomery-al?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner",
@@ -230,18 +242,6 @@
    ],
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/southeast-health/nurse-practitioner-urology-clinic?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner - PRN",
-   "employer": "Premise Health",
-   "where": "Andalusia, AL",
-   "states": [
-    "AL",
-    "CA",
-    "IL"
-   ],
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/premise-health/nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "HouseCalls - Nurse Practitioner - Coffee and Geneva-Counties-AL",
@@ -395,6 +395,17 @@
    "url": "https://nursingjobs.now/jobs/childrens-of-alabama/pnp-picu-shift-app?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Permanent Outpatient Pediatric Clinic NP- Birmingham, AL Suburbs - Oneonta, AL",
+   "employer": "CompHealth",
+   "where": "Oneonta, AL",
+   "states": [
+    "AL"
+   ],
+   "specialty": "PNP",
+   "posted_on": "2026-12-10",
+   "url": "https://nursingjobs.now/jobs/comphealth/permanent-outpatient-pediatric-clinic-np-birmingham-al-suburbs-oneonta-al?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Hospice Nurse Practitioner",
    "employer": "VitalCaring",
    "where": "Butler, AL",
@@ -485,6 +496,16 @@
    ],
    "posted_on": "2026-07-16",
    "url": "https://nursingjobs.now/jobs/baptist-health-montgomery/nurse-practitioner-neurosurgery-np?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP Nurse Practitioner - Geriatric - Montgomery AL--Sign-on/Full Benefits - Montgomery, AL",
+   "employer": "CompHealth",
+   "where": "Montgomery, AL",
+   "states": [
+    "AL"
+   ],
+   "posted_on": "2026-07-07",
+   "url": "https://nursingjobs.now/jobs/comphealth/np-nurse-practitioner-geriatric-montgomery-al-sign-on-full-benefits-montgomery-al?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Neonatal ICU Nurse Practitioner Full Time",
@@ -590,6 +611,26 @@
    "specialty": "PMHNP",
    "posted_on": "2026-03-20",
    "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-alabama?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "AL Licensed Cardiothoracic NP Needed - Dothan, AL",
+   "employer": "Caliber Healthcare Solutions",
+   "where": "Dothan, AL",
+   "states": [
+    "AL"
+   ],
+   "posted_on": "2025-09-24",
+   "url": "https://nursingjobs.now/jobs/caliber-health/al-licensed-cardiothoracic-np-needed-dothan-al?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Ongoing Opportunity Cardiothoracic NP Job - Dothan, AL",
+   "employer": "Caliber Healthcare Solutions",
+   "where": "Dothan, AL",
+   "states": [
+    "AL"
+   ],
+   "posted_on": "2025-08-11",
+   "url": "https://nursingjobs.now/jobs/caliber-health/ongoing-opportunity-cardiothoracic-np-job-dothan-al?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Part Time Remote Psychiatric Nurse Practitioner - Fee For Service",
@@ -700,6 +741,17 @@
    ],
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/universal-health-services/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens Adult, Family, or Internal Medicine Nurse Practitioner Job - Anchorage, AK",
+   "employer": "CompHealth",
+   "where": "Anchorage, AK",
+   "states": [
+    "AK"
+   ],
+   "pay": "$70-$90/hr",
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-adult-family-or-internal-medicine-nurse-practitioner-job-anchorage-ak?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Hospice Nurse Practitioner - PPV",
@@ -872,6 +924,29 @@
    "url": "https://nursingjobs.now/jobs/seldovia-village-tribe/nurse-practitioner-integrative-or-functional-medicine?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner",
+   "employer": "CVS Health",
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ",
+    "CA",
+    "CT",
+    "FL",
+    "IL",
+    "IN",
+    "KS",
+    "MA",
+    "NV",
+    "NJ",
+    "NY",
+    "OH",
+    "PA",
+    "VA"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Urology Nurse Practitioner",
    "employer": "MedSource Consultants",
    "where": "Lake Havasu City, AZ",
@@ -882,6 +957,32 @@
    "url": "https://nursingjobs.now/jobs/medsource-consultants/urology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner, Advanced Practice Provider",
+   "employer": "CVS Health",
+   "where": "Tucson and Phoenix, AZ",
+   "states": [
+    "AZ",
+    "CO",
+    "CT",
+    "IN",
+    "KS",
+    "MI",
+    "NM",
+    "NY",
+    "NC",
+    "OH",
+    "OK",
+    "PA",
+    "RI",
+    "SC",
+    "TX",
+    "VA"
+   ],
+   "pay": "$78,331–$224,952/yr",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner in Tucson, AZ Making over $140k - Tucson, AZ",
    "employer": "Optigy Group",
    "where": "Tucson, AZ",
@@ -890,6 +991,17 @@
    ],
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-in-tucson-az-making-over-140k-tucson-az?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner, Advanced Practice Provider, Spanish Speaking",
+   "employer": "CVS Health",
+   "where": "Chandler, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$87,035.00 - $187,460.00/year",
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider-spanish-speaking?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locums NP - Neurology Position in Arizona - Prescott, AZ",
@@ -911,6 +1023,17 @@
    ],
    "posted_on": "2026-11-17",
    "url": "https://nursingjobs.now/jobs/kingman-regional-medical-center/pulmonology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locums NP - Cardiology Job in Arizona - Tucson, AZ",
+   "employer": "CompHealth",
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$85-$110/hr",
+   "posted_on": "2026-10-26",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-cardiology-job-in-arizona-tucson-az?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Tenens NP - Neonatology Position in Arizona - Tucson, AZ",
@@ -935,6 +1058,16 @@
    "url": "https://nursingjobs.now/jobs/optima-medical/nurse-practitioner-new-grads-welcome?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Hospice Nurse Practitioner - PRN",
+   "employer": "VitalCaring",
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/vitalcaring/hospice-nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner",
    "employer": "Comprehensive Rehab Consultants",
    "where": "Show Low and Green Valley, AZ",
@@ -942,9 +1075,9 @@
     "AZ",
     "CA",
     "CO",
-    "CT",
     "DE",
     "FL",
+    "GA",
     "ID",
     "IL",
     "ME",
@@ -970,32 +1103,8 @@
     "WA",
     "WV"
    ],
-   "posted_on": "2026-12-30",
+   "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner",
-   "employer": "CVS Health",
-   "where": "Tucson, AZ",
-   "states": [
-    "AZ",
-    "CA",
-    "CT",
-    "FL",
-    "IL",
-    "IN",
-    "KS",
-    "MA",
-    "MO",
-    "NV",
-    "NJ",
-    "NY",
-    "OH",
-    "PA",
-    "VA"
-   ],
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Direct Hire Nurse Practitioner - NP - Tucson, AZ",
@@ -1036,33 +1145,6 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/medsource-consultants/wound-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner, Advanced Practice Provider",
-   "employer": "CVS Health",
-   "where": "Tucson and Phoenix, AZ",
-   "states": [
-    "AZ",
-    "CO",
-    "CT",
-    "IN",
-    "KS",
-    "MI",
-    "MO",
-    "NM",
-    "NY",
-    "NC",
-    "OH",
-    "OK",
-    "PA",
-    "RI",
-    "SC",
-    "TX",
-    "VA"
-   ],
-   "pay": "$78,331–$224,952/yr",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Aesthetic Nurse Practitioner",
@@ -1196,6 +1278,17 @@
    "url": "https://nursingjobs.now/jobs/tucson-medical-center/nurse-practitioner-tmcone-same-day-provider-rita-rd-full-time-tucson-az?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Acute Care Nurse Practitioner - Patient-Centered care | Phoenix, AZ - Phoenix, AZ",
+   "employer": "Optigy Group",
+   "where": "Phoenix, AZ",
+   "states": [
+    "AZ"
+   ],
+   "specialty": "ACNP",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/optigy-group/acute-care-nurse-practitioner-patient-centered-care-phoenix-az-phoenix-az?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Acute Care Nurse Practitioner (ACNP) - Inpatient Neurosurgery - TMC (Part Time) - Tucson, AZ",
    "employer": "Tucson Medical Center",
    "where": "Tucson, AZ",
@@ -1262,7 +1355,6 @@
     "IL",
     "KY",
     "MO",
-    "NC",
     "TN"
    ],
    "posted_on": "2026-12-17",
@@ -1291,8 +1383,7 @@
     "DC",
     "MD",
     "MI",
-    "NV",
-    "VA"
+    "NV"
    ],
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-evenings-fridays-and-or-weekends?utm_source=github&utm_medium=np-jobs-list"
@@ -1309,8 +1400,7 @@
     "DC",
     "MD",
     "MI",
-    "NV",
-    "VA"
+    "NV"
    ],
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/allara-health/1099-telehealth-nurse-practitioner-flexible-schedule?utm_source=github&utm_medium=np-jobs-list"
@@ -1373,17 +1463,6 @@
    "url": "https://nursingjobs.now/jobs/tucson-medical-center/acute-care-nurse-practitioner-acnp-emergency-general-surgery-tmc-full-time-tucson-az?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner, Advanced Practice Provider, Spanish Speaking",
-   "employer": "CVS Health",
-   "where": "Chandler, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$87,035.00 - $187,460.00/year",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider-spanish-speaking?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Palliative Nurse Practitioner - PRN",
    "employer": "VitalCaring",
    "where": "Chandler, AZ",
@@ -1427,45 +1506,14 @@
    "url": "https://nursingjobs.now/jobs/wsi-healthcare-personnel/nurse-practitioner-correctional-healthcare-phoenix-az?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Part Time Nurse Practitioner",
-   "employer": "Community Medical Services",
-   "where": "Phoenix, AZ",
-   "states": [
-    "AZ"
-   ],
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/community-medical-services/part-time-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner",
-   "employer": "City of Hope",
-   "where": "Prescott, AZ",
-   "states": [
-    "AZ"
-   ],
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/city-of-hope/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Locums NP - Cardiology Job in Arkansas - Fort Smith, AR",
-   "employer": "Weatherby Healthcare",
-   "where": "Fort Smith, AR",
+   "title": "Field Nurse Practitioner - Benton County, Arkansas",
+   "employer": "Advantmed",
+   "where": "Bentonville, AR",
    "states": [
     "AR"
    ],
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiology-job-in-arkansas-fort-smith-ar?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "RN-Nurse Practitioner",
-   "employer": "Baptist Memorial Health Care",
-   "where": "Jonesboro, AR",
-   "states": [
-    "AR",
-    "MS"
-   ],
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-benton-county-arkansas?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner Hospice",
@@ -1769,6 +1817,17 @@
    "url": "https://nursingjobs.now/jobs/jefferson-regional/nurse-practitioner-aprn-crossett-clinic-ft?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locums NP - Emergency Medicine Job in Arkansas - Bentonville, AR",
+   "employer": "CompHealth",
+   "where": "Bentonville, AR",
+   "states": [
+    "AR"
+   ],
+   "pay": "$75-$121/hr",
+   "posted_on": "2026-11-06",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-emergency-medicine-job-in-arkansas-bentonville-ar?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Advanced Nurse Practitioner- Internal Med Clinic",
    "employer": "White River Health",
    "where": "Batesville, AR",
@@ -1820,6 +1879,41 @@
    "specialty": "PNP",
    "posted_on": "2026-10-05",
    "url": "https://nursingjobs.now/jobs/arkansas-childrens/pediatric-nurse-practitioner-advanced-practice-provider-app?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Psychiatric Mental Health Nurse Practitioner - Hybrid SIGN ON BONUS",
+   "employer": "Headlight Health",
+   "where": "Palm Desert, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$145000-203800 per year",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/headlight-health/psychiatric-mental-health-nurse-practitioner-hybrid-sign-on-bonus?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locums NP - Family Practice Job Opportunity in California - Porterville, CA",
+   "employer": "CompHealth",
+   "where": "Porterville, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$70-$90/hr",
+   "specialty": "FNP",
+   "posted_on": "2026-12-21",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-family-practice-job-opportunity-in-california-porterville-ca?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens NP - Orthopedic Surgery Opportunity in California - Willits, CA",
+   "employer": "CompHealth",
+   "where": "Willits, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$85-$113/hr",
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-np-orthopedic-surgery-opportunity-in-california-willits-ca?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Tenens NP - Family Practice Opportunity in California - Patterson, CA",
@@ -1920,6 +2014,29 @@
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-family-practice-position-in-california-porterville-ca?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locum Tenens NP - Family Practice Job Opportunity in California - El Centro, CA",
+   "employer": "CompHealth",
+   "where": "El Centro, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$70-$90/hr",
+   "specialty": "FNP",
+   "posted_on": "2026-11-04",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-np-family-practice-job-opportunity-in-california-el-centro-ca?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locums NP - Orthopedic Surgery Job in California - Bishop, CA",
+   "employer": "CompHealth",
+   "where": "Bishop, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$85-$113/hr",
+   "posted_on": "2026-10-30",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-orthopedic-surgery-job-in-california-bishop-ca?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Locums NP - Family Practice Opportunity in California - Visalia, CA",
    "employer": "Weatherby Healthcare",
    "where": "Visalia, CA",
@@ -1941,6 +2058,79 @@
    "pay": "$140,000 - $145,000/year",
    "posted_on": "2026-06-26",
    "url": "https://nursingjobs.now/jobs/oneoncology/nurse-practitioner-medical-oncology-associates-of-san-diego?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - California",
+   "employer": "Talkiatry",
+   "where": "Santa Rosa, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-california?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Strike Nurse Practitioner - CA",
+   "employer": "U.S. Nursing",
+   "where": "California",
+   "states": [
+    "CA"
+   ],
+   "pay": "$100/hr",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/us-nursing/strike-nurse-practitioner-ca?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Psychiatric Mental Health Nurse Practitioner - Campbell",
+   "employer": "Headlight Health",
+   "where": "Campbell, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$145000-203800 per year",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/headlight-health/psychiatric-mental-health-nurse-practitioner-campbell?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner (part-time)",
+   "employer": "Comprehensive Rehab Consultants",
+   "where": "Yuba City, Mountain View and 1 more, CA",
+   "states": [
+    "CA",
+    "GA",
+    "ID",
+    "MI",
+    "MO",
+    "NM",
+    "NY",
+    "OH",
+    "PA",
+    "TN",
+    "VT",
+    "VA",
+    "WV",
+    "WI"
+   ],
+   "pay": "$75–$100/hr",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner - 4x8",
+   "employer": "Comprehensive Rehab Consultants",
+   "where": "San Jose, CA",
+   "states": [
+    "CA",
+    "GA",
+    "TX",
+    "WV"
+   ],
+   "pay": "$96,000–$130,000/yr",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-4x8?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Palliative Care Nurse Practitioner",
@@ -2168,6 +2358,18 @@
    "url": "https://nursingjobs.now/jobs/altamed-health-services/nurse-practitioner-pace?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner - PRN",
+   "employer": "Premise Health",
+   "where": "Burbank, CA",
+   "states": [
+    "CA",
+    "IL"
+   ],
+   "pay": "$52–$95/hr",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/premise-health/nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Locum Tenens NP - Family Practice Opportunity in California - Fresno, CA",
    "employer": "Weatherby Healthcare",
    "where": "Fresno, CA",
@@ -2211,6 +2413,17 @@
    ],
    "posted_on": "2026-12-27",
    "url": "https://nursingjobs.now/jobs/ansible-government-solutions/nurse-practitioner-np-anp-arnp?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP Oncology - Santa Clara, CA",
+   "employer": "GHR Healthcare",
+   "where": "Santa Clara, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$3640-$4310/wk",
+   "posted_on": "2026-12-25",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-oncology-santa-clara-ca?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Primary Care Provider (MD, DO, NP, PA)",
@@ -2275,115 +2488,10 @@
     "CT",
     "KY",
     "MD",
-    "NC",
-    "PA"
+    "NC"
    ],
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/american-physiatry/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner (Part-Time)",
-   "employer": "American Physiatry",
-   "where": "West Covina, CA",
-   "states": [
-    "CA",
-    "KY",
-    "MD",
-    "NC",
-    "PA",
-    "WA"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/american-physiatry/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner-Specialist",
-   "employer": "Eisenhower Health",
-   "where": "Rancho Mirage, CA",
-   "states": [
-    "CA"
-   ],
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/eisenhower-health/nurse-practitioner-specialist?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Travel NP Pediatrics- Oakland, California - Oakland, CA",
-   "employer": "GHR Healthcare",
-   "where": "Oakland, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$5600-$6000/wk",
-   "specialty": "PNP",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/ghr-healthcare/travel-np-pediatrics-oakland-california-oakland-ca?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "PRN NP",
-   "employer": "Marathon Health",
-   "where": "Modesto, CA",
-   "states": [
-    "CA",
-    "IN",
-    "MI",
-    "TN",
-    "VA",
-    "WI"
-   ],
-   "pay": "$52–$91/hr",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/marathon-health/prn-np?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Hospitalist Acute Care Nurse Practitioner (Nocturnist)",
-   "employer": "Sound Physicians",
-   "where": "Clovis and Fresno, CA",
-   "states": [
-    "CA",
-    "KY",
-    "MA",
-    "NY",
-    "OH",
-    "WA"
-   ],
-   "specialty": "ACNP",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/sound-physicians/hospitalist-acute-care-nurse-practitioner-nocturnist?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner - Cardiac Surgery, Outpatient",
-   "employer": "UCLA Health",
-   "where": "Los Angeles, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$93.81-$133.97/hr",
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/ucla-health/nurse-practitioner-cardiac-surgery-outpatient?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner",
-   "employer": "MedSource Consultants",
-   "where": "Modesto and Redding, CA",
-   "states": [
-    "CA",
-    "CO",
-    "CT",
-    "GA",
-    "IL",
-    "MI",
-    "NV",
-    "NJ",
-    "NC",
-    "ND",
-    "OH",
-    "OK",
-    "SC",
-    "VT",
-    "VA"
-   ],
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Tenens NP - Gastroenterology Opportunity in Colorado - Greeley, CO",
@@ -2404,6 +2512,28 @@
    ],
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiology-job-opportunity-in-colorado-glenwood-springs-co?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locums NP - Orthopedic Surgery Position in Colorado - Meeker, CO",
+   "employer": "CompHealth",
+   "where": "Meeker, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$85-$113/hr",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-orthopedic-surgery-position-in-colorado-meeker-co?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locums NP - Orthopedic Surgery Job Opportunity - Meeker, CO",
+   "employer": "CompHealth",
+   "where": "Meeker, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$85-$113/hr",
+   "posted_on": "2026-11-05",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-orthopedic-surgery-job-opportunity-meeker-co?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Psychiatric Nurse Practitioner",
@@ -2487,6 +2617,40 @@
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-gastroenterology-position-greeley-co?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner",
+   "employer": "MedSource Consultants",
+   "where": "Loveland and Colorado Springs, CO",
+   "states": [
+    "CO",
+    "CT",
+    "GA",
+    "IL",
+    "MI",
+    "NV",
+    "NJ",
+    "NC",
+    "ND",
+    "OH",
+    "OK",
+    "SC",
+    "VT",
+    "VA"
+   ],
+   "posted_on": "2026-12-21",
+   "url": "https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens NP - Emergency Medicine Job - Glenwood Springs, CO",
+   "employer": "CompHealth",
+   "where": "Glenwood Springs, CO",
+   "states": [
+    "CO"
+   ],
+   "pay": "$75-$121/hr",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-np-emergency-medicine-job-glenwood-springs-co?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Travel Nurse Practitioner - Denver, CO",
    "employer": "Favorite Healthcare Staffing",
    "where": "Denver, CO",
@@ -2515,7 +2679,6 @@
     "CO",
     "DC",
     "ID",
-    "IL",
     "KS",
     "LA",
     "MD",
@@ -2533,11 +2696,9 @@
    "where": "Denver and Colorado Springs, CO",
    "states": [
     "CO",
-    "GA",
     "ME",
     "NE",
-    "NV",
-    "VA"
+    "NV"
    ],
    "pay": "$55–$90/hr",
    "specialty": "FNP",
@@ -2573,7 +2734,6 @@
    "states": [
     "CO",
     "KY",
-    "MO",
     "TN",
     "WI"
    ],
@@ -2693,39 +2853,6 @@
    "url": "https://nursingjobs.now/jobs/university-of-colorado/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner",
-   "employer": "American Family Care",
-   "where": "Centennial, CO",
-   "states": [
-    "CO"
-   ],
-   "posted_on": "2026-11-04",
-   "url": "https://nursingjobs.now/jobs/american-family-care/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Locum Tenens Nurse Practitioner - Hospital Medicine - Denver, CO",
-   "employer": "Cross Country Healthcare",
-   "where": "Denver, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$90.00-$95.00 per hour",
-   "specialty": "ACNP",
-   "posted_on": "2026-11-03",
-   "url": "https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-denver-co?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner Urgent Care",
-   "employer": "Boulder Community Hospital",
-   "where": "Boulder, CO",
-   "states": [
-    "CO"
-   ],
-   "pay": "$49.98 - $74.97/hour",
-   "posted_on": "2026-10-20",
-   "url": "https://nursingjobs.now/jobs/boulder-community-hospital/nurse-practitioner-urgent-care?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Locum Tenens NP - Critical Care/Intensive Care Job in Connecticut - Middletown, CT",
    "employer": "Weatherby Healthcare",
    "where": "Middletown, CT",
@@ -2746,6 +2873,33 @@
    ],
    "posted_on": "2026-06-19",
    "url": "https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-hartford-ct?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Connecticut",
+   "employer": "Talkiatry",
+   "where": "Bridgeport, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-connecticut?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Dermatology Nurse Practitioner",
+   "employer": "The MedServ Group",
+   "where": "Fairfield, New Britain and 2 more, CT",
+   "states": [
+    "CT",
+    "FL",
+    "GA",
+    "NJ",
+    "NY",
+    "PA"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/the-medserv-group/dermatology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Telepsychiatry Behavioral Health Nurse Practitioner (PMHNP) - Connecticut licensure required",
@@ -2776,21 +2930,6 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/medsource-consultants/adult-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Dermatology Nurse Practitioner",
-   "employer": "The MedServ Group",
-   "where": "New Britain, Redding and 1 more, CT",
-   "states": [
-    "CT",
-    "FL",
-    "GA",
-    "NJ",
-    "NY",
-    "PA"
-   ],
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/the-medserv-group/dermatology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner Non-Exempt",
@@ -2826,13 +2965,43 @@
    "url": "https://nursingjobs.now/jobs/the-childrens-center-of-hamden/aprn-pediatric?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Orthopedic Surgery NP - Farmington, CT",
+   "employer": "Optigy Group",
+   "where": "Farmington, CT",
+   "states": [
+    "CT"
+   ],
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/optigy-group/orthopedic-surgery-np-farmington-ct?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Acute Care NP - Farmington, CT",
+   "employer": "Optigy Group",
+   "where": "Farmington, CT",
+   "states": [
+    "CT"
+   ],
+   "specialty": "ACNP",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/optigy-group/acute-care-np-farmington-ct?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Oncology/Hematology Nurse Practitioner - Farmington, CT",
+   "employer": "Optigy Group",
+   "where": "Farmington, CT",
+   "states": [
+    "CT"
+   ],
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/optigy-group/oncology-hematology-nurse-practitioner-farmington-ct?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Infusion Nurse Practitioner (NP)",
    "employer": "IVX Health",
    "where": "Norwalk, CT",
    "states": [
     "CT",
     "NJ",
-    "OH",
     "TN"
    ],
    "posted_on": "2026-12-18",
@@ -2961,17 +3130,6 @@
    "url": "https://nursingjobs.now/jobs/american-physiatry/remote-telehealth-clinician-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Float Nurse Practitioner — 5 days per week (Skilled Nursing Facilities)",
-   "employer": "Comprehensive Rehab Consultants",
-   "where": "Hartford, CT",
-   "states": [
-    "CT"
-   ],
-   "pay": "$140000-$160000/yr",
-   "posted_on": "2026-11-12",
-   "url": "https://nursingjobs.now/jobs/comprehensive-rehab-consultants/float-nurse-practitioner-5-days-per-week-skilled-nursing-facilities?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Behavioral Health - Torrington - Nurse Practitioner APRN",
    "employer": "Hartford HealthCare",
    "where": "Torrington, CT",
@@ -3024,27 +3182,6 @@
    "specialty": "PNP",
    "posted_on": "2026-09-30",
    "url": "https://nursingjobs.now/jobs/uconn-health-community-network-medical-group/great-pediatric-nurse-practitioner-opportunity-in-ct?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "CVU APRN/NP and/or PA-UConn Health Waterbury",
-   "employer": "UConn Health Community Network Medical Group",
-   "where": "Waterbury, CT",
-   "states": [
-    "CT"
-   ],
-   "posted_on": "2026-09-01",
-   "url": "https://nursingjobs.now/jobs/uconn-health-community-network-medical-group/cvu-aprn-np-and-or-pa-uconn-health-waterbury?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner - Connecticut (Remote)",
-   "employer": "Midi Health",
-   "where": "Connecticut",
-   "states": [
-    "CT"
-   ],
-   "pay": "$55 - $75 / hour",
-   "posted_on": "2026-08-25",
-   "url": "https://nursingjobs.now/jobs/midi-health/nurse-practitioner-connecticut-remote?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Tenens NP - Critical Care/Intensive Care Job in Delaware - Lewes, DE",
@@ -3305,8 +3442,7 @@
     "MI",
     "NJ",
     "NY",
-    "NC",
-    "PA"
+    "NC"
    ],
    "pay": "$100,000–$150,000/yr",
    "posted_on": "2026-12-23",
@@ -3330,7 +3466,6 @@
     "DC",
     "KY",
     "MI",
-    "OH",
     "WA",
     "WY"
    ],
@@ -3493,6 +3628,19 @@
    "url": "https://nursingjobs.now/jobs/davita/nurse-practitioner-hybrid-in-washington-dc?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner - NP",
+   "employer": "CVS Health",
+   "where": "Gainesville, Jacksonville and 13 more, FL",
+   "states": [
+    "FL",
+    "IN",
+    "PA"
+   ],
+   "pay": "$37.66–$90.13/hr",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "NEW Nurse Practitioner | Naples, FL | Primary Care - Low Patient Volume | NO CALL - Naples, FL",
    "employer": "Optigy Group",
    "where": "Naples, FL",
@@ -3511,6 +3659,29 @@
    ],
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-jacksonville-fl-100-outpatient-low-patient-volume-jacksonville-fl?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "SPANISH Gastroenterology NP in Miami, FL - Miami, FL",
+   "employer": "CompHealth",
+   "where": "Miami, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-09",
+   "url": "https://nursingjobs.now/jobs/comphealth/spanish-gastroenterology-np-in-miami-fl-miami-fl?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner (Skilled-Nursing/Weekends)",
+   "employer": "Vitae Health Systems",
+   "where": "Pinellas Park, Miami and 1 more, FL",
+   "states": [
+    "FL",
+    "MD",
+    "PA"
+   ],
+   "pay": "$35,000 - $55,000/year",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/vitae-health-systems/nurse-practitioner-skilled-nursing-weekends?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner | Dundee | Primary Care - Dundee, FL",
@@ -3532,19 +3703,6 @@
    "specialty": "PMHNP",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/che-behavioral/pmhnp-in-jacksonville-fl?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner - NP",
-   "employer": "CVS Health",
-   "where": "Gainesville, Jacksonville and 13 more, FL",
-   "states": [
-    "FL",
-    "IN",
-    "PA"
-   ],
-   "pay": "$37.66–$90.13/hr",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Family Nurse Practitioner - Taveres, FL",
@@ -3589,6 +3747,16 @@
    "url": "https://nursingjobs.now/jobs/university-of-miami/advanced-practice-registered-nurse-medical-oncology-full-time?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Job - Orlando, FL",
+   "employer": "Weatherby Healthcare",
+   "where": "Orlando, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-orlando-fl?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Psychiatric Nurse Practitioner",
    "employer": "MedSource Consultants",
    "where": "Tallahassee, Florida. and 1 more, FL",
@@ -3614,6 +3782,17 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/empath-health/aprn?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP General - Lake City, FL",
+   "employer": "GHR Healthcare",
+   "where": "Lake City, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$20/wk",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-general-lake-city-fl?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Travel NP General- Lake City, Florida - Lake City, FL",
@@ -3705,6 +3884,18 @@
    "url": "https://nursingjobs.now/jobs/university-of-miami/advanced-practice-registered-nurse-medical-oncology-sole-mia-and-doral?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner - Wound Care Provider",
+   "employer": "Quality Surgical Management",
+   "where": "Gainesville and Ocala, FL",
+   "states": [
+    "FL",
+    "NC"
+   ],
+   "pay": "$110000-$130000/yr",
+   "posted_on": "2026-12-26",
+   "url": "https://nursingjobs.now/jobs/quality-surgical-management/nurse-practitioner-wound-care-provider?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "ARNP",
    "employer": "Avante At Inverness",
    "where": "Inverness, FL",
@@ -3779,50 +3970,6 @@
    "url": "https://nursingjobs.now/jobs/aviata-health-group/nurse-practitioner-skilled-nursing-aviata-at-jacksonville?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner (Skilled Nursing) Aviata at Kissimmee",
-   "employer": "Aviata Health Group",
-   "where": "Kissimmee, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$105000-$125000/yr",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/aviata-health-group/nurse-practitioner-skilled-nursing-aviata-at-kissimmee?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Senior Nurse Practitioner (Skilled Nursing) Aviata at Sarasota",
-   "employer": "Aviata Health Group",
-   "where": "Sarasota, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$105000-$125000/yr",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/aviata-health-group/senior-nurse-practitioner-skilled-nursing-aviata-at-sarasota?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner 1-Acute, Oncology - Outpatient, PT, 08A-4:30P",
-   "employer": "Baptist Health South Florida",
-   "where": "Marathon, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$121285.62 - $161309.87 / year",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-practitioner-1-acute-oncology-outpatient-pt-08a-4-30p?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "APRN - Registered Nurse",
-   "employer": "AMA Health Providers - Arcadia Medical Associates",
-   "where": "Bradenton, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$120000/yr",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/ama-health-providers-arcadia-medical-associates/aprn-registered-nurse?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Locum Tenens NP - Obstetrics - Gynecology Opportunity in Georgia - Alpharetta, GA",
    "employer": "Weatherby Healthcare",
    "where": "Alpharetta, GA",
@@ -3842,6 +3989,29 @@
    "pay": "$80 - $105/hour",
    "posted_on": "2026-11-24",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-gastroenterology-position-in-georgia-atlanta-ga?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Bilingual (Spanish) Primary Care NP Nurse Practitioner for Norcross-Atlanta/Recent grads - Norcross, GA",
+   "employer": "CompHealth",
+   "where": "Norcross, GA",
+   "states": [
+    "GA"
+   ],
+   "posted_on": "2026-08-03",
+   "url": "https://nursingjobs.now/jobs/comphealth/bilingual-spanish-primary-care-np-nurse-practitioner-for-norcross-atlanta-recent-grads?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Psychiatric Nurse Practitioner (PMHNP)",
+   "employer": "Vitae Health Systems",
+   "where": "Buchanan and Ellijay, GA",
+   "states": [
+    "GA",
+    "IA",
+    "PA"
+   ],
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/vitae-health-systems/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner - Primary Care",
@@ -3996,6 +4166,17 @@
    "url": "https://nursingjobs.now/jobs/davita/nurse-practitioner-hybrid-remote-fayetteville-ga?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "NP Obstetrics Gynecology - Alpharetta, GA",
+   "employer": "GHR Healthcare",
+   "where": "Alpharetta, GA",
+   "states": [
+    "GA"
+   ],
+   "pay": "$3230-$3820/wk",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-obstetrics-gynecology-alpharetta-ga?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Travel NP Obstetrics Gynecology- Alpharetta, Georgia - Alpharetta, GA",
    "employer": "GHR Healthcare",
    "where": "Alpharetta, GA",
@@ -4015,18 +4196,6 @@
    ],
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/trinity-health/nurse-practitioner-inpatient-palliative-care?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Psychiatric Nurse Practitioner (PMHNP)",
-   "employer": "Vitae Health Systems",
-   "where": "Buchanan and Ellijay, GA",
-   "states": [
-    "GA",
-    "IA"
-   ],
-   "specialty": "PMHNP",
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/vitae-health-systems/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Dual-Certified FNP/PMHNP – Detox & Behavioral Health",
@@ -4182,39 +4351,6 @@
    "url": "https://nursingjobs.now/jobs/removery/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner - Part-time",
-   "employer": "Removery",
-   "where": "Atlanta, GA",
-   "states": [
-    "GA"
-   ],
-   "pay": "$60/hr",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/removery/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Vascular Nurse Practitioner",
-   "employer": "St. Josephs Candler",
-   "where": "Savannah, GA",
-   "states": [
-    "GA"
-   ],
-   "pay": "$50.94-$79.23/hr",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/st-josephs-candler/vascular-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner",
-   "employer": "PainPoint Health",
-   "where": "Oakwood, GA",
-   "states": [
-    "GA"
-   ],
-   "pay": "$125000-$170000/yr",
-   "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/painpoint-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Experienced NP Nurse Practitioner--Lactation Consultant--Big Island Hawaii--Sign-on Bonus - Hilo, HI",
    "employer": "CompHealth",
    "where": "Hilo, HI",
@@ -4224,6 +4360,17 @@
    "pay": "$130000-$150000/yr",
    "posted_on": "2026-04-20",
    "url": "https://nursingjobs.now/jobs/comphealth/experienced-np-nurse-practitioner-lactation-consultant-big-island-hawaii-sign-on-bonus?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "In-Home Nurse Practitioner (Part Time) - Honolulu, HI",
+   "employer": "CVS Health",
+   "where": "Hawaii",
+   "states": [
+    "HI"
+   ],
+   "pay": "$50.22 - $108.15/hour",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-part-time-honolulu-hi?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner, HouseCalls - Hawaii Statewide Traveler",
@@ -4267,17 +4414,6 @@
    "pay": "$50.22 - $108.15/hour",
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-per-diem-kailua-kona-hi?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "In-Home Nurse Practitioner (Per Diem) - Maui, HI",
-   "employer": "CVS Health",
-   "where": "Hawaii",
-   "states": [
-    "HI"
-   ],
-   "pay": "$50.22 - $108.15/hour",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-per-diem-maui-hi?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner - Chronic Care",
@@ -4377,6 +4513,28 @@
    "url": "https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-hawaii?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Idaho",
+   "employer": "Talkiatry",
+   "where": "Meridian, ID",
+   "states": [
+    "ID"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-idaho?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Field Nurse Practitioner - Bannock County, Idaho",
+   "employer": "Advantmed",
+   "where": "Pocatello, ID",
+   "states": [
+    "ID"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-bannock-county-idaho?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Family Nurse Practitioner (FNP) - Occupational & Primary Care - Boise, ID",
    "employer": "Optigy Group",
    "where": "Boise, ID",
@@ -4418,24 +4576,6 @@
    "pay": "$65-$75/hr",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/jet-health/nurse-practitioner-hospice-and-palliative-care?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner (part-time)",
-   "employer": "Comprehensive Rehab Consultants",
-   "where": "Meridian, ID",
-   "states": [
-    "ID",
-    "MI",
-    "MO",
-    "NM",
-    "TN",
-    "VT",
-    "VA",
-    "WI"
-   ],
-   "pay": "$75–$100/hr",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Orthopedic Surgery Nurse Practitioner (Part Time) in Pocatello, ID",
@@ -4504,6 +4644,18 @@
    "url": "https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-family-medicine-coeur-d-alene-id?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locum Tenens NP - Critical Care/Intensive Care Opportunity in Idaho - Boise, ID",
+   "employer": "CompHealth",
+   "where": "Boise, ID",
+   "states": [
+    "ID"
+   ],
+   "pay": "$80-$115/hr",
+   "specialty": "ACNP",
+   "posted_on": "2026-11-05",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-np-critical-care-intensive-care-opportunity-in-idaho-boise-id?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Psychiatric Mental Health Nurse Practitioner",
    "employer": "Kaniksu Community Health",
    "where": "Bonners Ferry, ID",
@@ -4513,18 +4665,6 @@
    "specialty": "PMHNP",
    "posted_on": "2026-04-30",
    "url": "https://nursingjobs.now/jobs/kaniksu-community-health/psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Idaho",
-   "employer": "Talkiatry",
-   "where": "Meridian, ID",
-   "states": [
-    "ID"
-   ],
-   "pay": "$180K – $215K",
-   "specialty": "PMHNP",
-   "posted_on": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-idaho?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner | Full Time | Elite Home Health & Hospice - Orofino area",
@@ -4549,6 +4689,30 @@
    "url": "https://nursingjobs.now/jobs/ethos-care/psychiatric-mental-health-nurse-practitioner-idaho?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner [Spanish Required]",
+   "employer": "CVS Health",
+   "where": "Joliet and Chicago, IL",
+   "states": [
+    "IL",
+    "NY",
+    "OK"
+   ],
+   "pay": "$78,331–$224,952/yr",
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-spanish-required?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner [Cantonese Required]",
+   "employer": "CVS Health",
+   "where": "Chicago, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$95,738.00 - $206,206.00/year",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-cantonese-required?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner (NP) - Chicago, IL",
    "employer": "Vohra Wound Physicians",
    "where": "Chicago, IL",
@@ -4559,6 +4723,28 @@
    "url": "https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-chicago-il?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner - [Polish Required]",
+   "employer": "CVS Health",
+   "where": "Chicago, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$95,738.00 - $206,206.00/year",
+   "posted_on": "2026-07-27",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-polish-required?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Walk In Clinic NP Nurse Practitioner -Central Illinois - Perm/$10,000 bonus - Mattoon, IL",
+   "employer": "CompHealth",
+   "where": "Mattoon, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$115000-$120000/yr",
+   "posted_on": "2026-07-15",
+   "url": "https://nursingjobs.now/jobs/comphealth/walk-in-clinic-np-nurse-practitioner-central-illinois-perm-10-000-bonus-mattoon-il?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner (NP) - Springfield, IL",
    "employer": "Vohra Wound Physicians",
    "where": "Springfield, IL",
@@ -4567,6 +4753,17 @@
    ],
    "posted_on": "2026-02-06",
    "url": "https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-springfield-il?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Emergency Medicine Nurse Practitioner Needed in Central Illinois - Normal, IL",
+   "employer": "CompHealth",
+   "where": "Normal, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$62-$81/hr",
+   "posted_on": "2025-10-01",
+   "url": "https://nursingjobs.now/jobs/comphealth/emergency-medicine-nurse-practitioner-needed-in-central-illinois-normal-il?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner (NP) - Rockford,IL",
@@ -4666,19 +4863,6 @@
    "url": "https://nursingjobs.now/jobs/deaconess-health-system/nurse-practitioner-clinic-prn?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner [Spanish Required]",
-   "employer": "CVS Health",
-   "where": "Joliet and Chicago, IL",
-   "states": [
-    "IL",
-    "NY",
-    "OK"
-   ],
-   "pay": "$78,331–$224,952/yr",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-spanish-required?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "PRN Family Nurse Practitioner",
    "employer": "Proactive MD",
    "where": "O'Fallon, IL",
@@ -4734,6 +4918,17 @@
    "url": "https://nursingjobs.now/jobs/trio-health-partners/clinical-documentation-coding-auditor-rn-or-np?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Occupational Medicine Locum Tenens Nurse Practitioner - Decatur, IL",
+   "employer": "HPA Healthcare",
+   "where": "Decatur, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$90/hr",
+   "posted_on": "2026-12-22",
+   "url": "https://nursingjobs.now/jobs/hpa-healthcare/occupational-medicine-locum-tenens-nurse-practitioner-decatur-il?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "PMHNP Nurse Practitioner",
    "employer": "LifeStance Health",
    "where": "Crystal Lake, Bloomington and 14 more, IL",
@@ -4746,14 +4941,15 @@
    "url": "https://nursingjobs.now/jobs/lifestance-health/pmhnp-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner",
-   "employer": "Carease Health - IL",
-   "where": "Peoria, Wood River and 3 more, IL",
+   "title": "Nurse Practitioner Opportunity in Chinatown - Chicago, IL making $140k + Bonus - Chicago/ Chinatown, IL",
+   "employer": "Optigy Group",
+   "where": "Chicago/ Chinatown, IL",
    "states": [
     "IL"
    ],
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/carease-health-il/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+   "pay": "$120k - $140k/year",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-opportunity-in-chinatown-chicago-il-making-140k-bonus-chicago?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Acute Care Nurse Practitioner - Inpatient Stroke Program, Part-time, Nights",
@@ -4819,6 +5015,16 @@
    "url": "https://nursingjobs.now/jobs/midwest-express-clinic/nurse-practitioner-chicago-southwest-side-il?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner (Part-Time, Weekends Only)",
+   "employer": "American Physiatry",
+   "where": "O'Fallon, IL",
+   "states": [
+    "IL"
+   ],
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/american-physiatry/nurse-practitioner-part-time-weekends-only?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner",
    "employer": "Alteas Health",
    "where": "Alton, IL",
@@ -4856,40 +5062,14 @@
    "url": "https://nursingjobs.now/jobs/universal-health-services/chicago-php-iop-pmhnp-clinical-administrative-leadership-opportunity-full-time-w2?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner [Cantonese Required]",
-   "employer": "CVS Health",
-   "where": "Chicago, IL",
+   "title": "Nurse Practitioner",
+   "employer": "Carease Health - IL",
+   "where": "Wood River and White Hall, IL",
    "states": [
     "IL"
    ],
-   "pay": "$95,738.00 - $206,206.00/year",
    "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-cantonese-required?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Psychiatric Nurse Practitioner",
-   "employer": "Relief Mental Health",
-   "where": "Rockford, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$130000-$150000/yr",
-   "specialty": "PMHNP",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/relief-mental-health/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Neonatal Nurse Practitioner - Rockford, IL $145,000 - $165,000",
-   "employer": "Mercyhealth",
-   "where": "Rockford, IL",
-   "states": [
-    "IL",
-    "WI"
-   ],
-   "pay": "$145,000 - $165,000/year",
-   "specialty": "NNP",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/mercyhealth/neonatal-nurse-practitioner-rockford-il-145-000-165-000?utm_source=github&utm_medium=np-jobs-list"
+   "url": "https://nursingjobs.now/jobs/carease-health-il/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Addiction Medicine Nurse Practitioner",
@@ -4901,6 +5081,73 @@
    ],
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/spero-health/addiction-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner – NP Weekends",
+   "employer": "CVS Health",
+   "where": "Sellersburg and Bloomington, IN",
+   "states": [
+    "IN"
+   ],
+   "pay": "$37.66 - $81.11/hour",
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np-weekends?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner - NP (Every Weekend)",
+   "employer": "CVS Health",
+   "where": "Fishers, IN",
+   "states": [
+    "IN"
+   ],
+   "pay": "$41.85 - $90.13/hour",
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np-every-weekend?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner - NP (P/T)",
+   "employer": "CVS Health",
+   "where": "Greenfield, IN",
+   "states": [
+    "IN"
+   ],
+   "pay": "$41.85 - $90.13/hour",
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np-p-t?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens Family Practice or Urgent Care Nurse Practitioner Opportunity in Indiana - Bloomington, IN",
+   "employer": "CompHealth",
+   "where": "Bloomington, IN",
+   "states": [
+    "IN"
+   ],
+   "pay": "$70-$90/hr",
+   "specialty": "FNP",
+   "posted_on": "2026-12-08",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-family-practice-or-urgent-care-nurse-practitioner-opportunity-in-indiana?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP - Nurse Practitioner",
+   "employer": "CVS Health",
+   "where": "Columbus, IN",
+   "states": [
+    "IN"
+   ],
+   "pay": "$37.66 - $81.11/hour",
+   "posted_on": "2026-12-01",
+   "url": "https://nursingjobs.now/jobs/cvs-health/np-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner - NP (Part-Time)",
+   "employer": "CVS Health",
+   "where": "Fishers, IN",
+   "states": [
+    "IN"
+   ],
+   "pay": "$41.85 - $90.13/hour",
+   "posted_on": "2026-11-24",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np-part-time?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Tenens Nurse Practitioner - Urgent Care - Indianapolis, IN",
@@ -4975,6 +5222,17 @@
    "url": "https://nursingjobs.now/jobs/heart-to-heart-hospice/nurse-practitioner-cna?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Hospice Nurse Practitioner NP prn",
+   "employer": "Affinity Hospice Management",
+   "where": "Indianapolis, IN",
+   "states": [
+    "IN",
+    "IA"
+   ],
+   "posted_on": "2026-12-26",
+   "url": "https://nursingjobs.now/jobs/affinity-hospice-management/hospice-nurse-practitioner-np-prn?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Women's Health Nurse Practitioner (WHNP) - Western Ave Clinic, South Bend",
    "employer": "Indiana Health Centers",
    "where": "South Bend, IN",
@@ -5016,6 +5274,21 @@
    ],
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/brightli/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "PRN NP",
+   "employer": "Marathon Health",
+   "where": "Seymour, IN",
+   "states": [
+    "IN",
+    "MI",
+    "TN",
+    "VA",
+    "WI"
+   ],
+   "pay": "$52–$91/hr",
+   "posted_on": "2026-12-22",
+   "url": "https://nursingjobs.now/jobs/marathon-health/prn-np?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Neonatal Nurse Practitioner (Per-Diem) - Saint Joseph Mishawaka Medical Center",
@@ -5082,6 +5355,17 @@
   },
   {
    "title": "Nurse Practitioner",
+   "employer": "WoundGen",
+   "where": "Gary, IN",
+   "states": [
+    "IN"
+   ],
+   "pay": "$800-$1000/day",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/woundgen/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner",
    "employer": "Quality Correctional Care",
    "where": "Kokomo and Lebanon, IN",
    "states": [
@@ -5103,17 +5387,6 @@
    "url": "https://nursingjobs.now/jobs/indiana-health-centers/psychiatric-mental-health-nurse-practitioner-pmhnp-kokomo-logansport?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner",
-   "employer": "ADVENT",
-   "where": "South Bend, IN",
-   "states": [
-    "IN"
-   ],
-   "pay": "$118000-$139000/yr",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/advent/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Primary Care Nurse Practitioner",
    "employer": "Humana",
    "where": "New Albany, IN",
@@ -5131,8 +5404,7 @@
    "states": [
     "IN",
     "MI",
-    "NM",
-    "NC"
+    "NM"
    ],
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/medsource-consultants/advanced-practice-np?utm_source=github&utm_medium=np-jobs-list"
@@ -5175,18 +5447,6 @@
    "url": "https://nursingjobs.now/jobs/ascension/family-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Psychiatric Nurse Practitioner",
-   "employer": "CAPS & Maple City",
-   "where": "Goshen, IN",
-   "states": [
-    "IN"
-   ],
-   "pay": "$96637-$115461/yr",
-   "specialty": "PMHNP",
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/caps-and-maple-city/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Locums NP - Emergency Medicine Job in Iowa - Manchester, IA",
    "employer": "Weatherby Healthcare",
    "where": "Manchester, IA",
@@ -5207,6 +5467,29 @@
    "pay": "$75 - $121/hour",
    "posted_on": "2026-11-11",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-job-in-iowa-leon-ia?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Iowa",
+   "employer": "Talkiatry",
+   "where": "Davenport, IA",
+   "states": [
+    "IA"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-iowa?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner",
+   "employer": "Ascension Recovery Services",
+   "where": "Pleasant Hill and Cedar Falls, IA",
+   "states": [
+    "IA",
+    "WV"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner, Ortho Trauma, North Liberty Campus",
@@ -5280,16 +5563,6 @@
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-des-moines-and-lee-counties-ia?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Hospice Nurse Practitioner NP prn",
-   "employer": "Affinity Hospice Management",
-   "where": "Des Moines, IA",
-   "states": [
-    "IA"
-   ],
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/affinity-hospice-management/hospice-nurse-practitioner-np-prn?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Nurse Practitioner",
    "employer": "Aria Care Partners",
    "where": "Des Moines, IA",
@@ -5314,6 +5587,17 @@
    "specialty": "FNP",
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/marathon-health/family-nurse-practitioner-full-time-with-benefits-and-flex-time-storm-lake-ia?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Position - Mason City, IA",
+   "employer": "CompHealth",
+   "where": "Mason City, IA",
+   "states": [
+    "IA"
+   ],
+   "pay": "$105-$138/hr",
+   "posted_on": "2026-12-07",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-np-cardiovascular-cardiothoracic-surgery-position-mason-city-ia?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Psych and Mental Health ARNP Hourly",
@@ -5413,17 +5697,6 @@
    "url": "https://nursingjobs.now/jobs/trinity-health/nurse-practitioner-hospitalist-newton-10-000-starting-bonus?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner",
-   "employer": "Ascension Recovery Services",
-   "where": "Pleasant Hill and Cedar Falls, IA",
-   "states": [
-    "IA",
-    "WV"
-   ],
-   "posted_on": "2026-11-06",
-   "url": "https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "NP I PA Otolaryngology (ENT)",
    "employer": "Trinity Health",
    "where": "Waterloo, IA",
@@ -5484,18 +5757,6 @@
    "url": "https://nursingjobs.now/jobs/childserve/nurse-practitioner-weekend-package-full-time?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Iowa",
-   "employer": "Talkiatry",
-   "where": "Davenport, IA",
-   "states": [
-    "IA"
-   ],
-   "pay": "$180K – $215K",
-   "specialty": "PMHNP",
-   "posted_on": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-iowa?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Travel Nurse Practitioner - Des Moines, IA",
    "employer": "AB Staffing Solutions",
    "where": "Des Moines, IA",
@@ -5504,6 +5765,16 @@
    ],
    "posted_on": "2025-12-15",
    "url": "https://nursingjobs.now/jobs/ab-staffing-solutions/travel-nurse-practitioner-des-moines-ia?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP Needed - Clinton, IA",
+   "employer": "Caliber Healthcare Solutions",
+   "where": "Clinton, IA",
+   "states": [
+    "IA"
+   ],
+   "posted_on": "2025-10-31",
+   "url": "https://nursingjobs.now/jobs/caliber-health/np-needed-clinton-ia?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Tenens NP - Hospitalist Opportunity in Kansas - Junction City, KS",
@@ -5616,6 +5887,17 @@
    ],
    "posted_on": "2026-12-20",
    "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/aprn-clinic-e?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP General - Lenexa, KS",
+   "employer": "GHR Healthcare",
+   "where": "Lenexa, KS",
+   "states": [
+    "KS"
+   ],
+   "pay": "$3260-$3870/wk",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-general-lenexa-ks?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Travel NP General- Lenexa, Kansas - Lenexa, KS",
@@ -5845,6 +6127,28 @@
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-kentucky-owensboro-ky?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Kentucky",
+   "employer": "Talkiatry",
+   "where": "Louisville, KY",
+   "states": [
+    "KY"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-kentucky?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Addiction Medicine Physician or Nurse Practitioner",
+   "employer": "Spero Health",
+   "where": "Danville, Bowling Green and 1 more, KY",
+   "states": [
+    "KY"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/spero-health/addiction-medicine-physician-or-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Advanced Practice Registered Nurse",
    "employer": "Med Center Health",
    "where": "Bowling Green, KY",
@@ -5946,6 +6250,19 @@
    "url": "https://nursingjobs.now/jobs/spero-health/addiction-medicine-physician-or-nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner (Part-Time)",
+   "employer": "American Physiatry",
+   "where": "Louisa, Louisville and 1 more, KY",
+   "states": [
+    "KY",
+    "MD",
+    "NC",
+    "WA"
+   ],
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/american-physiatry/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Part Time Primary Care Nurse Practitioner - Whitesburg, KY",
    "employer": "CareMed",
    "where": "Whitesburg, KY",
@@ -5964,6 +6281,21 @@
    ],
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/st-elizabeth-healthcare/aprn-business-health-occ-med?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Hospitalist Acute Care Nurse Practitioner (Nocturnist)",
+   "employer": "Sound Physicians",
+   "where": "Bardstown, KY",
+   "states": [
+    "KY",
+    "MA",
+    "NY",
+    "OH",
+    "WA"
+   ],
+   "specialty": "ACNP",
+   "posted_on": "2026-12-22",
+   "url": "https://nursingjobs.now/jobs/sound-physicians/hospitalist-acute-care-nurse-practitioner-nocturnist?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "APRN Business Health",
@@ -6004,16 +6336,6 @@
    ],
    "posted_on": "2026-12-19",
    "url": "https://nursingjobs.now/jobs/deaconess-health-system/nurse-practitioner-cardiology?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Addiction Medicine Physician or Nurse Practitioner",
-   "employer": "Spero Health",
-   "where": "Bowling Green and Owensboro, KY",
-   "states": [
-    "KY"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/spero-health/addiction-medicine-physician-or-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "APRN - Part-time Urgent Care Float - Urgent Care Plus - Louisville, KY",
@@ -6068,17 +6390,6 @@
    "url": "https://nursingjobs.now/jobs/uofl-health/aprn-urgent-care-plus-medical-center-southend-louisville-ky?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Travel Corrections Nurse Practitioner - Correctional Setting - Central City, KY",
-   "employer": "Supplemental Health Care",
-   "where": "Central City, KY",
-   "states": [
-    "KY"
-   ],
-   "pay": "$3444-$3627/wk",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-central-city-ky?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Nurse Practitioner-Non Agreement",
    "employer": "Owensboro Health",
    "where": "Owensboro, KY",
@@ -6119,6 +6430,17 @@
    ],
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/twelvestone-health-partners/nurse-practitioner-infusion-center-part-time?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Job in Louisiana - New Orleans, LA",
+   "employer": "CompHealth",
+   "where": "New Orleans, LA",
+   "states": [
+    "LA"
+   ],
+   "pay": "$105-$138/hr",
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-in-louisiana-new-orleans-la?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Palliative Care Nurse Practitioner",
@@ -6478,26 +6800,36 @@
    "url": "https://nursingjobs.now/jobs/medelite-group/nephrology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Locums NP - Neonatology Position - Shreveport, LA",
-   "employer": "Weatherby Healthcare",
-   "where": "Shreveport, LA",
+   "title": "Primary Care Nurse Practitioner Needed in Southwestern Maine (Perm) - Bridgton, ME",
+   "employer": "CompHealth",
+   "where": "Bridgton, ME",
    "states": [
-    "LA"
+    "ME"
    ],
-   "pay": "$80 - $105/hour",
-   "specialty": "NNP",
-   "posted_on": "2026-11-04",
-   "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neonatology-position-shreveport-la?utm_source=github&utm_medium=np-jobs-list"
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/comphealth/primary-care-nurse-practitioner-needed-in-southwestern-maine-perm-bridgton-me?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner",
-   "employer": "Willis-Knighton Health System",
-   "where": "Shreveport, LA",
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Maine",
+   "employer": "Talkiatry",
+   "where": "Portland, ME",
    "states": [
-    "LA"
+    "ME"
    ],
-   "posted_on": "2026-10-29",
-   "url": "https://nursingjobs.now/jobs/willis-knighton-health-system/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-maine?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP- Internal Medicine",
+   "employer": "Northern Light Health",
+   "where": "Portland, ME",
+   "states": [
+    "ME"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/northern-light-health/np-internal-medicine?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "New Grad - Family Nurse Practitioner (FNP) - Urgent Care",
@@ -6511,6 +6843,17 @@
    "specialty": "FNP",
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/convenientmd/new-grad-family-nurse-practitioner-fnp-urgent-care?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP Homecare - ME",
+   "employer": "GHR Healthcare",
+   "where": "Maine",
+   "states": [
+    "ME"
+   ],
+   "pay": "$500-$600/wk",
+   "posted_on": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-homecare-me?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "NP- Occupational Health",
@@ -6532,6 +6875,17 @@
    "specialty": "ACNP",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-maine-york-me?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens NP - Emergency Medicine Job Opportunity - Bangor, ME",
+   "employer": "CompHealth",
+   "where": "Bangor, ME",
+   "states": [
+    "ME"
+   ],
+   "pay": "$75-$121/hr",
+   "posted_on": "2026-12-21",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-np-emergency-medicine-job-opportunity-bangor-me?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Tenens NP - Emergency Medicine Job Opportunity - Brewer, ME",
@@ -6665,18 +7019,6 @@
    "url": "https://nursingjobs.now/jobs/mainegeneral-health/psychiatric-mental-health-nurse-practitioner-pmhnp-inpatient?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "NP- Hospital Medicine",
-   "employer": "Northern Light Health",
-   "where": "Bangor, ME",
-   "states": [
-    "ME"
-   ],
-   "pay": "$124,800 - $141,440/year",
-   "specialty": "ACNP",
-   "posted_on": "2026-11-11",
-   "url": "https://nursingjobs.now/jobs/northern-light-health/np-hospital-medicine?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Nurse Practitioner - Access Clinic",
    "employer": "Martin's Point Health Care",
    "where": "Portland, ME",
@@ -6755,16 +7097,36 @@
    "url": "https://nursingjobs.now/jobs/covenant-health-new-england/per-diem-pmhnp-call-coverage?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Maine",
-   "employer": "Talkiatry",
-   "where": "Portland, ME",
+   "title": "Emergency Medicine NP Nurse Practitioner/Central Maine--Sign-on/Relo/Loan Repay - Bangor, ME",
+   "employer": "CompHealth",
+   "where": "Bangor, ME",
    "states": [
     "ME"
    ],
-   "pay": "$180K – $215K",
-   "specialty": "PMHNP",
-   "posted_on": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-maine?utm_source=github&utm_medium=np-jobs-list"
+   "posted_on": "2026-07-29",
+   "url": "https://nursingjobs.now/jobs/comphealth/emergency-medicine-np-nurse-practitioner-central-maine-sign-on-relo-loan-repay-bangor-me?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens Hematology or Medical Oncology Nurse Practitioner Job Opportunity in Maryland - Bethesda, MD",
+   "employer": "CompHealth",
+   "where": "Bethesda, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$85-$110/hr",
+   "posted_on": "2026-12-08",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-hematology-or-medical-oncology-nurse-practitioner-job-opportunity-in?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "APRN - Oncology",
+   "employer": "American Oncology Network",
+   "where": "Easton, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$92,500.00 - $152,875.00/year",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/american-oncology-network/aprn-oncology?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner",
@@ -6795,6 +7157,17 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/nurse-practitioner-coordinated-care-center?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP Neurology - Glen Burnie, MD",
+   "employer": "GHR Healthcare",
+   "where": "Glen Burnie, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$4900-$5250/wk",
+   "posted_on": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-neurology-glen-burnie-md?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Psychiatric Nurse Practitioner",
@@ -6899,6 +7272,17 @@
    "url": "https://nursingjobs.now/jobs/adventist-healthcare/cardiology-nurse-practitioner-np-day-shift-adventist-medical-group?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "NP Emergency Medicine - Frederick, MD",
+   "employer": "GHR Healthcare",
+   "where": "Frederick, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$3260-$3860/wk",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-emergency-medicine-frederick-md?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Travel NP Critical Care- Cumberland, Maryland - Cumberland, MD",
    "employer": "GHR Healthcare",
    "where": "Cumberland, MD",
@@ -6975,18 +7359,6 @@
    "url": "https://nursingjobs.now/jobs/mindoula-health/prn-pmhnp-bc?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Full-Time Inpatient PMHNP-BC",
-   "employer": "Mindoula Health",
-   "where": "Silver Spring, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$145000-$170000/yr",
-   "specialty": "PMHNP",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/mindoula-health/full-time-inpatient-pmhnp-bc?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Family Nurse Practitioner (FNP) - Pediatric Experience Required",
    "employer": "Family Healthcare of Hagerstown",
    "where": "Hagerstown, MD",
@@ -7020,49 +7392,62 @@
    "url": "https://nursingjobs.now/jobs/backpack-healthcare/psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner (Skilled-Nursing/Weekends)",
-   "employer": "Vitae Health Systems",
-   "where": "Oakland, MD",
+   "title": "Family Nurse Practitioner",
+   "employer": "CVS Health",
+   "where": "Medford and Hanover, MA",
    "states": [
-    "MD"
+    "MA",
+    "NJ"
    ],
-   "pay": "$35,000 - $55,000/year",
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/vitae-health-systems/nurse-practitioner-skilled-nursing-weekends?utm_source=github&utm_medium=np-jobs-list"
+   "pay": "$46.03–$108.15/hr",
+   "specialty": "FNP",
+   "posted_on": "2026-12-22",
+   "url": "https://nursingjobs.now/jobs/cvs-health/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner - Per Diem - Senior Care",
-   "employer": "UnitedHealth Group",
-   "where": "Salisbury, MD",
+   "title": "Nurse Practitioner- FT",
+   "employer": "Hebrew SeniorLife",
+   "where": "Dedham, MA",
    "states": [
-    "MD"
+    "MA"
    ],
-   "pay": "$53.00 - $79.00 per hour",
-   "posted_on": "2026-12-02",
-   "url": "https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-per-diem-senior-care?utm_source=github&utm_medium=np-jobs-list"
+   "pay": "$114,658.36 - $171,987.53/year",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/hebrew-seniorlife/nurse-practitioner-ft?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Part-time Nurse Practitioner",
-   "employer": "Removery",
-   "where": "Baltimore, MD",
+   "title": "Locums NP - Emergency Medicine Job in Massachusetts - Boston, MA",
+   "employer": "CompHealth",
+   "where": "Boston, MA",
    "states": [
-    "MD"
+    "MA"
    ],
-   "pay": "$60-62/hr",
-   "posted_on": "2026-11-30",
-   "url": "https://nursingjobs.now/jobs/removery/part-time-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+   "pay": "$75-$121/hr",
+   "posted_on": "2026-12-01",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-emergency-medicine-job-in-massachusetts-boston-ma?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Psychiatric Nurse Practitioner, Inpatient - Towson, MD",
-   "employer": "Sheppard Pratt",
-   "where": "Towson, MD",
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Massachusettes",
+   "employer": "Talkiatry",
+   "where": "Cambridge, MA",
    "states": [
-    "MD"
+    "MA"
    ],
-   "pay": "$135000-$185000/yr",
+   "pay": "$180K – $215K",
    "specialty": "PMHNP",
-   "posted_on": "2026-11-28",
-   "url": "https://nursingjobs.now/jobs/sheppard-pratt/psychiatric-nurse-practitioner-inpatient-towson-md?utm_source=github&utm_medium=np-jobs-list"
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-massachusettes?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Advanced Practice Clinician (NP-MNA/PA) - Evening Virtual Video - Part-time | Atrius Health",
+   "employer": "UnitedHealth Group",
+   "where": "Auburndale, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$54.00 - $83.00 per hour",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/unitedhealth-group/advanced-practice-clinician-np-mna-pa-evening-virtual-video-part-time-atrius-health?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Advanced Practice - Surgical Nurse Practitioner (SNP)",
@@ -7186,6 +7571,17 @@
    "url": "https://nursingjobs.now/jobs/boston-childrens-hospital/nurse-practitioner-general-surgery-open-to-20-36-hours?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "NP Homecare - MA",
+   "employer": "GHR Healthcare",
+   "where": "Massachusetts",
+   "states": [
+    "MA"
+   ],
+   "pay": "$450-$530/wk",
+   "posted_on": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-homecare-ma?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner, Radiation Oncology 40 hours Days - BMC Main Campus (MNA)",
    "employer": "Boston Medical Center",
    "where": "Boston, MA",
@@ -7205,18 +7601,6 @@
    ],
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/apc-np-in-box-support-team-clinical-coverage-remote-in-ma-atrius-health?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Psychiatric Nurse Practitioner (MNA) | Atrius Health",
-   "employer": "UnitedHealth Group",
-   "where": "Quincy, MA",
-   "states": [
-    "MA"
-   ],
-   "pay": "$110,955.00 - $199,115.00/year",
-   "specialty": "PMHNP",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/unitedhealth-group/psychiatric-nurse-practitioner-mna-atrius-health?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Psychiatric Nurse Practitioner",
@@ -7241,19 +7625,6 @@
    "pay": "$58400-$63500/yr",
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/north-shore-community-health/part-time-school-based-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Family Nurse Practitioner",
-   "employer": "CVS Health",
-   "where": "Medford and Hanover, MA",
-   "states": [
-    "MA",
-    "NJ"
-   ],
-   "pay": "$46.03–$108.15/hr",
-   "specialty": "FNP",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/cvs-health/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Family Medicine Nurse Practitioner",
@@ -7348,27 +7719,15 @@
    "url": "https://nursingjobs.now/jobs/boston-neurobehavioral-associates/outpatient-psychiatric-nurse-practitioner-pmhnp-hybrid?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Psychiatric Nurse Practitioner for PRN | Arbour Hospital | Jamaica Plain, Massachusetts",
-   "employer": "Universal Health Services",
-   "where": "Boston, MA",
+   "title": "Nurse Practitioner, Advances Practice Provider",
+   "employer": "CVS Health",
+   "where": "Lansing, MI",
    "states": [
-    "MA"
+    "MI"
    ],
-   "pay": "$90.00/hour",
-   "specialty": "PMHNP",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/universal-health-services/psychiatric-nurse-practitioner-for-prn-arbour-hospital-jamaica-plain-massachusetts?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Travel NP Homecare- , Massachusetts - MA",
-   "employer": "GHR Healthcare",
-   "where": "Massachusetts",
-   "states": [
-    "MA"
-   ],
-   "pay": "$450-$530/wk",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/ghr-healthcare/travel-np-homecare-massachusetts-ma?utm_source=github&utm_medium=np-jobs-list"
+   "pay": "$129,000 - $148,000/year",
+   "posted_on": "2026-11-17",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advances-practice-provider?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Tenens NP - Urgent Care Opportunity in Michigan - Newberry, MI",
@@ -7510,6 +7869,17 @@
    "url": "https://nursingjobs.now/jobs/henry-ford-health/nurse-practitioner-primary-care?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Emergency Medicine Locum Tenens Nurse Practitioner - Hancock, MI",
+   "employer": "HPA Healthcare",
+   "where": "Hancock, MI",
+   "states": [
+    "MI"
+   ],
+   "pay": "$130/hr",
+   "posted_on": "2026-12-09",
+   "url": "https://nursingjobs.now/jobs/hpa-healthcare/emergency-medicine-locum-tenens-nurse-practitioner-hancock-mi?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Clinical Lead Nurse Practitioner",
    "employer": "Optimal Care Evergreen",
    "where": "Jackson, MI",
@@ -7576,28 +7946,6 @@
    "url": "https://nursingjobs.now/jobs/warrior-vets-medical-services/nurse-practitioner-warriorvets-medical-services-pllc-in-your-clinic-rogers-city-mi?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner, Advances Practice Provider",
-   "employer": "CVS Health",
-   "where": "Lansing, MI",
-   "states": [
-    "MI"
-   ],
-   "pay": "$129,000 - $148,000/year",
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advances-practice-provider?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Psychiatric Mental Health Nurse Practitioner | Behavioral Health | Days",
-   "employer": "Henry Ford Health",
-   "where": "Detroit, MI",
-   "states": [
-    "MI"
-   ],
-   "specialty": "PMHNP",
-   "posted_on": "2026-11-05",
-   "url": "https://nursingjobs.now/jobs/henry-ford-health/psychiatric-mental-health-nurse-practitioner-behavioral-health-days?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Locum Tenens NP - Neurosurgery Job in Minnesota - Duluth, MN",
    "employer": "Weatherby Healthcare",
    "where": "Duluth, MN",
@@ -7627,6 +7975,18 @@
    ],
    "posted_on": "2026-08-10",
    "url": "https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-worthington-mn?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Minnesota",
+   "employer": "Talkiatry",
+   "where": "Rochester, MN",
+   "states": [
+    "MN"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-minnesota?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Palliative Care Nurse Practitioner - Oncology",
@@ -7944,15 +8304,24 @@
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiovascular-cardiothoracic-surgery-job-opportunity-in-minnesota-duluth-mn?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Psychiatric Mental Health Nurse Practitioner",
-   "employer": "GuideStar Eldercare",
-   "where": "Minneapolis, MN",
+   "title": "RN-Nurse Practitioner- BMG Oxford Endocrine Clinic",
+   "employer": "Baptist Memorial Health Care",
+   "where": "Oxford, MS",
    "states": [
-    "MN"
+    "MS"
    ],
-   "specialty": "PMHNP",
-   "posted_on": "2026-07-20",
-   "url": "https://nursingjobs.now/jobs/guidestar-eldercare/psychiatric-mental-health-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+   "posted_on": "2026-10-28",
+   "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner-bmg-oxford-endocrine-clinic?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "RN-Nurse Practitioner",
+   "employer": "Baptist Memorial Health Care",
+   "where": "Columbus and Calhoun City, MS",
+   "states": [
+    "MS"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "House Calls: Nurse Practitioner - Panola, Tallahatchie, and Yalobusha Counties - MS",
@@ -8053,7 +8422,6 @@
    "where": "McComb, MS",
    "states": [
     "MS",
-    "NY",
     "ND"
    ],
    "posted_on": "2026-12-20",
@@ -8290,6 +8658,16 @@
    "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-mississippi?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner Opportunity in St. Louis, MO making over $140k - Saint Louis, MO",
+   "employer": "Optigy Group",
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-opportunity-in-st-louis-mo-making-over-140k-saint-louis-mo?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Advanced Nurse practitioner - Genetic Testing - Mercy St. Louis Pratt Cancer Center",
    "employer": "Mercy",
    "where": "St. Louis, MO",
@@ -8318,6 +8696,49 @@
    ],
    "posted_on": "2026-10-07",
    "url": "https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-jefferson-city-mo?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "In-Home Nurse Practitioner Full Time - Jefferson City",
+   "employer": "CVS Health",
+   "where": "Missouri",
+   "states": [
+    "MO"
+   ],
+   "pay": "$78,331.00 - $168,714.00/year",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-full-time-jefferson-city?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "In-Home Nurse Practitioner Full Time - Kansas City, MO",
+   "employer": "CVS Health",
+   "where": "Missouri",
+   "states": [
+    "MO"
+   ],
+   "pay": "$78,331.00 - $168,714.00/year",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-full-time-kansas-city-mo?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "In-Home Nurse Practitioner Full Time - Springfield, MO",
+   "employer": "CVS Health",
+   "where": "Missouri",
+   "states": [
+    "MO"
+   ],
+   "pay": "$78,331.00 - $168,714.00/year",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-full-time-springfield-mo?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner",
+   "employer": "North Kansas City Hospital",
+   "where": "North Kansas City, Platte City and 1 more, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/north-kansas-city-hospital/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Telepsychiatry Behavioral Health Nurse Practitioner (PMHNP) - Missouri licensure required",
@@ -8392,6 +8813,28 @@
    ],
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/gohealth-urgent-care/nurse-practitioner-sign-on-bonus-15-000?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner (24 hours per week with Full Benefits and Flex Time) Marshall, MO",
+   "employer": "Marathon Health",
+   "where": "Marshall, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": "$75,000 - $95,000/yr",
+   "posted_on": "2026-12-19",
+   "url": "https://nursingjobs.now/jobs/marathon-health/nurse-practitioner-24-hours-per-week-with-full-benefits-and-flex-time-marshall-mo?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Internal Medicine Nurse Practitioner - Bluebird",
+   "employer": "Trio Health Partners",
+   "where": "Affton, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": "$105000-$130000/yr",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/trio-health-partners/internal-medicine-nurse-practitioner-bluebird?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner",
@@ -8511,40 +8954,6 @@
    "url": "https://nursingjobs.now/jobs/bjc-healthcare/nurse-practitioner-neuro-icu-3-12-s?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "APRN - Emergency Department - Lakewood Medical Center (FT Varied Shifts)",
-   "employer": "University Health (Kansas City)",
-   "where": "Missouri",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/university-health-kansas-city/aprn-emergency-department-lakewood-medical-center-ft-varied-shifts?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner - Pediatric Allergy & Pulmonary Medicine",
-   "employer": "Washington University in St. Louis",
-   "where": "Missouri",
-   "states": [
-    "MO"
-   ],
-   "pay": "$97,000.00 - $174,600.00/year",
-   "specialty": "PNP",
-   "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/washington-university-in-st-louis/nurse-practitioner-pediatric-allergy-pulmonary-medicine?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Family Nurse Practitioner - St. Louis, MO",
-   "employer": "Marathon Health",
-   "where": "St. Louis, MO",
-   "states": [
-    "MO"
-   ],
-   "pay": "$0125,000 - $160,000/yr",
-   "specialty": "FNP",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/marathon-health/family-nurse-practitioner-st-louis-mo?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Locums NP - Cardiovascular - Cardiothoracic Surgery Job in Montana - Great Falls, MT",
    "employer": "Weatherby Healthcare",
    "where": "Great Falls, MT",
@@ -8553,6 +8962,18 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiovascular-cardiothoracic-surgery-job-in-montana-great-falls-mt?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locums NP - Critical Care/Intensive Care Job Opportunity in Montana - Billings, MT",
+   "employer": "CompHealth",
+   "where": "Billings, MT",
+   "states": [
+    "MT"
+   ],
+   "pay": "$80-$115/hr",
+   "specialty": "ACNP",
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-critical-care-intensive-care-job-opportunity-in-montana-billings-mt?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locums NP - Critical Care/Intensive Care Position in Montana - Billings, MT",
@@ -8564,6 +8985,18 @@
    "specialty": "ACNP",
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-critical-care-intensive-care-position-in-montana-billings-mt?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Montana",
+   "employer": "Talkiatry",
+   "where": "Billings, MT",
+   "states": [
+    "MT"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-montana?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "APRN (Nurse Practitioner)",
@@ -8606,6 +9039,17 @@
    "url": "https://nursingjobs.now/jobs/bozeman-health/nurse-practitioner-pac-1-0-fte?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "FNP | November Start + FAST Onboarding + No Insurance Credentialing | Bozeman, MT - Bozeman, MT",
+   "employer": "Optigy Group",
+   "where": "Bozeman, MT",
+   "states": [
+    "MT"
+   ],
+   "specialty": "FNP",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/optigy-group/fnp-november-start-fast-onboarding-no-insurance-credentialing-bozeman-mt-bozeman-mt?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Licensed Nurse Practitioner (1099) – License & DEA Sponsorship for State Expansion",
    "employer": "Holon Health",
    "where": "Billings, MT",
@@ -8615,6 +9059,18 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/holon-health/licensed-nurse-practitioner-1099-license-dea-sponsorship-for-state-expansion?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locums NP - Critical Care/Intensive Care Position - Billings, MT",
+   "employer": "CompHealth",
+   "where": "Billings, MT",
+   "states": [
+    "MT"
+   ],
+   "pay": "$80-$115/hr",
+   "specialty": "ACNP",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-critical-care-intensive-care-position-billings-mt?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Advanced Practice Registered Nurse (APRN)",
@@ -8650,16 +9106,25 @@
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-montana-great-falls-mt?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Montana",
-   "employer": "Talkiatry",
+   "title": "MT Community Hospital Opportunity - Hospitalist NP - Billings, MT",
+   "employer": "Caliber Healthcare Solutions",
    "where": "Billings, MT",
    "states": [
     "MT"
    ],
-   "pay": "$180K – $215K",
-   "specialty": "PMHNP",
-   "posted_on": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-montana?utm_source=github&utm_medium=np-jobs-list"
+   "specialty": "ACNP",
+   "posted_on": "2025-11-24",
+   "url": "https://nursingjobs.now/jobs/caliber-health/mt-community-hospital-opportunity-hospitalist-np-billings-mt?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "MT Large Hospital Network Opportunity - Neurological Surgery NP - Billings, MT",
+   "employer": "Caliber Healthcare Solutions",
+   "where": "Billings, MT",
+   "states": [
+    "MT"
+   ],
+   "posted_on": "2025-07-31",
+   "url": "https://nursingjobs.now/jobs/caliber-health/mt-large-hospital-network-opportunity-neurological-surgery-np-billings-mt?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Advanced Practice Registered Nurse",
@@ -8673,14 +9138,16 @@
    "url": "https://nursingjobs.now/jobs/western-montana-mental-health-center/advanced-practice-registered-nurse?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner - Palliative Care - Full Time - 32hrs Week - Rotating",
-   "employer": "Nebraska Methodist Health System",
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Nebraska",
+   "employer": "Talkiatry",
    "where": "Omaha, NE",
    "states": [
     "NE"
    ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
    "posted_on": "2026-12-31",
-   "url": "https://nursingjobs.now/jobs/nebraska-methodist-health-system/nurse-practitioner-palliative-care-full-time-32hrs-week-rotating?utm_source=github&utm_medium=np-jobs-list"
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-nebraska?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Primary Care Nurse Practitioner",
@@ -8693,6 +9160,16 @@
    "pay": "$120,000–$130,000/yr",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/comprehensive-rehab-consultants/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner - Palliative Care - Full Time - 32hrs Week - Rotating",
+   "employer": "Nebraska Methodist Health System",
+   "where": "Omaha, NE",
+   "states": [
+    "NE"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/nebraska-methodist-health-system/nurse-practitioner-palliative-care-full-time-32hrs-week-rotating?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Telehealth Nurse Practitioner (Substance Use Disorder) - NE",
@@ -8814,18 +9291,6 @@
    "url": "https://nursingjobs.now/jobs/trillion-health-and-hormone/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Nebraska",
-   "employer": "Talkiatry",
-   "where": "Omaha, NE",
-   "states": [
-    "NE"
-   ],
-   "pay": "$180K – $215K",
-   "specialty": "PMHNP",
-   "posted_on": "2026-10-06",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-nebraska?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Neonatal Nurse Practitioner-Heartland Neonatology Associates",
    "employer": "Bryan Health",
    "where": "Lincoln, NE",
@@ -8869,6 +9334,17 @@
    "url": "https://nursingjobs.now/jobs/childrens-nebraska/neonatal-nurse-practitioner-transport-nights?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Perm Position- Experienced Mental Health Nurse Practitioner in Nebraska- 90 Minutes From Omaha! - Columbus, NE",
+   "employer": "CompHealth",
+   "where": "Columbus, NE",
+   "states": [
+    "NE"
+   ],
+   "specialty": "PMHNP",
+   "posted_on": "2026-07-21",
+   "url": "https://nursingjobs.now/jobs/comphealth/perm-position-experienced-mental-health-nurse-practitioner-in-nebraska-90-minutes-from?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Psychiatric-Mental Health Nurse Practitioner - PMHNP",
    "employer": "Alivation Health",
    "where": "Lincoln, NE",
@@ -8891,6 +9367,18 @@
    "specialty": "NNP",
    "posted_on": "2026-12-07",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-job-in-nevada-reno-nv?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Nevada",
+   "employer": "Talkiatry",
+   "where": "Las Vegas, NV",
+   "states": [
+    "NV"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-nevada?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner - Las Vegas, NV",
@@ -8970,6 +9458,18 @@
    "url": "https://nursingjobs.now/jobs/ascend-healthcare/psychiatric-nurse-practitioner-nevada-remote?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locums Family Practice or Urgent Care Nurse Practitioner Job Opportunity in Nevada - Las Vegas, NV",
+   "employer": "CompHealth",
+   "where": "Las Vegas, NV",
+   "states": [
+    "NV"
+   ],
+   "pay": "$70-$90/hr",
+   "specialty": "FNP",
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-family-practice-or-urgent-care-nurse-practitioner-job-opportunity-in-nevada-las?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner, RN - LV Nellis Family Medicine Clinic - Full Time 10 Hour Rotating Shift (Exempt) (Non-Union)",
    "employer": "Keck Medicine of USC",
    "where": "Las Vegas, NV",
@@ -9036,18 +9536,6 @@
    "url": "https://nursingjobs.now/jobs/renown-health/military-advanced-practice-nurse?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Nevada",
-   "employer": "Talkiatry",
-   "where": "Las Vegas, NV",
-   "states": [
-    "NV"
-   ],
-   "pay": "$180K – $215K",
-   "specialty": "PMHNP",
-   "posted_on": "2026-10-06",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-nevada?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Psychiatric Mental Health Nurse Practitioner-Inpatient & Crisis Stabilization",
    "employer": "Carson Tahoe Health",
    "where": "Carson City, NV",
@@ -9071,6 +9559,16 @@
    "url": "https://nursingjobs.now/jobs/keck-medicine-of-usc/nurse-practitioner-convenience-care-lv-durango-family-medicine-clinic-full-time-12-hour?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Large Hospital Network Cardiothoracic NP Needed - Las Vegas, NV",
+   "employer": "Caliber Healthcare Solutions",
+   "where": "Las Vegas, NV",
+   "states": [
+    "NV"
+   ],
+   "posted_on": "2025-07-22",
+   "url": "https://nursingjobs.now/jobs/caliber-health/large-hospital-network-cardiothoracic-np-needed-las-vegas-nv?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "PRN - Nurse Practitioner - Reno, NV",
    "employer": "Marathon Health",
    "where": "Reno, NV",
@@ -9080,6 +9578,29 @@
    "pay": "$60.00-75.00/hr",
    "posted_on": "2024-09-13",
    "url": "https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner-reno-nv?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens NP - Neonatology Position in New Hampshire - Peterborough, NH",
+   "employer": "CompHealth",
+   "where": "Peterborough, NH",
+   "states": [
+    "NH"
+   ],
+   "pay": "$80-$105/hr",
+   "specialty": "NNP",
+   "posted_on": "2026-11-16",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-np-neonatology-position-in-new-hampshire-peterborough-nh?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Family Nurse Practitioner --Scenic Small-town New Hampshire/NH--Loan Repay & Relo - Jaffrey, NH",
+   "employer": "CompHealth",
+   "where": "Jaffrey, NH",
+   "states": [
+    "NH"
+   ],
+   "specialty": "FNP",
+   "posted_on": "2026-08-04",
+   "url": "https://nursingjobs.now/jobs/comphealth/family-nurse-practitioner-scenic-small-town-new-hampshire-nh-loan-repay-relo-jaffrey-nh?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Family Nurse Practitioner",
@@ -9279,6 +9800,16 @@
    "url": "https://nursingjobs.now/jobs/north-country-healthcare/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Perm Primary Care Nurse Practitioner needed in New Hampshire - Work/Life Balance! - Littleton, NH",
+   "employer": "CompHealth",
+   "where": "Littleton, NH",
+   "states": [
+    "NH"
+   ],
+   "posted_on": "2026-10-12",
+   "url": "https://nursingjobs.now/jobs/comphealth/perm-primary-care-nurse-practitioner-needed-in-new-hampshire-work-life-balance-littleton?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Locum Tenens Nurse Practitioner - Urgent Care - Hudson, NH",
    "employer": "Cross Country Healthcare",
    "where": "Hudson, NH",
@@ -9347,9 +9878,19 @@
    "states": [
     "NJ"
    ],
-   "pay": "$70 - $75 per hour",
-   "posted_on": "2026-12-29",
+   "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/palliative-nurse-practitioner-np-part-time?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner Opportunity in Newark, NJ making $140k + Bonus - Newark, NJ",
+   "employer": "Optigy Group",
+   "where": "Newark, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$120k - $140k/year",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-opportunity-in-newark-nj-making-140k-bonus-newark-nj?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner (NP) - Princeton, NJ",
@@ -9360,6 +9901,52 @@
    ],
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-princeton-nj?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Bilingual Cardiology NP Needed In Northern New Jersey! 30 minutes from NYC! Perm Position! - Teaneck, NJ",
+   "employer": "CompHealth",
+   "where": "Teaneck Township, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$120000-$140000/yr",
+   "posted_on": "2026-07-28",
+   "url": "https://nursingjobs.now/jobs/comphealth/bilingual-cardiology-np-needed-in-northern-new-jersey-30-minutes-from-nyc-perm-position?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Experienced Acute Care Nurse Practitioner Needed In New Jersey! Per Diem! - Teaneck, NJ",
+   "employer": "CompHealth",
+   "where": "Teaneck Township, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$80-$95/hr",
+   "specialty": "ACNP",
+   "posted_on": "2025-12-03",
+   "url": "https://nursingjobs.now/jobs/comphealth/experienced-acute-care-nurse-practitioner-needed-in-new-jersey-per-diem-teaneck-nj?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - New Hampshire",
+   "employer": "Talkiatry",
+   "where": "Manchester Township, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-hampshire?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Hospice Nurse Practitioner",
+   "employer": "Ocean Healthcare",
+   "where": "Middlesex and Gloucester City, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$110,000–$140,000/yr",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/ocean-healthcare/hospice-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner Hospice PRN",
@@ -9464,15 +10051,15 @@
    "url": "https://nursingjobs.now/jobs/atlantic-health/nurse-practitioner-part-time-atlantic-health-primary-care-practice?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Hospice Nurse Practitioner",
-   "employer": "Ocean Healthcare",
-   "where": "Gloucester City, NJ",
+   "title": "Nurse Practitioner - In Home Visits (Primary/Acute/Transitional)",
+   "employer": "Vitability Health",
+   "where": "Moorestown Township, NJ",
    "states": [
     "NJ"
    ],
-   "pay": "$110000-$130000/yr",
-   "posted_on": "2026-12-20",
-   "url": "https://nursingjobs.now/jobs/ocean-healthcare/hospice-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+   "pay": "$75-$100/hr",
+   "posted_on": "2026-12-19",
+   "url": "https://nursingjobs.now/jobs/vitability-health/nurse-practitioner-in-home-visits-primary-acute-transitional?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Psychiatric Mental Health Nurse Practitioner - PMHNP - Hybrid",
@@ -9555,18 +10142,6 @@
    "url": "https://nursingjobs.now/jobs/lutheran-social-ministries-of-new-jersey/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner, Psychiatric-Mental Health - Atlantic Health Morristown Medical Center",
-   "employer": "Atlantic Health",
-   "where": "Florham Park, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$61.18-$107.69/hr",
-   "specialty": "PMHNP",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/atlantic-health/nurse-practitioner-psychiatric-mental-health-atlantic-health-morristown-medical-center?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Advanced Practice Nurse - Per Diem",
    "employer": "CareOne",
    "where": "Fort Lee, NJ",
@@ -9575,26 +10150,6 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/careone/advanced-practice-nurse-per-diem?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Advanced Nurse Practitioner - Passaic",
-   "employer": "Clare Medical of New Jersey",
-   "where": "Passaic County, NJ",
-   "states": [
-    "NJ"
-   ],
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/clare-medical-of-new-jersey/advanced-nurse-practitioner-passaic?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Travel NP Adult Geriatric- Middletown Township, New Jersey - Middletown Township, NJ",
-   "employer": "GHR Healthcare",
-   "where": "Middletown Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/ghr-healthcare/travel-np-adult-geriatric-middletown-township-new-jersey-middletown-township-nj?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Gastroenterology Nurse Practitioner",
@@ -9606,6 +10161,17 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/medsource-consultants/gastroenterology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Part-Time Nurse Practitioner, Advanced Practice Provider",
+   "employer": "CVS Health",
+   "where": "Albuquerque, NM",
+   "states": [
+    "NM"
+   ],
+   "pay": "$87,035.00 - $187,460.00/year",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/cvs-health/part-time-nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Family Nurse Practitioner",
@@ -9639,6 +10205,27 @@
    "pay": "$85 - $115/hour",
    "posted_on": "2026-07-21",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neurosurgery-job-in-new-mexico-albuquerque-nm?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Pediatric NP - Clinic & Hospital/Rural SW New Mexico - Perm w/Perks - Deming, NM",
+   "employer": "CompHealth",
+   "where": "Deming, NM",
+   "states": [
+    "NM"
+   ],
+   "specialty": "PNP",
+   "posted_on": "2026-07-10",
+   "url": "https://nursingjobs.now/jobs/comphealth/pediatric-np-clinic-hospital-rural-sw-new-mexico-perm-w-perks-deming-nm?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Urgent Care Nurse Practitioner Needed in Southern New Mexico! Sign-on and Relo!! - Alamogordo, NM",
+   "employer": "CompHealth",
+   "where": "Alamogordo, NM",
+   "states": [
+    "NM"
+   ],
+   "posted_on": "2025-12-15",
+   "url": "https://nursingjobs.now/jobs/comphealth/urgent-care-nurse-practitioner-needed-in-southern-new-mexico-sign-on-and-relo-alamogordo?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner Full Time",
@@ -9708,17 +10295,6 @@
    "specialty": "PNP",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/christus-health/nurse-practitioner-outpatient-pediatrics-santa-fe-nm?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Part-Time Nurse Practitioner, Advanced Practice Provider",
-   "employer": "CVS Health",
-   "where": "Albuquerque, NM",
-   "states": [
-    "NM"
-   ],
-   "pay": "$87,035.00 - $187,460.00/year",
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/cvs-health/part-time-nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Certified Nurse Practitioner",
@@ -9842,6 +10418,17 @@
    "url": "https://nursingjobs.now/jobs/unm-health/aprn-psych-floater?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locum Tenens NP - Emergency Medicine Position - Farmington, NM",
+   "employer": "CompHealth",
+   "where": "Farmington, NM",
+   "states": [
+    "NM"
+   ],
+   "pay": "$75-$121/hr",
+   "posted_on": "2026-12-01",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-np-emergency-medicine-position-farmington-nm?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "APRN Psych - Psychiatry",
    "employer": "UNM Health",
    "where": "Albuquerque, NM",
@@ -9930,15 +10517,16 @@
    "url": "https://nursingjobs.now/jobs/corrhealth/pt-nurse-practitioner-medical-in-roswell-carlsbad-nm?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "PT Nurse Practitioner - Medical - in Roswell - Portales, NM",
-   "employer": "CorrHealth",
-   "where": "Portales, NM",
+   "title": "Family Nurse Practitioner FNP",
+   "employer": "CVS Health",
+   "where": "Brooklyn, NY",
    "states": [
-    "NM"
+    "NY"
    ],
-   "pay": "$120-$125/hr",
-   "posted_on": "2026-11-02",
-   "url": "https://nursingjobs.now/jobs/corrhealth/pt-nurse-practitioner-medical-in-roswell-portales-nm?utm_source=github&utm_medium=np-jobs-list"
+   "pay": "$50.22 - $108.15/hour",
+   "specialty": "FNP",
+   "posted_on": "2026-12-09",
+   "url": "https://nursingjobs.now/jobs/cvs-health/family-nurse-practitioner-fnp?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Job Opportunity in New York - New York, NY",
@@ -9950,6 +10538,28 @@
    "pay": "$105 - $138/hour",
    "posted_on": "2026-11-18",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-opportunity-in-new-york-new?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Temp to Perm IM, FP, or Adult Medicine Nurse Practitioner Needed in New York - Brooklyn, NY",
+   "employer": "CompHealth",
+   "where": "Brooklyn, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$70-$95/hr",
+   "posted_on": "2026-09-14",
+   "url": "https://nursingjobs.now/jobs/comphealth/temp-to-perm-im-fp-or-adult-medicine-nurse-practitioner-needed-in-new-york-brooklyn-ny?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner [Spanish Preferred]",
+   "employer": "CVS Health",
+   "where": "Brooklyn, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$104,442.00 - $224,952.00/year",
+   "posted_on": "2026-08-25",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-spanish-preferred?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner (NP) - Syracuse, NY",
@@ -9990,6 +10600,41 @@
    ],
    "posted_on": "2025-09-23",
    "url": "https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-utica-ny?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - New York",
+   "employer": "Talkiatry",
+   "where": "Buffalo, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-york?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner - Medical Oncology - Mount Sinia Chelsea - Per Diem Days",
+   "employer": "Mount Sinai Health System",
+   "where": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$75.00 - $75.00 Hourly",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/mount-sinai-health-system/nurse-practitioner-medical-oncology-mount-sinia-chelsea-per-diem-days?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Pediatric Nurse Practitioner — Night Shift",
+   "employer": "Ditmas Children's Nursing & Rehab",
+   "where": "Brooklyn, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$160,000 per year",
+   "specialty": "PNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/ditmas-childrens-nursing-and-rehab/pediatric-nurse-practitioner-night-shift?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner - Pediatric ENT/Otolaryngology",
@@ -10133,6 +10778,17 @@
    "url": "https://nursingjobs.now/jobs/northwell-health/nurse-practitioner-emsl?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locum Hospitalist Job in NY | 12-Hour Nights for NPs and PAs - NY",
+   "employer": "Interim Physicians",
+   "where": "New York",
+   "states": [
+    "NY"
+   ],
+   "specialty": "ACNP",
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/interim-physicians/locum-hospitalist-job-in-ny-12-hour-nights-for-nps-and-pas-ny?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Advanced Practice Family Medicine Nurse Practitioner - Park Slope Family Health Center",
    "employer": "NYU Langone Health",
    "where": "Brooklyn, NY",
@@ -10225,47 +10881,15 @@
    "url": "https://nursingjobs.now/jobs/access-supports-for-living/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner - Geriatrics - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
+   "title": "New Nurse Practitioner Opportunity in Fayetteville, NC $140k + Bonus - Fayetteville, NC",
+   "employer": "Optigy Group",
+   "where": "Fayetteville, NC",
    "states": [
-    "NY"
+    "NC"
    ],
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/nurse-practitioner-geriatrics-rochester-ny?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner - Pediatric Emergency Medicine - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "specialty": "PNP",
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/nurse-practitioner-pediatric-emergency-medicine-rochester-ny?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Senior Nurse Practitioner – VA Compensation & Pension Exams - Albany, NY Government Services",
-   "employer": "The IMA Group",
-   "where": "Albany, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$145,000–$155,000 per year",
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/the-ima-group/senior-nurse-practitioner-va-compensation-pension-exams-albany-ny-government-services?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner for the World Trade Center Health Program - Westbury",
-   "employer": "Stony Brook Medicine",
-   "where": "New York",
-   "states": [
-    "NY"
-   ],
-   "pay": "$128000-$140000/yr",
+   "pay": "$120k - $140k/year",
    "posted_on": "2026-12-20",
-   "url": "https://nursingjobs.now/jobs/stony-brook-medicine/nurse-practitioner-for-the-world-trade-center-health-program-westbury?utm_source=github&utm_medium=np-jobs-list"
+   "url": "https://nursingjobs.now/jobs/optigy-group/new-nurse-practitioner-opportunity-in-fayetteville-nc-140k-bonus-fayetteville-nc?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locums NP - Cardiovascular - Cardiothoracic Surgery Job in North Carolina - Concord, NC",
@@ -10278,6 +10902,18 @@
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiovascular-cardiothoracic-surgery-job-in-north-carolina-concord-nc?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locums NP - Critical Care/Intensive Care Position in North Carolina - Greenville, NC",
+   "employer": "CompHealth",
+   "where": "Greenville, NC",
+   "states": [
+    "NC"
+   ],
+   "pay": "$80-$115/hr",
+   "specialty": "ACNP",
+   "posted_on": "2026-11-25",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-critical-care-intensive-care-position-in-north-carolina-greenville-nc?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Locum Tenens NP - Urgent Care Job Opportunity in North Carolina - Rocky Mount, NC",
    "employer": "Weatherby Healthcare",
    "where": "Rocky Mount, NC",
@@ -10287,6 +10923,17 @@
    "pay": "$75 - $95/hour",
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-urgent-care-job-opportunity-in-north-carolina-rocky-mount-nc?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens NP - Urgent Care Position - Rocky Mount, NC",
+   "employer": "Weatherby Healthcare",
+   "where": "Rocky Mount, NC",
+   "states": [
+    "NC"
+   ],
+   "pay": "$75 - $95/hour",
+   "posted_on": "2026-11-19",
+   "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-urgent-care-position-rocky-mount-nc?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locums NP - Urgent Care Job Opportunity in North Carolina - Rocky Mount, NC",
@@ -10309,6 +10956,50 @@
    "pay": "$75 - $121/hour",
    "posted_on": "2026-11-11",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-emergency-medicine-position-in-north-carolina-nags-head-nc?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locums NP - Hospitalist Job Opportunity - Nags Head, NC",
+   "employer": "CompHealth",
+   "where": "Nags Head, NC",
+   "states": [
+    "NC"
+   ],
+   "pay": "$75-$100/hr",
+   "specialty": "ACNP",
+   "posted_on": "2026-11-10",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-hospitalist-job-opportunity-nags-head-nc?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Permanent Neonatal NP Needed in North Carolina - Relo/Sign-on! - Fayetteville, NC",
+   "employer": "CompHealth",
+   "where": "Fayetteville, NC",
+   "states": [
+    "NC"
+   ],
+   "specialty": "NNP",
+   "posted_on": "2026-07-17",
+   "url": "https://nursingjobs.now/jobs/comphealth/permanent-neonatal-np-needed-in-north-carolina-relo-sign-on-fayetteville-nc?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Permanent Neonatal NP Needed in Asheville, NC- New grads welcome! - Asheville, NC",
+   "employer": "CompHealth",
+   "where": "Asheville, NC",
+   "states": [
+    "NC"
+   ],
+   "specialty": "NNP",
+   "posted_on": "2026-07-14",
+   "url": "https://nursingjobs.now/jobs/comphealth/permanent-neonatal-np-needed-in-asheville-nc-new-grads-welcome-asheville-nc?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner- VAD COORDINATOR",
+   "employer": "Duke Health",
+   "where": "Durham, NC",
+   "states": [
+    "NC"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/duke-health/nurse-practitioner-vad-coordinator?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Nurse Practitioner - Family Practice",
@@ -10472,6 +11163,17 @@
    "url": "https://nursingjobs.now/jobs/rha-health-services/pt-psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locum Tenens Pain Management or Palliative Care Nurse Practitioner Job Opportunity in North Carolina - Greensboro, NC",
+   "employer": "CompHealth",
+   "where": "Greensboro, NC",
+   "states": [
+    "NC"
+   ],
+   "pay": "$70-$95/hr",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-pain-management-or-palliative-care-nurse-practitioner-job-opportunity-in?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner | Iredell Internal Medicine | Statesville, NC | FT",
    "employer": "Iredell Memorial Hospital",
    "where": "Statesville, NC",
@@ -10510,27 +11212,6 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/cell-staff/nurse-practitioner-correctional-health-correctional-nursing-blanch-north-carolina-please?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner - Correctional Health / Correctional Nursing - Manson, NC - Please apply for details - Job ID: 75231",
-   "employer": "Cell Staff",
-   "where": "Manson, NC",
-   "states": [
-    "NC"
-   ],
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/cell-staff/nurse-practitioner-correctional-health-correctional-nursing-manson-nc-please-apply-for?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Travel NP Cardiology- Concord, North Carolina - Concord, NC",
-   "employer": "GHR Healthcare",
-   "where": "Concord, NC",
-   "states": [
-    "NC"
-   ],
-   "pay": "$3230-$3820/wk",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/ghr-healthcare/travel-np-cardiology-concord-north-carolina-concord-nc?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Nurse Practitioner",
@@ -10626,6 +11307,17 @@
    "url": "https://nursingjobs.now/jobs/advantmed/field-nurse-practitioner-grand-forks-county-north-dakota?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locum - Nurse Practitioner - Neonatology Bismarck , ND - Bismarck, ND",
+   "employer": "VieMed Healthcare Staffing",
+   "where": "Bismarck, ND",
+   "states": [
+    "ND"
+   ],
+   "specialty": "NNP",
+   "posted_on": "2026-10-24",
+   "url": "https://nursingjobs.now/jobs/viemed-healthcare-staffing/locum-nurse-practitioner-neonatology-bismarck-nd-bismarck-nd?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Travel Locum Tenens | Neonatology (NNP) - Bismarck, ND",
    "employer": "OneStaff Medical",
    "where": "Bismarck, ND",
@@ -10706,6 +11398,27 @@
    "url": "https://nursingjobs.now/jobs/docs-health/prn-nurse-practitioner-needed-for-periodic-weekend-work?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Travel Locum - Nurse Practitioner - Oncology Williston, ND - Williston, ND",
+   "employer": "SkyBridge Healthcare",
+   "where": "Williston, ND",
+   "states": [
+    "ND"
+   ],
+   "posted_on": "2025-12-13",
+   "url": "https://nursingjobs.now/jobs/skybridge-healthcare/travel-locum-nurse-practitioner-oncology-williston-nd-williston-nd?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Neonatal NP - Bismarck, ND",
+   "employer": "Caliber Healthcare Solutions",
+   "where": "Bismarck, ND",
+   "states": [
+    "ND"
+   ],
+   "specialty": "NNP",
+   "posted_on": "2025-09-15",
+   "url": "https://nursingjobs.now/jobs/caliber-health/locum-neonatal-np-bismarck-nd?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner | Cleveland| 100% Outpatient | Low patient volume - Cleveland, OH",
    "employer": "Optigy Group",
    "where": "Cleveland, OH",
@@ -10724,6 +11437,17 @@
    ],
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-in-ohio-elyria-oh?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Primary Care -Nurse Practitioner",
+   "employer": "CVS Health",
+   "where": "Pataskala, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$41.85 - $90.13/hour",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/cvs-health/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locums NP - Family Practice Job Opportunity in Ohio - Mentor, OH",
@@ -10776,6 +11500,52 @@
    ],
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiovascular-cardiothoracic-surgery-opportunity-in-ohio-springfield-oh?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner- Np- Primary Care",
+   "employer": "CVS Health",
+   "where": "Worthington, Canton and 9 more, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$41.85 - $90.13/hour",
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np-primary-care?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner - NP Primary Care - P/T Every Weekend",
+   "employer": "CVS Health",
+   "where": "Kent, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$41.85 - $90.13/hour",
+   "posted_on": "2026-12-10",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np-primary-care-p-t-every-weekend?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Psychiatric Nurse Practitioner",
+   "employer": "PrimeCare Medical",
+   "where": "Delaware, OH",
+   "states": [
+    "OH",
+    "PA"
+   ],
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/primecare-medical/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner (FNP or PNP) Surgical & Medical Pain Services Teams",
+   "employer": "Cincinnati Children's Hospital Medical Center",
+   "where": "Cincinnati, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$108,160.00 - $134,492.80/year",
+   "specialty": "PNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/cincinnati-childrens/nurse-practitioner-fnp-or-pnp-surgical-medical-pain-services-teams?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Travel Corrections Nurse Practitioner - Correctional Setting - Orient, OH",
@@ -10863,14 +11633,14 @@
    "url": "https://nursingjobs.now/jobs/caremed/part-time-wound-care-nurse-practitioner-portsmouth-oh?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "PT Primary Nurse Practitioner - Toledo, OH",
+   "title": "PT / FT Primary Nurse Practitioner - Toledo, OH",
    "employer": "CareMed",
    "where": "Toledo, OH",
    "states": [
     "OH"
    ],
    "posted_on": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/caremed/pt-primary-nurse-practitioner-toledo-oh?utm_source=github&utm_medium=np-jobs-list"
+   "url": "https://nursingjobs.now/jobs/caremed/pt-ft-primary-nurse-practitioner-toledo-oh?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Part Time Wound Care Nurse Practitioner - Jackson, OH",
@@ -10891,6 +11661,18 @@
    ],
    "posted_on": "2026-12-26",
    "url": "https://nursingjobs.now/jobs/white-glove-placement/travel-np-primary-care-jobs-in-orient-oh-orient-oh?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP Neonatal - Columbus, OH",
+   "employer": "GHR Healthcare",
+   "where": "Columbus, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$4090-$4380/wk",
+   "specialty": "NNP",
+   "posted_on": "2026-12-25",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-neonatal-columbus-oh?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner",
@@ -10997,17 +11779,6 @@
    "url": "https://nursingjobs.now/jobs/ohiohealth/nurse-practitioner-np-primary-care-davidson?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Primary Care -Nurse Practitioner",
-   "employer": "CVS Health",
-   "where": "Pataskala, OH",
-   "states": [
-    "OH"
-   ],
-   "pay": "$41.85 - $90.13/hour",
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/cvs-health/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "NP for Uro/Gyn Clinic",
    "employer": "OhioHealth",
    "where": "Delaware, OH",
@@ -11030,26 +11801,24 @@
    "url": "https://nursingjobs.now/jobs/ohiohealth/nurse-practitioner-primary-care?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Travel Corrections Nurse Practitioner - Correctional Setting - Caldwell, OH",
-   "employer": "Supplemental Health Care",
-   "where": "Caldwell, OH",
+   "title": "Clinic Nurse Practitioner",
+   "employer": "Access Medical Clinic",
+   "where": "Ponca City, OK",
    "states": [
-    "OH"
+    "OK"
    ],
-   "pay": "$2252-$2429/wk",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-caldwell-oh?utm_source=github&utm_medium=np-jobs-list"
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/access-medical-clinic/clinic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Right to Hire Nurse Practitioner - NP - Pataskala, OH",
-   "employer": "HealthCare Support",
-   "where": "Pataskala, OH",
+   "title": "Clinic Nurse Practitioner PRN",
+   "employer": "Access Medical Clinic",
+   "where": "Ponca City, OK",
    "states": [
-    "OH"
+    "OK"
    ],
-   "pay": "$75-$79/hr",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/healthcare-support/right-to-hire-nurse-practitioner-np-pataskala-oh?utm_source=github&utm_medium=np-jobs-list"
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/access-medical-clinic/clinic-nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "APRN, CNP II, Cardiology Outreach",
@@ -11307,27 +12076,6 @@
    "url": "https://nursingjobs.now/jobs/marathon-health/prn-np-lawton-ok?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner",
-   "employer": "Integrity Care Group",
-   "where": "Shawnee, OK",
-   "states": [
-    "OK"
-   ],
-   "posted_on": "2026-08-13",
-   "url": "https://nursingjobs.now/jobs/integrity-care-group/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner – Post Acute Care | Oklahoma City, OK | SNF Rounding - Oklahoma City, OK",
-   "employer": "Medical Edge Recruitment",
-   "where": "Oklahoma City, OK",
-   "states": [
-    "OK"
-   ],
-   "specialty": "ACNP",
-   "posted_on": "2026-06-03",
-   "url": "https://nursingjobs.now/jobs/medical-edge-recruitment/nurse-practitioner-post-acute-care-oklahoma-city-ok-snf-rounding-oklahoma-city-ok?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Locums NP - Emergency Medicine Opportunity in Oregon - La Grande, OR",
    "employer": "Weatherby Healthcare",
    "where": "La Grande, OR",
@@ -11349,6 +12097,17 @@
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-oregon-astoria-or?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locums NP - Urology Opportunity in Oregon - The Dalles, OR",
+   "employer": "CompHealth",
+   "where": "The Dalles, OR",
+   "states": [
+    "OR"
+   ],
+   "pay": "$75-$100/hr",
+   "posted_on": "2026-12-07",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-urology-opportunity-in-oregon-the-dalles-or?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner NP",
    "employer": "Prairie Band, LLC & Subsidiaries",
    "where": "Warm Springs, OR",
@@ -11357,6 +12116,18 @@
    ],
    "posted_on": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/prairie-band-llc-and-subsidiaries/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Oregon",
+   "employer": "Talkiatry",
+   "where": "Eugene, OR",
+   "states": [
+    "OR"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-oregon?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner - General Medicine",
@@ -11477,6 +12248,38 @@
    "url": "https://nursingjobs.now/jobs/legacy-health/nurse-practitioner-endocrinology?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locum Tenens NP - General Surgery Position - Salem, OR",
+   "employer": "CompHealth",
+   "where": "Salem, OR",
+   "states": [
+    "OR"
+   ],
+   "pay": "$90-$119/hr",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-np-general-surgery-position-salem-or?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP Oncology - Portland, OR",
+   "employer": "GHR Healthcare",
+   "where": "Portland, OR",
+   "states": [
+    "OR"
+   ],
+   "pay": "$3280-$3890/wk",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-oncology-portland-or?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP Primary Care - Salem, OR",
+   "employer": "GHR Healthcare",
+   "where": "Salem, OR",
+   "states": [
+    "OR"
+   ],
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-primary-care-salem-or?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Travel NP Oncology- Portland, Oregon - Portland, OR",
    "employer": "GHR Healthcare",
    "where": "Portland, OR",
@@ -11545,6 +12348,17 @@
    "url": "https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-urgent-care-beaverton-or?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Position in Oregon - Springfield, OR",
+   "employer": "CompHealth",
+   "where": "Springfield, OR",
+   "states": [
+    "OR"
+   ],
+   "pay": "$105-$138/hr",
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-np-cardiovascular-cardiothoracic-surgery-position-in-oregon-springfield-or?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Locum Tenens Nurse Practitioner - Family Medicine - Portland, OR",
    "employer": "Cross Country Healthcare",
    "where": "Portland, OR",
@@ -11602,45 +12416,15 @@
    "url": "https://nursingjobs.now/jobs/zoomcare/family-nurse-practitioner-float?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner - Urgent Care - Portland, Oregon - Please apply for details - Job ID: 74426",
-   "employer": "Cell Staff",
-   "where": "Portland, OR",
+   "title": "Nurse Practitioner Opportunity in the Harrisburg, PA making $140k + Bonus - Harrisburg, PA",
+   "employer": "Optigy Group",
+   "where": "Harrisburg, PA",
    "states": [
-    "OR"
+    "PA"
    ],
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/cell-staff/nurse-practitioner-urgent-care-portland-oregon-please-apply-for-details-job-id-74426?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner - Urgent Care - Portland, Oregon - Please apply for details - Job ID: 74427",
-   "employer": "Cell Staff",
-   "where": "Portland, OR",
-   "states": [
-    "OR"
-   ],
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/cell-staff/nurse-practitioner-urgent-care-portland-oregon-please-apply-for-details-job-id-74427?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "PRN Nurse Practitioner - Hospice",
-   "employer": "UnitedHealth Group",
-   "where": "Baker City, OR",
-   "states": [
-    "OR"
-   ],
-   "posted_on": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/unitedhealth-group/prn-nurse-practitioner-hospice?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner - WarriorVets Medical Services, PLLC - Roseburg, OR",
-   "employer": "Warrior Vets Medical Services",
-   "where": "Roseburg, OR",
-   "states": [
-    "OR"
-   ],
-   "pay": "$100-$250/hr",
-   "posted_on": "2026-11-20",
-   "url": "https://nursingjobs.now/jobs/warrior-vets-medical-services/nurse-practitioner-warriorvets-medical-services-pllc-roseburg-or?utm_source=github&utm_medium=np-jobs-list"
+   "pay": "$120k - $140k/year",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-opportunity-in-the-harrisburg-pa-making-140k-bonus-harrisburg-pa?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Tenens NP - Neonatology Opportunity in Pennsylvania - Hershey, PA",
@@ -11678,6 +12462,39 @@
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-opportunity-in-pennsylvania-scranton-pa?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Family Practice Nurse Practitioner - CRNP",
+   "employer": "Sadler Health Center",
+   "where": "Carlisle and Mechanicsburg, PA",
+   "states": [
+    "PA"
+   ],
+   "specialty": "FNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/sadler-health-center/family-practice-nurse-practitioner-crnp?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner",
+   "employer": "Carease Health - PA",
+   "where": "New Wilmington and New Castle, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": "$12,000–$30,000/yr",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/carease-health-pa/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner - Neonatal Follow Up",
+   "employer": "Children's Hospital of Philadelphia",
+   "where": "Philadelphia, PA",
+   "states": [
+    "PA"
+   ],
+   "specialty": "NNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/childrens-hospital-of-philadelphia/nurse-practitioner-neonatal-follow-up?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner, OB Triage [ FT, 36hrs | Rotating] - Temple Physician Inc",
    "employer": "Temple Health",
    "where": "Philadelphia, PA",
@@ -11688,14 +12505,16 @@
    "url": "https://nursingjobs.now/jobs/temple-health/nurse-practitioner-ob-triage-ft-36hrs-rotating-temple-physician-inc?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner Newborn Services Flex Per Diem",
-   "employer": "Geisinger",
+   "title": "NP Critical Care - Scranton, PA",
+   "employer": "GHR Healthcare",
    "where": "Scranton, PA",
    "states": [
     "PA"
    ],
+   "pay": "$3260-$3870/wk",
+   "specialty": "ACNP",
    "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/geisinger/nurse-practitioner-newborn-services-flex-per-diem?utm_source=github&utm_medium=np-jobs-list"
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-critical-care-scranton-pa?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner - Dual Statewide Traveler MD & PA - HouseCalls",
@@ -11835,46 +12654,27 @@
    "url": "https://nursingjobs.now/jobs/allegheny-health-network/nurse-practitioner-behavioral-health-wexford-pa?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "NP OBGYN General - Womens Health",
-   "employer": "Penn State Health",
-   "where": "Hershey, PA",
+   "title": "Nurse Practitioner Opportunity in Warwick, RI making $140k + Bonus - Warwick, RI",
+   "employer": "Optigy Group",
+   "where": "Warwick, RI",
    "states": [
-    "PA"
+    "RI"
    ],
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/penn-state-health/np-obgyn-general-womens-health?utm_source=github&utm_medium=np-jobs-list"
+   "pay": "$120k - $140k/year",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-opportunity-in-warwick-ri-making-140k-bonus-warwick-ri?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Pediatric Nurse Practitioner - Inpatient",
-   "employer": "Shriners Children's",
-   "where": "Philadelphia, PA",
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Rhode Island",
+   "employer": "Talkiatry",
+   "where": "Cranston, RI",
    "states": [
-    "PA"
+    "RI"
    ],
-   "specialty": "PNP",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/shriners-childrens/pediatric-nurse-practitioner-inpatient?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "CRNP CTICU SCMG - Bonus Eligible #8948",
-   "employer": "St. Clair Hospital",
-   "where": "Pittsburgh, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/st-clair-hospital/crnp-cticu-scmg-bonus-eligible-8948?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Locum Tenens Nurse Practitioner - Neonatal - Hershey, PA",
-   "employer": "Cross Country Healthcare",
-   "where": "Hershey, PA",
-   "states": [
-    "PA"
-   ],
-   "specialty": "NNP",
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-neonatal-hershey-pa?utm_source=github&utm_medium=np-jobs-list"
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-rhode-island?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "NP - Per Diem - Senior Community Care - Multiple counties",
@@ -12073,18 +12873,6 @@
    ],
    "posted_on": "2026-04-14",
    "url": "https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-warwick-ri?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Rhode Island",
-   "employer": "Talkiatry",
-   "where": "Cranston, RI",
-   "states": [
-    "RI"
-   ],
-   "pay": "$180K – $215K",
-   "specialty": "PMHNP",
-   "posted_on": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-rhode-island?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner Opportunity in Greenville, SC making $140k + Bonus - Greenville, SC",
@@ -12420,6 +13208,27 @@
    "url": "https://nursingjobs.now/jobs/south-carolina-state-nursing/nurse-practitioner-ii-orangeburg-part-time?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner - Avera Hospice",
+   "employer": "Avera Health",
+   "where": "Mitchell, SD",
+   "states": [
+    "SD"
+   ],
+   "posted_on": "2026-12-08",
+   "url": "https://nursingjobs.now/jobs/avera-health/nurse-practitioner-avera-hospice?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locums NP - Cardiology Position in South Dakota - Sioux Falls, SD",
+   "employer": "CompHealth",
+   "where": "Sioux Falls, SD",
+   "states": [
+    "SD"
+   ],
+   "pay": "$105-$138/hr",
+   "posted_on": "2026-12-08",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-cardiology-position-in-south-dakota-sioux-falls-sd?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Locum Tenens NP - Cardiology Position in South Dakota - Sioux Falls, SD",
    "employer": "Weatherby Healthcare",
    "where": "Sioux Falls, SD",
@@ -12429,6 +13238,18 @@
    "pay": "$100 - $120/hour",
    "posted_on": "2026-12-07",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiology-position-in-south-dakota-sioux-falls-sd?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - South Dakota",
+   "employer": "Talkiatry",
+   "where": "Sioux Falls, SD",
+   "states": [
+    "SD"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-south-dakota?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner | Neonatal | FT",
@@ -12474,18 +13295,6 @@
    "url": "https://nursingjobs.now/jobs/sanford-health/app-pediatric-nurse-practitioner-pediatric-surgery?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - South Dakota",
-   "employer": "Talkiatry",
-   "where": "Sioux Falls, SD",
-   "states": [
-    "SD"
-   ],
-   "pay": "$180K – $215K",
-   "specialty": "PMHNP",
-   "posted_on": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-south-dakota?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Advanced Practice Provider: Neonatal Nurse Practitioner NICU - PRN - Rapid City, SD",
    "employer": "Monument Health",
    "where": "Rapid City, SD",
@@ -12497,6 +13306,16 @@
    "url": "https://nursingjobs.now/jobs/monument-health/advanced-practice-provider-neonatal-nurse-practitioner-nicu-prn-rapid-city-sd?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "NP Needed - Chamberlain, SD",
+   "employer": "Caliber Healthcare Solutions",
+   "where": "Chamberlain, SD",
+   "states": [
+    "SD"
+   ],
+   "posted_on": "2025-08-12",
+   "url": "https://nursingjobs.now/jobs/caliber-health/np-needed-chamberlain-sd?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Locums NP - Obstetrics - Gynecology Position in Tennessee - Knoxville, TN",
    "employer": "Weatherby Healthcare",
    "where": "Knoxville, TN",
@@ -12505,6 +13324,16 @@
    ],
    "posted_on": "2026-12-02",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-obstetrics-gynecology-position-in-tennessee-knoxville-tn?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "RN-Nurse Practitioner Stroke",
+   "employer": "Baptist Memorial Health Care",
+   "where": "Memphis, TN",
+   "states": [
+    "TN"
+   ],
+   "posted_on": "2026-09-30",
+   "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner-stroke?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Primary Care NP",
@@ -12771,6 +13600,17 @@
    "url": "https://nursingjobs.now/jobs/humana/nurse-practitioner-float?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner, Advances Practice Provider: Bilingual in Spanish Required",
+   "employer": "CVS Health",
+   "where": "Garland, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$87,035.00 - $187,460.00/year",
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advances-practice-provider-bilingual-in-spanish-required?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner (NP) - Lufkin, TX",
    "employer": "Vohra Wound Physicians",
    "where": "Lufkin, TX",
@@ -12793,6 +13633,18 @@
    "url": "https://nursingjobs.now/jobs/university-health-system-san-antonio/nurse-practitioner-cardiovascular-icu?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locums NP - Neonatology Job Opportunity in Texas - Corpus Christi, TX",
+   "employer": "CompHealth",
+   "where": "Corpus Christi, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$80-$105/hr",
+   "specialty": "NNP",
+   "posted_on": "2026-12-01",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-neonatology-job-opportunity-in-texas-corpus-christi-tx?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner, Women's Health",
    "employer": "University Health System - San Antonio",
    "where": "San Antonio, TX",
@@ -12802,6 +13654,28 @@
    "pay": "$48.08-$74.52/hr",
    "posted_on": "2026-11-30",
    "url": "https://nursingjobs.now/jobs/university-health-system-san-antonio/nurse-practitioner-women-s-health?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locums NP - Neonatology Job Opportunity in Texas - Odessa, TX",
+   "employer": "CompHealth",
+   "where": "Odessa, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$80-$105/hr",
+   "specialty": "NNP",
+   "posted_on": "2026-11-09",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-neonatology-job-opportunity-in-texas-odessa-tx?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner",
+   "employer": "Methodist Health System (Dallas)",
+   "where": "Dallas, TX",
+   "states": [
+    "TX"
+   ],
+   "posted_on": "2026-10-14",
+   "url": "https://nursingjobs.now/jobs/methodist-health-system-dallas/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Tenens NP - Occupational Medicine Job in Texas - Fort Worth, TX",
@@ -12835,6 +13709,16 @@
    "pay": "$50-$86.25/hr",
    "posted_on": "2026-09-14",
    "url": "https://nursingjobs.now/jobs/university-health-system-san-antonio/nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Supplemental Nurse Practitioner, Memorial City",
+   "employer": "Memorial Hermann Health System",
+   "where": "Houston, TX",
+   "states": [
+    "TX"
+   ],
+   "posted_on": "2026-08-17",
+   "url": "https://nursingjobs.now/jobs/memorial-hermann/supplemental-nurse-practitioner-memorial-city?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner (NP) - Wichita Falls, TX",
@@ -12877,6 +13761,38 @@
    "url": "https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-schulenburg-tx?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Nurse Practitioner (NP) - INTERNAL",
+   "employer": "Carpenter Health Network",
+   "where": "Conroe, TX",
+   "states": [
+    "TX"
+   ],
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/carpenter-health-network/nurse-practitioner-np-internal?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner Acute Care - Pulmonary (Sugar Land) - Houston, TX",
+   "employer": "Houston Methodist",
+   "where": "Houston, TX",
+   "states": [
+    "TX"
+   ],
+   "specialty": "ACNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/houston-methodist/nurse-practitioner-acute-care-pulmonary-sugar-land-houston-tx?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nurse Practitioner Non-Acute Care - ObGyn (Clear Lake) - Houston, TX",
+   "employer": "Houston Methodist",
+   "where": "Houston, TX",
+   "states": [
+    "TX"
+   ],
+   "specialty": "ACNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/houston-methodist/nurse-practitioner-non-acute-care-obgyn-clear-lake-houston-tx?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner - Aesthetic Medicine",
    "employer": "TinkBird Healthcare Staffing",
    "where": "Whitney, TX",
@@ -12896,28 +13812,6 @@
    "specialty": "ACNP",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/houston-methodist/lead-nurse-practitioner-acute-care-lung-transplant-medical-center-houston-tx?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner Acute Care - CCICU (Willowbrook) - Houston, TX",
-   "employer": "Houston Methodist",
-   "where": "Houston, TX",
-   "states": [
-    "TX"
-   ],
-   "specialty": "ACNP",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/houston-methodist/nurse-practitioner-acute-care-ccicu-willowbrook-houston-tx?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner Acute Care, Nights - Hospitalist (Baytown) - Houston, TX",
-   "employer": "Houston Methodist",
-   "where": "Houston, TX",
-   "states": [
-    "TX"
-   ],
-   "specialty": "ACNP",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/houston-methodist/nurse-practitioner-acute-care-nights-hospitalist-baytown-houston-tx?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Full-time HouseCalls Nurse Practitioner - Bexar and Medina Counties, TX",
@@ -12979,6 +13873,17 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/dhr-health/rn-nurse-practitioner-np-ft-days-urology-mid-levels?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP General - Pasadena, TX",
+   "employer": "GHR Healthcare",
+   "where": "Pasadena, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$3230-$3820/wk",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-general-pasadena-tx?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "NP General - San Antonio, TX",
@@ -13145,39 +14050,6 @@
    "url": "https://nursingjobs.now/jobs/avir-at-childress/nurse-practitioner-skilled-nursing-avir-at-childress?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Nurse Practitioner (Skilled Nursing) Avir at Carthage",
-   "employer": "Avir at Carthage",
-   "where": "Carthage, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$100000-$120000/yr",
-   "posted_on": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/avir-at-carthage/nurse-practitioner-skilled-nursing-avir-at-carthage?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner (Skilled Nursing) Avir at Burkburnett",
-   "employer": "Avir at Burkurnett",
-   "where": "Burkburnett, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$100000-$120000/yr",
-   "posted_on": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/avir-at-burkurnett/nurse-practitioner-skilled-nursing-avir-at-burkburnett?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner (Skilled Nursing) Avir at Borger",
-   "employer": "Avir at Borger",
-   "where": "Borger, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$100,000 - $120,000/year",
-   "posted_on": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/avir-at-borger/nurse-practitioner-skilled-nursing-avir-at-borger?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Psychiatric Mental Health Nurse Practitioner- Outpatient",
    "employer": "LifeStance Health",
    "where": "Draper and Lehi, UT",
@@ -13202,6 +14074,17 @@
    "url": "https://nursingjobs.now/jobs/volunteers-of-america-utah/psychiatric-nurse-practitioner-pmhnp-full-time-part-time?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "NP Primary Care - Salt Lake City, UT",
+   "employer": "GHR Healthcare",
+   "where": "Salt Lake City, UT",
+   "states": [
+    "UT"
+   ],
+   "pay": "$3620-$4280/wk",
+   "posted_on": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-primary-care-salt-lake-city-ut?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Travel NP Primary Care- Salt Lake City, Utah - Salt Lake City, UT",
    "employer": "GHR Healthcare",
    "where": "Salt Lake City, UT",
@@ -13211,6 +14094,18 @@
    "pay": "$3620-$4280/wk",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/ghr-healthcare/travel-np-primary-care-salt-lake-city-utah-salt-lake-city-ut?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "NP Neonatal - Salt Lake City, UT",
+   "employer": "GHR Healthcare",
+   "where": "Salt Lake City, UT",
+   "states": [
+    "UT"
+   ],
+   "pay": "$3960-$4250/wk",
+   "specialty": "NNP",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/ghr-healthcare-llc/np-neonatal-salt-lake-city-ut?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Travel NP Neonatal- Salt Lake City, Utah - Salt Lake City, UT",
@@ -13245,6 +14140,18 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/allevio-care/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Utah",
+   "employer": "Talkiatry",
+   "where": "Salt Lake City, UT",
+   "states": [
+    "UT"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-utah?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner Urology",
@@ -13326,18 +14233,6 @@
    "url": "https://nursingjobs.now/jobs/lifestance-health/psychiatric-mental-health-nurse-practitioner-2-yrs-exp-outpatient?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Utah",
-   "employer": "Talkiatry",
-   "where": "Salt Lake City, UT",
-   "states": [
-    "UT"
-   ],
-   "pay": "$180K – $215K",
-   "specialty": "PMHNP",
-   "posted_on": "2026-10-06",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-utah?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "PART TIME - Psychiatric Mental Health Nurse Practitioner",
    "employer": "First Step House",
    "where": "Salt Lake City, UT",
@@ -13371,6 +14266,17 @@
    "url": "https://nursingjobs.now/jobs/crossover-health/prn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Large Hospital Network Neonatal NP Needed - Salt Lake City, UT",
+   "employer": "Caliber Healthcare Solutions",
+   "where": "Salt Lake City, UT",
+   "states": [
+    "UT"
+   ],
+   "specialty": "NNP",
+   "posted_on": "2025-11-05",
+   "url": "https://nursingjobs.now/jobs/caliber-health/large-hospital-network-neonatal-np-needed-salt-lake-city-ut?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Nurse Practitioner",
    "employer": "WoundTech",
    "where": "Salt Lake City, UT",
@@ -13379,6 +14285,18 @@
    ],
    "posted_on": "2024-08-09",
    "url": "https://nursingjobs.now/jobs/woundtech/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Vermont",
+   "employer": "Talkiatry",
+   "where": "Burlington, VT",
+   "states": [
+    "VT"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-vermont?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Rheumatology Nurse Practitioner - UVMMC",
@@ -13390,6 +14308,17 @@
    "pay": "$67.20 - $93.87/hour",
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/uvm-health/rheumatology-nurse-practitioner-uvmmc?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Nocturnist NPs/PAs Wanted in Vermont's Northeast Kingdom - Perm Positions w/ Relo & Sign-on! - St Johnsbury, VT",
+   "employer": "CompHealth",
+   "where": "St. Johnsbury, VT",
+   "states": [
+    "VT"
+   ],
+   "pay": "$105/hr",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/comphealth/nocturnist-nps-pas-wanted-in-vermont-s-northeast-kingdom-perm-positions-w-relo-sign-on-st?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Telehealth Nurse Practitioner (Substance Use Disorder) - VT",
@@ -13502,18 +14431,6 @@
    "url": "https://nursingjobs.now/jobs/northeastern-vermont-regional-hospital/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Vermont",
-   "employer": "Talkiatry",
-   "where": "Vermont",
-   "states": [
-    "VT"
-   ],
-   "pay": "$180K – $215K",
-   "specialty": "PMHNP",
-   "posted_on": "2026-03-20",
-   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-vermont?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Locums NP - Cardiology Job Opportunity in Virginia - Fredericksburg, VA",
    "employer": "Weatherby Healthcare",
    "where": "Fredericksburg, VA",
@@ -13558,6 +14475,18 @@
    "url": "https://nursingjobs.now/jobs/valor-healthcare/nurse-practitioner-occupational-health?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Virginia",
+   "employer": "Talkiatry",
+   "where": "Chesapeake, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-virginia?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Locum Tenens Nurse Practitioner - Emergency Medicine - Norton, VA",
    "employer": "Cross Country Healthcare",
    "where": "Norton, VA",
@@ -13576,6 +14505,17 @@
    ],
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-cardiology-fredericksburg-va?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "New Nurse Practitioner Opportunity in Richmond, VA $140k + Bonus - Richmond, VA",
+   "employer": "Optigy Group",
+   "where": "Richmond, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$120k - $140k/year",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/optigy-group/new-nurse-practitioner-opportunity-in-richmond-va-140k-bonus-richmond-va?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Part-Time Nurse Practitioner - Petersburg, VA",
@@ -13703,6 +14643,17 @@
    "url": "https://nursingjobs.now/jobs/universal-health-services/fnp-ped-np-flexible-schedule-portsmouth-va?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Locum Tenens General or Trauma Surgery Nurse Practitioner Position in Virginia - Richmond, VA",
+   "employer": "CompHealth",
+   "where": "Richmond, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$90-$119/hr",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-general-or-trauma-surgery-nurse-practitioner-position-in-virginia-richmond-va?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Travel NP General- Fredericksburg, Virginia - Fredericksburg, VA",
    "employer": "GHR Healthcare",
    "where": "Fredericksburg, VA",
@@ -13723,6 +14674,18 @@
    "pay": "$115k - $140,875/year",
    "posted_on": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/centra-health/general-surgery-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens OB-GYN, Family Medicine, or Women's Health Nurse Practitioner Job Opportunity - Seattle, WA",
+   "employer": "CompHealth",
+   "where": "Seattle, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$70-$95/hr",
+   "specialty": "FNP",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-ob-gyn-family-medicine-or-women-s-health-nurse-practitioner-job-opportunity?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locums NP - General Surgery Position in Washington - Bellingham, WA",
@@ -13756,6 +14719,40 @@
    "specialty": "PMHNP",
    "posted_on": "2026-11-30",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-psychiatry-position-in-washington-auburn-wa?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Experienced Podiatry Nurse Practitioner needed off the coast of Seattle, WA - Sign-On Bonus - Coupeville, WA",
+   "employer": "CompHealth",
+   "where": "Coupeville, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$140000-$150000/yr",
+   "posted_on": "2026-11-06",
+   "url": "https://nursingjobs.now/jobs/comphealth/experienced-podiatry-nurse-practitioner-needed-off-the-coast-of-seattle-wa-sign-on-bonus?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Family Nurse Practitioner (Perm FNP) -- Central WA Cascades - Relo & more! - Moses Lake, WA",
+   "employer": "CompHealth",
+   "where": "Moses Lake, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$131000-$152000/yr",
+   "specialty": "FNP",
+   "posted_on": "2026-07-28",
+   "url": "https://nursingjobs.now/jobs/comphealth/family-nurse-practitioner-perm-fnp-central-wa-cascades-relo-more-moses-lake-wa?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "ARNP",
+   "employer": "Sea Mar Community Health Centers",
+   "where": "Marysville, Lynnwood and 5 more, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$79,350–$132,250/yr",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/sea-mar-community-health-centers/arnp?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Psychiatric Nurse Practitioner - Part Time",
@@ -13869,17 +14866,6 @@
    "pay": "$155,800–$167,200/yr",
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/multicare-health-system/nurse-practitioner-arnp-palliative-care?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "ARNP",
-   "employer": "Sea Mar Community Health Centers",
-   "where": "Lynnwood, Marysville and 5 more, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$80,168–$132,250/yr",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/sea-mar-community-health-centers/arnp?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "ARNP - Salary",
@@ -14041,28 +15027,6 @@
    "url": "https://nursingjobs.now/jobs/clarvida/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Travel NP Primary Care- Tacoma, Washington - Tacoma, WA",
-   "employer": "GHR Healthcare",
-   "where": "Tacoma, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$140,000-$160,000/year",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/ghr-healthcare/travel-np-primary-care-tacoma-washington-tacoma-wa?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner: Neurosurgery",
-   "employer": "Olympia Orthopaedic Associates",
-   "where": "Olympia, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$100000-$175000/yr",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/olympia-orthopaedic-associates/nurse-practitioner-neurosurgery?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
    "title": "Nurse Practitioner (NP) - Martinsburg, WV",
    "employer": "Vohra Wound Physicians",
    "where": "Martinsburg, WV",
@@ -14091,6 +15055,17 @@
    ],
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/caremed/part-time-prn-wound-care-nurse-practitioner-logan-wv?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens Nurse Practitioner - Hospital Medicine - Berkeley Springs, WV",
+   "employer": "Cross Country Healthcare",
+   "where": "Berkeley Springs, WV",
+   "states": [
+    "WV"
+   ],
+   "specialty": "ACNP",
+   "posted_on": "2026-12-22",
+   "url": "https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-berkeley-springs-wv?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner, Optum HouseCalls - Statewide Traveler - West Virginia",
@@ -14172,6 +15147,18 @@
    ],
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-position-morgantown-wv?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens NP - Neonatology Job in West Virginia - Morgantown, WV",
+   "employer": "CompHealth",
+   "where": "Morgantown, WV",
+   "states": [
+    "WV"
+   ],
+   "pay": "$80-$105/hr",
+   "specialty": "NNP",
+   "posted_on": "2026-12-08",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-np-neonatology-job-in-west-virginia-morgantown-wv?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner Pre Op 1 South",
@@ -14290,6 +15277,16 @@
    "url": "https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-charleston-wv?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "WV Large Hospital Network Opportunity - Urgent Care NP - Beckley, WV",
+   "employer": "Caliber Healthcare Solutions",
+   "where": "Beckley, WV",
+   "states": [
+    "WV"
+   ],
+   "posted_on": "2025-08-21",
+   "url": "https://nursingjobs.now/jobs/caliber-health/wv-large-hospital-network-opportunity-urgent-care-np-beckley-wv?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "PMHNP - Child/Adolescent experience required",
    "employer": "Summit BHC",
    "where": "Charleston, WV",
@@ -14301,6 +15298,28 @@
    "url": "https://nursingjobs.now/jobs/summit-bhc/pmhnp-child-adolescent-experience-required?utm_source=github&utm_medium=np-jobs-list"
   },
   {
+   "title": "Neonatal NP Opening in Central WI - Perm Position - New Grads Welcome - Relocation & 25K Bonus! - Marshfield, WI",
+   "employer": "CompHealth",
+   "where": "Marshfield, WI",
+   "states": [
+    "WI"
+   ],
+   "specialty": "NNP",
+   "posted_on": "2026-12-03",
+   "url": "https://nursingjobs.now/jobs/comphealth/neonatal-np-opening-in-central-wi-perm-position-new-grads-welcome-relocation-25k-bonus?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum Tenens NP - Urology Job in Wisconsin - Stevens Point, WI",
+   "employer": "CompHealth",
+   "where": "Stevens Point, WI",
+   "states": [
+    "WI"
+   ],
+   "pay": "$75-$100/hr",
+   "posted_on": "2026-12-02",
+   "url": "https://nursingjobs.now/jobs/comphealth/locum-tenens-np-urology-job-in-wisconsin-stevens-point-wi?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
    "title": "Locums NP - Emergency Medicine Opportunity in Wisconsin - Medford, WI",
    "employer": "Weatherby Healthcare",
    "where": "Medford, WI",
@@ -14310,6 +15329,17 @@
    "pay": "$75 - $121/hour",
    "posted_on": "2026-11-09",
    "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-opportunity-in-wisconsin-medford-wi?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locums NP - Neurosurgery Position in Wisconsin - Wausau, WI",
+   "employer": "Weatherby Healthcare",
+   "where": "Wausau, WI",
+   "states": [
+    "WI"
+   ],
+   "pay": "$90 - $119/hour",
+   "posted_on": "2026-10-20",
+   "url": "https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neurosurgery-position-in-wisconsin-wausau-wi?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Tenens NP - Urology Position in Wisconsin - Marshfield, WI",
@@ -14342,6 +15372,18 @@
    ],
    "posted_on": "2025-09-23",
    "url": "https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-platteville-wi?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Remote Psychiatric Nurse Practitioner (PMHNP) - Wisconsin",
+   "employer": "Talkiatry",
+   "where": "Madison, WI",
+   "states": [
+    "WI"
+   ],
+   "pay": "$180K – $215K",
+   "specialty": "PMHNP",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-wisconsin?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locum Advanced Practice - Acute Care Nurse Practitioner (ACNP)",
@@ -14386,6 +15428,17 @@
    "pay": "$65-$70/hr",
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/wood-violet-recovery/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locums NP - Emergency Medicine Job - Rhinelander, WI",
+   "employer": "CompHealth",
+   "where": "Rhinelander, WI",
+   "states": [
+    "WI"
+   ],
+   "pay": "$75-$121/hr",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/comphealth/locums-np-emergency-medicine-job-rhinelander-wi?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Locums NP - Emergency Medicine Job - Rhinelander, WI",
@@ -14439,6 +15492,18 @@
    "pay": "$109,500 - $164,000/year",
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/fcp-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Neonatal Nurse Practitioner - Rockford, IL $145,000 - $165,000",
+   "employer": "Mercyhealth",
+   "where": "Janesville, WI",
+   "states": [
+    "WI"
+   ],
+   "pay": "$145,000 - $165,000/year",
+   "specialty": "NNP",
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/mercyhealth/neonatal-nurse-practitioner-rockford-il-145-000-165-000?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "PRN Neonatal Nurse Practitioner - Janesville, WI",
@@ -14605,48 +15670,14 @@
    "url": "https://nursingjobs.now/jobs/sanford-health/app-nurse-practitioner-endocrinology?utm_source=github&utm_medium=np-jobs-list"
   },
   {
-   "title": "Locum Tenens Nurse Practitioner - Family Medicine - Schofield, WI",
-   "employer": "Cross Country Healthcare",
-   "where": "Schofield, WI",
+   "title": "Experienced Cardiology NP needed for Clinic & Inpatient Rounding Outside National Parks in Wyoming - Powell, WY",
+   "employer": "CompHealth",
+   "where": "Powell, WY",
    "states": [
-    "WI"
+    "WY"
    ],
-   "specialty": "FNP",
-   "posted_on": "2026-11-13",
-   "url": "https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-family-medicine-schofield-wi?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Nurse Practitioner - Full Time - Primary Care/Weight Management- Experienced Preferred",
-   "employer": "Advocate Health",
-   "where": "Hubertus, WI",
-   "states": [
-    "WI"
-   ],
-   "pay": "$51.05-$76.6/hr",
-   "posted_on": "2026-11-06",
-   "url": "https://nursingjobs.now/jobs/advocate-health/nurse-practitioner-full-time-primary-care-weight-management-experienced-preferred?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Adult Nurse Practitioner",
-   "employer": "Carease Health - WI",
-   "where": "Madison, WI",
-   "states": [
-    "WI"
-   ],
-   "pay": "$12000-$14000/yr",
-   "posted_on": "2026-10-30",
-   "url": "https://nursingjobs.now/jobs/carease-health-wi/adult-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
-  },
-  {
-   "title": "Psychiatric Nurse Practitioner",
-   "employer": "Ascension",
-   "where": "Milwaukee, WI",
-   "states": [
-    "WI"
-   ],
-   "specialty": "PMHNP",
-   "posted_on": "2026-10-28",
-   "url": "https://nursingjobs.now/jobs/ascension/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list"
+   "posted_on": "2026-08-18",
+   "url": "https://nursingjobs.now/jobs/comphealth/experienced-cardiology-np-needed-for-clinic-inpatient-rounding-outside-national-parks-in?utm_source=github&utm_medium=np-jobs-list"
   },
   {
    "title": "Nurse Practitioner - WarriorVets Medical Services, PLLC. - Rock Springs, WY",
@@ -14680,6 +15711,26 @@
    "specialty": "PMHNP",
    "posted_on": "2026-03-20",
    "url": "https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-wyoming?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "Locum VA Evals - APP NP - Gillette, WY",
+   "employer": "Caliber Healthcare Solutions",
+   "where": "Gillette, WY",
+   "states": [
+    "WY"
+   ],
+   "posted_on": "2026-02-26",
+   "url": "https://nursingjobs.now/jobs/caliber-health/locum-va-evals-app-np-gillette-wy?utm_source=github&utm_medium=np-jobs-list"
+  },
+  {
+   "title": "WY Licensed VA Evals - APP NP Needed - Rock Springs, WY",
+   "employer": "Caliber Healthcare Solutions",
+   "where": "Rock Springs, WY",
+   "states": [
+    "WY"
+   ],
+   "posted_on": "2026-02-11",
+   "url": "https://nursingjobs.now/jobs/caliber-health/wy-licensed-va-evals-app-np-needed-rock-springs-wy?utm_source=github&utm_medium=np-jobs-list"
   }
  ]
 }
