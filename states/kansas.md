@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Kansas (2027)"
-description: "64 open nurse practitioner jobs in Kansas, at Ascension, GuideStar Eldercare, CVS Health and others, with the pay each posting states. Updated every day."
+description: "64 open nurse practitioner jobs in Kansas, at Ascension, CVS Health, GuideStar Eldercare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Kansas (2027)

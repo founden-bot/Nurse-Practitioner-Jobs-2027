@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Kentucky (2027)"
-description: "96 open nurse practitioner jobs in Kentucky, at Deaconess Health System, UofL Health, Sound Physicians and others, with the pay each posting states. Updated every day."
+description: "96 open nurse practitioner jobs in Kentucky, at CareMed, Deaconess Health System, Fast Pace Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Kentucky (2027)
@@ -15,13 +15,12 @@ By city: [Louisville](../cities/louisville-ky.md) (8), [Bowling Green](../cities
 
 Every open job by city area, with pay and employers: [Cincinnati, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/cincinnati-oh?utm_source=github&utm_medium=np-jobs-list) (40), [Louisville, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/louisville-ky?utm_source=github&utm_medium=np-jobs-list) (32), [Owensboro, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/owensboro-ky?utm_source=github&utm_medium=np-jobs-list) (12), [Bowling Green, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/bowling-green-ky?utm_source=github&utm_medium=np-jobs-list) (9), [Clarksville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/clarksville-tn?utm_source=github&utm_medium=np-jobs-list) (9), [Huntington, WV](https://nursingjobs.now/occupations/nurse-practitioner/in/huntington-wv?utm_source=github&utm_medium=np-jobs-list) (8), [Lexington, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/lexington-ky?utm_source=github&utm_medium=np-jobs-list) (8).
 
-**96 open in Kentucky. Updated Jan 1, 2027.** The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/kentucky?utm_source=github&utm_medium=np-jobs-list).
+**96 open in Kentucky. Updated Jan 1, 2027.** The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/kentucky?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locum Tenens NP - Emergency Medicine Job Opportunity in Kentucky - Bowling Green, KY](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-emergency-medicine-job-opportunity-in-kentucky-bowling-green-ky?utm_source=github&utm_medium=np-jobs-list) | Bowling Green, KY |  | Dec 21 |
 | Weatherby Healthcare | [Locum Tenens NP - Emergency Medicine Position in Kentucky - Bowling Green, KY](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-emergency-medicine-position-in-kentucky-bowling-green-ky?utm_source=github&utm_medium=np-jobs-list) | Bowling Green, KY |  | Dec 21 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - London, KY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-london-ky?utm_source=github&utm_medium=np-jobs-list) | London, KY |  | Nov 10 |
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Radcliff, KY |  | Sep 22 |
 | Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in Kentucky - Owensboro, KY](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-kentucky-owensboro-ky?utm_source=github&utm_medium=np-jobs-list) | Owensboro, KY |  | Jan 29, 2026 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Kentucky](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-kentucky?utm_source=github&utm_medium=np-jobs-list) | Louisville, KY | $180K - $215K | Dec 31 |

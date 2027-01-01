@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Nebraska (2027)"
-description: "29 open nurse practitioner jobs in Nebraska, at Children's Nebraska, Comprehensive Rehab Consultants, Nebraska Methodist Health System and others, with the pay each posting states. Updated every day."
+description: "29 open nurse practitioner jobs in Nebraska, at Children's Nebraska, Comprehensive Rehab Consultants, Bryan Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Nebraska (2027)

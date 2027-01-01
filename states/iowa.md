@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Iowa (2027)"
-description: "56 open nurse practitioner jobs in Iowa, at Trinity Health, ChildServe, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "56 open nurse practitioner jobs in Iowa, at Weatherby Healthcare, ChildServe, Trinity Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Iowa (2027)
@@ -15,12 +15,13 @@ By city: [Des Moines](../cities/des-moines-ia.md) (8), [Iowa City](../cities/iow
 
 Every open job by city area, with pay and employers: [Des Moines, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/des-moines-ia?utm_source=github&utm_medium=np-jobs-list) (19), [Iowa City, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/iowa-city-ia?utm_source=github&utm_medium=np-jobs-list) (16), [Omaha, NE](https://nursingjobs.now/occupations/nurse-practitioner/in/omaha-ne?utm_source=github&utm_medium=np-jobs-list) (14), [Davenport, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/davenport-ia?utm_source=github&utm_medium=np-jobs-list) (11).
 
-**56 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $98.00 and $121.50, with $110.00 in the middle. The 38 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/iowa?utm_source=github&utm_medium=np-jobs-list).
+**56 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $98.00 and $121.50, with $110.00 in the middle. The 39 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/iowa?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locums NP - Emergency Medicine Job in Iowa - Manchester, IA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-job-in-iowa-manchester-ia?utm_source=github&utm_medium=np-jobs-list) | Manchester, IA | $75 - $121/hour | Nov 26 |
 | Weatherby Healthcare | [Locums NP - Emergency Medicine Job in Iowa - Leon, IA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-job-in-iowa-leon-ia?utm_source=github&utm_medium=np-jobs-list) | Leon, IA | $75 - $121/hour | Nov 11 |
+| Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in Iowa - Sioux City, IA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-iowa-sioux-city-ia?utm_source=github&utm_medium=np-jobs-list) | Sioux City, IA |  | Oct 2 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Iowa](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-iowa?utm_source=github&utm_medium=np-jobs-list) | Davenport, IA | $180K - $215K | Dec 31 |
 | Ascension Recovery Services | [Nurse Practitioner](https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Pleasant Hill and Cedar Falls, IA |  | Dec 31 |
 | Vitae Health Systems | [Psychiatric Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/vitae-health-systems/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Cedar Rapids, Oelwein and 2 more, IA |  | Dec 31 |

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Wyoming (2027)"
-description: "9 open nurse practitioner jobs in Wyoming, at Caliber Healthcare Solutions, Warrior Vets Medical Services, CompHealth and others, with the pay each posting states. Updated every day."
+description: "9 open nurse practitioner jobs in Wyoming, at Caliber Healthcare Solutions, Aspen Medical, Cheyenne Regional Medical Center and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Wyoming (2027)

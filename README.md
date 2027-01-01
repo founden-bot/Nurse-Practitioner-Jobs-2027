@@ -2,7 +2,7 @@
 
 Open nurse practitioner jobs at US hospitals, clinics, primary care and mental health practices, by state and by specialty (family, psychiatric, acute care and more), with the pay each posting states.
 
-**4,863 open nurse practitioner jobs in 50 states and Washington, DC. Updated Jan 1, 2027.** This list holds 1,406 of them, 577 with the pay in the posting: open your state for its jobs.
+**4,863 open nurse practitioner jobs in 50 states and Washington, DC. Updated Jan 1, 2027.** This list holds 1,393 of them, 583 with the pay in the posting: open your state for its jobs.
 
 [NursingJobs.Now](https://nursingjobs.now/?utm_source=github&utm_medium=np-jobs-list) reads the employers' own job sites every night, and this list follows once a day. A job leaves it when the employer takes it down.
 
@@ -85,23 +85,25 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 ## By city
 
-[Washington, DC](cities/washington-dc.md) (21), [Albuquerque, NM](cities/albuquerque-nm.md) (16), [Las Vegas, NV](cities/las-vegas-nv.md) (15), [Tucson, AZ](cities/tucson-az.md) (15), [Tulsa, OK](cities/tulsa-ok.md) (15), [Salt Lake City, UT](cities/salt-lake-city-ut.md) (14), [St. Louis, MO](cities/st-louis-mo.md) (14), [Anchorage, AK](cities/anchorage-ak.md) (13), [Chicago, IL](cities/chicago-il.md) (13), [Boston, MA](cities/boston-ma.md) (12), [Brooklyn, NY](cities/brooklyn-ny.md) (12), [Portland, OR](cities/portland-or.md) (12), [Omaha, NE](cities/omaha-ne.md) (11), [Providence, RI](cities/providence-ri.md) (10), [Richmond, VA](cities/richmond-va.md) (10), [Denver, CO](cities/denver-co.md) (9), [Oklahoma City, OK](cities/oklahoma-city-ok.md) (9), [Philadelphia, PA](cities/philadelphia-pa.md) (9), [Bismarck, ND](cities/bismarck-nd.md) (8), [Des Moines, IA](cities/des-moines-ia.md) (8), [Dover, DE](cities/dover-de.md) (8), [Louisville, KY](cities/louisville-ky.md) (8), [Memphis, TN](cities/memphis-tn.md) (8), [New York, NY](cities/new-york-ny.md) (8), [Newark, DE](cities/newark-de.md) (8), [Reno, NV](cities/reno-nv.md) (8), [Sioux Falls, SD](cities/sioux-falls-sd.md) (8), [Atlanta, GA](cities/atlanta-ga.md) (7), [Baltimore, MD](cities/baltimore-md.md) (7), [Billings, MT](cities/billings-mt.md) (7), [Bowling Green, KY](cities/bowling-green-ky.md) (7), [Farmington, CT](cities/farmington-ct.md) (7), [Manchester, NH](cities/manchester-nh.md) (7), [Minneapolis, MN](cities/minneapolis-mn.md) (7), [Montgomery, AL](cities/montgomery-al.md) (7), [Morgantown, WV](cities/morgantown-wv.md) (7), [Phoenix, AZ](cities/phoenix-az.md) (7), [San Antonio, TX](cities/san-antonio-tx.md) (7), [Bangor, ME](cities/bangor-me.md) (6), [Boise, ID](cities/boise-id.md) (6), [Chattanooga, TN](cities/chattanooga-tn.md) (6), [Fort Smith, AR](cities/fort-smith-ar.md) (6), [Houston, TX](cities/houston-tx.md) (6), [Jackson, MS](cities/jackson-ms.md) (6), [Lafayette, LA](cities/lafayette-la.md) (6), [Lincoln, NE](cities/lincoln-ne.md) (6), [Little Rock, AR](cities/little-rock-ar.md) (6), [Miami, FL](cities/miami-fl.md) (6), [Wichita, KS](cities/wichita-ks.md) (6), [Birmingham, AL](cities/birmingham-al.md) (5), [Bozeman, MT](cities/bozeman-mt.md) (5), [Burlington, VT](cities/burlington-vt.md) (5), [Cincinnati, OH](cities/cincinnati-oh.md) (5), [Colorado Springs, CO](cities/colorado-springs-co.md) (5), [Duluth, MN](cities/duluth-mn.md) (5), [Fargo, ND](cities/fargo-nd.md) (5), [Frederick, MD](cities/frederick-md.md) (5), [Fredericksburg, VA](cities/fredericksburg-va.md) (5), [Greensboro, NC](cities/greensboro-nc.md) (5), [Honolulu, HI](cities/honolulu-hi.md) (5)
+[Washington, DC](cities/washington-dc.md) (21), [Albuquerque, NM](cities/albuquerque-nm.md) (16), [Las Vegas, NV](cities/las-vegas-nv.md) (15), [Tucson, AZ](cities/tucson-az.md) (15), [Tulsa, OK](cities/tulsa-ok.md) (15), [Salt Lake City, UT](cities/salt-lake-city-ut.md) (14), [St. Louis, MO](cities/st-louis-mo.md) (14), [Anchorage, AK](cities/anchorage-ak.md) (13), [Boston, MA](cities/boston-ma.md) (12), [Chicago, IL](cities/chicago-il.md) (12), [Portland, OR](cities/portland-or.md) (12), [Brooklyn, NY](cities/brooklyn-ny.md) (11), [Omaha, NE](cities/omaha-ne.md) (11), [Philadelphia, PA](cities/philadelphia-pa.md) (10), [Providence, RI](cities/providence-ri.md) (10), [Richmond, VA](cities/richmond-va.md) (10), [Denver, CO](cities/denver-co.md) (9), [Oklahoma City, OK](cities/oklahoma-city-ok.md) (9), [Bismarck, ND](cities/bismarck-nd.md) (8), [Des Moines, IA](cities/des-moines-ia.md) (8), [Dover, DE](cities/dover-de.md) (8), [Louisville, KY](cities/louisville-ky.md) (8), [Memphis, TN](cities/memphis-tn.md) (8), [New York, NY](cities/new-york-ny.md) (8), [Newark, DE](cities/newark-de.md) (8), [Reno, NV](cities/reno-nv.md) (8), [Sioux Falls, SD](cities/sioux-falls-sd.md) (8), [Atlanta, GA](cities/atlanta-ga.md) (7), [Baltimore, MD](cities/baltimore-md.md) (7), [Billings, MT](cities/billings-mt.md) (7), [Bowling Green, KY](cities/bowling-green-ky.md) (7), [Farmington, CT](cities/farmington-ct.md) (7), [Manchester, NH](cities/manchester-nh.md) (7), [Minneapolis, MN](cities/minneapolis-mn.md) (7), [Montgomery, AL](cities/montgomery-al.md) (7), [Morgantown, WV](cities/morgantown-wv.md) (7), [Phoenix, AZ](cities/phoenix-az.md) (7), [San Antonio, TX](cities/san-antonio-tx.md) (7), [Bangor, ME](cities/bangor-me.md) (6), [Boise, ID](cities/boise-id.md) (6), [Chattanooga, TN](cities/chattanooga-tn.md) (6), [Fort Smith, AR](cities/fort-smith-ar.md) (6), [Houston, TX](cities/houston-tx.md) (6), [Jackson, MS](cities/jackson-ms.md) (6), [Lafayette, LA](cities/lafayette-la.md) (6), [Lincoln, NE](cities/lincoln-ne.md) (6), [Little Rock, AR](cities/little-rock-ar.md) (6), [Miami, FL](cities/miami-fl.md) (6), [Wichita, KS](cities/wichita-ks.md) (6), [Birmingham, AL](cities/birmingham-al.md) (5), [Bozeman, MT](cities/bozeman-mt.md) (5), [Burlington, VT](cities/burlington-vt.md) (5), [Cincinnati, OH](cities/cincinnati-oh.md) (5), [Colorado Springs, CO](cities/colorado-springs-co.md) (5), [Duluth, MN](cities/duluth-mn.md) (5), [Fargo, ND](cities/fargo-nd.md) (5), [Fayetteville, NC](cities/fayetteville-nc.md) (5), [Frederick, MD](cities/frederick-md.md) (5), [Fredericksburg, VA](cities/fredericksburg-va.md) (5), [Greensboro, NC](cities/greensboro-nc.md) (5)
 
-13 more cities have a page: each state's page names its own.
+16 more cities have a page: each state's page names its own.
 
 ## By specialty
 
-[Psychiatric nurse practitioner (PMHNP)](specialties/psychiatric-nurse-practitioner.md) (201), [Family nurse practitioner (FNP)](specialties/family-nurse-practitioner.md) (87), [Acute care nurse practitioner (ACNP)](specialties/acute-care-nurse-practitioner.md) (70), [Neonatal nurse practitioner (NNP)](specialties/neonatal-nurse-practitioner.md) (58), [Pediatric nurse practitioner (PNP)](specialties/pediatric-nurse-practitioner.md) (33)
+[Psychiatric nurse practitioner (PMHNP)](specialties/psychiatric-nurse-practitioner.md) (201), [Family nurse practitioner (FNP)](specialties/family-nurse-practitioner.md) (88), [Acute care nurse practitioner (ACNP)](specialties/acute-care-nurse-practitioner.md) (74), [Neonatal nurse practitioner (NNP)](specialties/neonatal-nurse-practitioner.md) (57), [Pediatric nurse practitioner (PNP)](specialties/pediatric-nurse-practitioner.md) (33)
 
 The counts are of the jobs on this list whose title names the work.
 
 ## By employer
 
-[Weatherby Healthcare](employers/weatherby-healthcare.md) (103), [UnitedHealth Group](employers/unitedhealth-group.md) (64), [CompHealth](employers/comphealth.md) (60), [Cross Country Healthcare](employers/cross-country-healthcare.md) (32), [CVS Health](employers/cvs-health.md) (30), [Talkiatry](employers/talkiatry.md) (30), [Vohra Wound Physicians](employers/vohra-wound-physicians.md) (28), [Optigy Group](employers/optigy-group.md) (20), [CareMed](employers/caremed.md) (19), [Universal Health Services](employers/universal-health-services.md) (19), [Advantmed](employers/advantmed.md) (18), [GHR Healthcare](employers/ghr-healthcare-llc.md) (18), [Marathon Health](employers/marathon-health.md) (17), [GHR Healthcare](employers/ghr-healthcare.md) (16), [MedSource Consultants](employers/medsource-consultants.md) (15), [Caliber Healthcare Solutions](employers/caliber-health.md) (13), [LifeStance Health](employers/lifestance-health.md) (10), [CHE Behavioral](employers/che-behavioral.md) (9), [Warrior Vets Medical Services](employers/warrior-vets-medical-services.md) (9), [Cell Staff](employers/cell-staff.md) (8), [TinkBird Healthcare Staffing](employers/tinkbird-healthcare-staffing.md) (8), [Ardent Health](employers/ardent-health.md) (7), [Compassus](employers/compassus.md) (7), [DaVita](employers/davita.md) (7), [Deaconess Health System](employers/deaconess-health-system.md) (7), [Sanford Health](employers/sanford-health.md) (7), [Trinity Health](employers/trinity-health.md) (7), [Agape Care Group](employers/agape-care-group.md) (6), [Ascension](employers/ascension.md) (6), [Avera Health](employers/avera-health.md) (6), [Baptist Memorial Health Care](employers/baptist-memorial-health-care.md) (6), [Comprehensive Rehab Consultants](employers/comprehensive-rehab-consultants.md) (6), [Fast Pace Health](employers/fast-pace-health.md) (6), [HPA Healthcare](employers/hpa-healthcare.md) (6), [Humana](employers/humana.md) (6), [Sound Physicians](employers/sound-physicians.md) (6), [Supportive Care](employers/supportive-care.md) (6), [American Physiatry](employers/american-physiatry.md) (5), [ARC Health Partners](employers/arc-health-partners.md) (5), [Astrya Global](employers/astrya-global.md) (5), [FMOL Health](employers/fmol-health.md) (5), [HealthCare Support](employers/healthcare-support.md) (5), [Kaiser Permanente](employers/kaiser-permanente.md) (5), [Legacy Health](employers/legacy-health.md) (5), [Mosaic Health](employers/mosaic-health.md) (5), [Premise Health](employers/premise-health.md) (5), [Relief Mental Health](employers/relief-mental-health.md) (5), [Thriveworks](employers/thriveworks.md) (5)
+[Weatherby Healthcare](employers/weatherby-healthcare.md) (113), [UnitedHealth Group](employers/unitedhealth-group.md) (64), [CompHealth](employers/comphealth.md) (63), [Cross Country Healthcare](employers/cross-country-healthcare.md) (32), [Talkiatry](employers/talkiatry.md) (30), [CVS Health](employers/cvs-health.md) (22), [Optigy Group](employers/optigy-group.md) (20), [CareMed](employers/caremed.md) (19), [Universal Health Services](employers/universal-health-services.md) (19), [Advantmed](employers/advantmed.md) (18), [GHR Healthcare](employers/ghr-healthcare-llc.md) (18), [Marathon Health](employers/marathon-health.md) (17), [GHR Healthcare](employers/ghr-healthcare.md) (16), [MedSource Consultants](employers/medsource-consultants.md) (15), [Caliber Healthcare Solutions](employers/caliber-health.md) (13), [Vohra Wound Physicians](employers/vohra-wound-physicians.md) (11), [LifeStance Health](employers/lifestance-health.md) (10), [CHE Behavioral](employers/che-behavioral.md) (9), [Warrior Vets Medical Services](employers/warrior-vets-medical-services.md) (9), [Cell Staff](employers/cell-staff.md) (8), [TinkBird Healthcare Staffing](employers/tinkbird-healthcare-staffing.md) (8), [Ardent Health](employers/ardent-health.md) (7), [Compassus](employers/compassus.md) (7), [DaVita](employers/davita.md) (7), [Deaconess Health System](employers/deaconess-health-system.md) (7), [Sanford Health](employers/sanford-health.md) (7), [Trinity Health](employers/trinity-health.md) (7), [Agape Care Group](employers/agape-care-group.md) (6), [Ascension](employers/ascension.md) (6), [Avera Health](employers/avera-health.md) (6), [Baptist Memorial Health Care](employers/baptist-memorial-health-care.md) (6), [Comprehensive Rehab Consultants](employers/comprehensive-rehab-consultants.md) (6), [Fast Pace Health](employers/fast-pace-health.md) (6), [HPA Healthcare](employers/hpa-healthcare.md) (6), [Humana](employers/humana.md) (6), [Sound Physicians](employers/sound-physicians.md) (6), [Supportive Care](employers/supportive-care.md) (6), [American Physiatry](employers/american-physiatry.md) (5), [ARC Health Partners](employers/arc-health-partners.md) (5), [Astrya Global](employers/astrya-global.md) (5), [FMOL Health](employers/fmol-health.md) (5), [HealthCare Support](employers/healthcare-support.md) (5), [Kaiser Permanente](employers/kaiser-permanente.md) (5), [Legacy Health](employers/legacy-health.md) (5), [Mosaic Health](employers/mosaic-health.md) (5), [Premise Health](employers/premise-health.md) (5), [Relief Mental Health](employers/relief-mental-health.md) (5), [Thriveworks](employers/thriveworks.md) (5)
 
 ## Before you apply
 
 - [What nurse practitioners earn, state by state](https://nursingjobs.now/salaries/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list)
+- [CRNA jobs and locum anesthesia hourly pay ($175/hr median)](https://nursingjobs.now/locum-crna-jobs?utm_source=github&utm_medium=np-jobs-list)
+- [CRNA posted hourly pay by state](https://nursingjobs.now/occupations/crna?utm_source=github&utm_medium=np-jobs-list)
 - [Fellowships for new nurse practitioners](https://nursingjobs.now/nurse-practitioner-and-pa-fellowships?utm_source=github&utm_medium=np-jobs-list)
 - [Travel contract or staff job: what each pays a nurse practitioner](https://nursingjobs.now/travel-or-staff/nurse-practitioners?utm_source=github&utm_medium=np-jobs-list)
 - [Sign-on bonuses compared, with what you pay back if you leave](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=np-jobs-list)
@@ -116,6 +118,7 @@ The counts are of the jobs on this list whose title names the work.
 - [Per Diem and PRN Nurse Jobs by State](https://github.com/founden-bot/Per-Diem-PRN-Nurse-Jobs-2027)
 - [LPN and LVN Jobs by State](https://github.com/founden-bot/LPN-LVN-Jobs-2027)
 - [CNA and Patient Care Technician Jobs by State](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027)
+- [Travel vs. staff hospital wages across all 5 licenses (RN, LPN, NP, CRNA, CNA)](https://github.com/founden-bot/Travel-to-Staff-Nurse-Jobs-2027)
 - [Nurse sign-on bonuses, with the amount and how long you must stay](https://github.com/founden-bot/Nurse-Sign-On-Bonuses-by-State-2027)
 - [New grad nurse jobs and residencies](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
 - [Nurse externships and student nurse jobs](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
@@ -174,17 +177,17 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Headlight Health | [Psychiatric Mental Health Nurse Practitioner - Hybrid SIGN ON BONUS](https://nursingjobs.now/jobs/headlight-health/psychiatric-mental-health-nurse-practitioner-hybrid-sign-on-bonus?utm_source=github&utm_medium=np-jobs-list) | Palm Desert, CA | $145000-203800 per year | Dec 31 |
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Pomona, Rancho Bernardo and 3 more, CA |  | Dec 30 |
 | OneOncology | [Nurse Practitioner - Medical Oncology Associates of San Diego](https://nursingjobs.now/jobs/oneoncology/nurse-practitioner-medical-oncology-associates-of-san-diego?utm_source=github&utm_medium=np-jobs-list) | San Diego, CA | $140,000 - $145,000/year | Jun 26 |
+| Weatherby Healthcare | [Locums NP - General Surgery Job Opportunity in California - Marysville, CA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-general-surgery-job-opportunity-in-california-marysville-ca?utm_source=github&utm_medium=np-jobs-list) | Marysville, CA |  | Dec 30 |
 | CompHealth | [Locums NP - Family Practice Job Opportunity in California - Porterville, CA](https://nursingjobs.now/jobs/comphealth/locums-np-family-practice-job-opportunity-in-california-porterville-ca?utm_source=github&utm_medium=np-jobs-list) | Porterville, CA | $70-$90/hr | Dec 21 |
-| Weatherby Healthcare | [Locum Tenens NP - Family Practice Opportunity in California - Patterson, CA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-family-practice-opportunity-in-california-patterson-ca?utm_source=github&utm_medium=np-jobs-list) | Patterson, CA |  | Dec 15 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Santa Cruz, CA |  | Dec 31 |
+| Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - California](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-california?utm_source=github&utm_medium=np-jobs-list) | Santa Rosa, CA | $180K - $215K | Dec 31 |
 
 ### Colorado
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Weatherby Healthcare | [Locum Tenens NP - Gastroenterology Opportunity in Colorado - Greeley, CO](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-gastroenterology-opportunity-in-colorado-greeley-co?utm_source=github&utm_medium=np-jobs-list) | Greeley, CO |  | Dec 23 |
+| Weatherby Healthcare | [Locum Tenens NP - Cardiology Job Opportunity in Colorado - Glenwood Springs, CO](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiology-job-opportunity-in-colorado-glenwood-springs-co?utm_source=github&utm_medium=np-jobs-list) | Glenwood Springs, CO |  | Dec 18 |
 | CompHealth | [Locums NP - Orthopedic Surgery Position in Colorado - Meeker, CO](https://nursingjobs.now/jobs/comphealth/locums-np-orthopedic-surgery-position-in-colorado-meeker-co?utm_source=github&utm_medium=np-jobs-list) | Meeker, CO | $85-$113/hr | Dec 17 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Aurora, CO |  | Dec 31 |
 | LifeStance Health | [Psychiatric Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Westminster, Littleton and 3 more, CO |  | Dec 30 |
@@ -197,8 +200,8 @@ A few from every state, first the ones whose page takes you straight to the appl
 | CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Waterbury, CT |  | Dec 30 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Hartford, CT](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-hartford-ct?utm_source=github&utm_medium=np-jobs-list) | Hartford, CT |  | Jun 19 |
 | Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Job in Connecticut - Middletown, CT](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-job-in-connecticut-middletown-ct?utm_source=github&utm_medium=np-jobs-list) | Middletown, CT | $80 - $115/hour | Oct 7 |
+| CompHealth | [Family Nurse Practitioner Needed 30 Minutes from Hartford, Connecticut - Willimantic, CT](https://nursingjobs.now/jobs/comphealth/family-nurse-practitioner-needed-30-minutes-from-hartford-connecticut-willimantic-ct?utm_source=github&utm_medium=np-jobs-list) | Willimantic, CT | $116000-$139000/yr | Jun 4 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Connecticut](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-connecticut?utm_source=github&utm_medium=np-jobs-list) | Bridgeport, CT | $180K - $215K | Dec 31 |
-| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Trumbull and North Windham, CT |  | Dec 31 |
 
 ### Delaware
 
@@ -224,10 +227,10 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Nurse Practitioner - NP](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Gainesville, Jacksonville and 13 more, FL | $37.66-$90.13/hr | Dec 31 |
 | Optigy Group | [NEW Nurse Practitioner / Naples, FL / Primary Care - Low Patient Volume / NO CALL - Naples, FL](https://nursingjobs.now/jobs/optigy-group/new-nurse-practitioner-naples-fl-primary-care-low-patient-volume-no-call-naples-fl?utm_source=github&utm_medium=np-jobs-list) | Naples, FL |  | Dec 30 |
 | CompHealth | [SPANISH Gastroenterology NP in Miami, FL - Miami, FL](https://nursingjobs.now/jobs/comphealth/spanish-gastroenterology-np-in-miami-fl-miami-fl?utm_source=github&utm_medium=np-jobs-list) | Miami, FL |  | Dec 9 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | St. Petersburg, Starke and 1 more, FL |  | Dec 31 |
+| CVS Health | [Nurse Practitioner - NP](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Gainesville, Jacksonville and 13 more, FL | $37.66-$90.13/hr | Dec 31 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Brandon, Leesburg and 3 more, FL |  | Dec 31 |
 
 ### Georgia
@@ -265,7 +268,7 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Chicago and Peoria, IL |  | Dec 30 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Chicago, IL](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-chicago-il?utm_source=github&utm_medium=np-jobs-list) | Chicago, IL |  | Oct 6 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Belleville, IL](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-belleville-il?utm_source=github&utm_medium=np-jobs-list) | Belleville, IL |  | Sep 23, 2025 |
 | CompHealth | [Walk In Clinic NP Nurse Practitioner -Central Illinois - Perm/$10,000 bonus - Mattoon, IL](https://nursingjobs.now/jobs/comphealth/walk-in-clinic-np-nurse-practitioner-central-illinois-perm-10-000-bonus-mattoon-il?utm_source=github&utm_medium=np-jobs-list) | Mattoon, IL | $115000-$120000/yr | Jul 15 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | East Moline, IL |  | Dec 31 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Alton and Chicago, IL |  | Dec 31 |
@@ -274,7 +277,7 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Nurse Practitioner - NP](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Valparaiso, West Lafayette and 8 more, IN | $37.66-$90.13/hr | Dec 31 |
+| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Crown Point and Indianapolis, IN |  | Dec 30 |
 | Spero Health | [Addiction Medicine Nurse Practitioner](https://nursingjobs.now/jobs/spero-health/addiction-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Warsaw, Anderson and 5 more, IN |  | Dec 16 |
 | CompHealth | [Locum Tenens Family Practice or Urgent Care Nurse Practitioner Opportunity in Indiana - Bloomington, IN](https://nursingjobs.now/jobs/comphealth/locum-tenens-family-practice-or-urgent-care-nurse-practitioner-opportunity-in-indiana?utm_source=github&utm_medium=np-jobs-list) | Bloomington, IN | $70-$90/hr | Dec 8 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Plainfield, IN |  | Dec 31 |
@@ -304,11 +307,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - London, KY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-london-ky?utm_source=github&utm_medium=np-jobs-list) | London, KY |  | Nov 10 |
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Radcliff, KY |  | Sep 22 |
 | Weatherby Healthcare | [Locum Tenens NP - Emergency Medicine Job Opportunity in Kentucky - Bowling Green, KY](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-emergency-medicine-job-opportunity-in-kentucky-bowling-green-ky?utm_source=github&utm_medium=np-jobs-list) | Bowling Green, KY |  | Dec 21 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Kentucky](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-kentucky?utm_source=github&utm_medium=np-jobs-list) | Louisville, KY | $180K - $215K | Dec 31 |
 | Spero Health | [Addiction Medicine Physician or Nurse Practitioner](https://nursingjobs.now/jobs/spero-health/addiction-medicine-physician-or-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Danville, Bowling Green and 1 more, KY |  | Dec 31 |
+| Med Center Health | [Advanced Practice Registered Nurse](https://nursingjobs.now/jobs/med-center-health/advanced-practice-registered-nurse?utm_source=github&utm_medium=np-jobs-list) | Bowling Green, KY |  | Dec 30 |
 
 ### Louisiana
 
@@ -344,11 +347,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Uxbridge, Medway and 1 more, MA |  | Dec 30 |
 | Hebrew SeniorLife | [Nurse Practitioner- FT](https://nursingjobs.now/jobs/hebrew-seniorlife/nurse-practitioner-ft?utm_source=github&utm_medium=np-jobs-list) | Dedham, MA | $114,658.36 - $171,987.53/year | Dec 17 |
 | CompHealth | [Locums NP - Emergency Medicine Job in Massachusetts - Boston, MA](https://nursingjobs.now/jobs/comphealth/locums-np-emergency-medicine-job-in-massachusetts-boston-ma?utm_source=github&utm_medium=np-jobs-list) | Boston, MA | $75-$121/hr | Dec 1 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Worcester, East Longmeadow and 1 more, MA |  | Dec 31 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Massachusettes](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-massachusettes?utm_source=github&utm_medium=np-jobs-list) | Cambridge, MA | $180K - $215K | Dec 31 |
+| UnitedHealth Group | [Advanced Practice Clinician (NP-MNA/PA) - Evening Virtual Video - Part-time / Atrius Health](https://nursingjobs.now/jobs/unitedhealth-group/advanced-practice-clinician-np-mna-pa-evening-virtual-video-part-time-atrius-health?utm_source=github&utm_medium=np-jobs-list) | Auburndale, MA | $54.00 - $83.00 per hour | Dec 31 |
 
 ### Michigan
 
@@ -364,11 +367,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Sleepy Eye, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-sleepy-eye-mn?utm_source=github&utm_medium=np-jobs-list) | Sleepy Eye, MN |  | Sep 25 |
 | Weatherby Healthcare | [Locum Tenens NP - Neurosurgery Job in Minnesota - Duluth, MN](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neurosurgery-job-in-minnesota-duluth-mn?utm_source=github&utm_medium=np-jobs-list) | Duluth, MN | $90 - $119/hour | Oct 7 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Duluth, MN |  | Dec 31 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Minnesota](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-minnesota?utm_source=github&utm_medium=np-jobs-list) | Rochester, MN | $180K - $215K | Dec 31 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | St. Paul, MN |  | Dec 31 |
+| Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Jackson, Rochester and 2 more, MN |  | Dec 30 |
 
 ### Mississippi
 
@@ -385,17 +388,17 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [Advanced Nurse practitioner - Genetic Testing - Mercy St. Louis Pratt Cancer Center](https://nursingjobs.now/jobs/mercy/advanced-nurse-practitioner-genetic-testing-mercy-st-louis-pratt-cancer-center?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO |  | Dec 10 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Columbia, MO](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-columbia-mo?utm_source=github&utm_medium=np-jobs-list) | Columbia, MO |  | Nov 9 |
 | Optigy Group | [Nurse Practitioner Opportunity in St. Louis, MO making over $140k - Saint Louis, MO](https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-opportunity-in-st-louis-mo-making-over-140k-saint-louis-mo?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO |  | Dec 30 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Blue Springs, Independence and 1 more, MO |  | Dec 31 |
 | CVS Health | [In-Home Nurse Practitioner Full Time - Jefferson City](https://nursingjobs.now/jobs/cvs-health/in-home-nurse-practitioner-full-time-jefferson-city?utm_source=github&utm_medium=np-jobs-list) | Missouri | $78,331.00 - $168,714.00/year | Dec 31 |
+| DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Kansas City and St. Louis, MO |  | Dec 31 |
 
 ### Montana
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CompHealth | [Locums NP - Critical Care/Intensive Care Position - Billings, MT](https://nursingjobs.now/jobs/comphealth/locums-np-critical-care-intensive-care-position-billings-mt?utm_source=github&utm_medium=np-jobs-list) | Billings, MT | $80-$115/hr | Dec 17 |
 | Weatherby Healthcare | [Locums NP - Cardiovascular - Cardiothoracic Surgery Job in Montana - Great Falls, MT](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiovascular-cardiothoracic-surgery-job-in-montana-great-falls-mt?utm_source=github&utm_medium=np-jobs-list) | Great Falls, MT |  | Dec 17 |
-| CompHealth | [Locums NP - Critical Care/Intensive Care Job Opportunity in Montana - Billings, MT](https://nursingjobs.now/jobs/comphealth/locums-np-critical-care-intensive-care-job-opportunity-in-montana-billings-mt?utm_source=github&utm_medium=np-jobs-list) | Billings, MT | $80-$115/hr | Dec 16 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Montana](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-montana?utm_source=github&utm_medium=np-jobs-list) | Billings, MT | $180K - $215K | Dec 31 |
 | Recovery Centers of Montana | [APRN (Nurse Practitioner)](https://nursingjobs.now/jobs/recovery-centers-of-montana/aprn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Kalispell, MT |  | Dec 29 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Montana |  | Dec 28 |
@@ -435,30 +438,30 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Palliative Nurse Practitioner (NP) Part-Time](https://nursingjobs.now/jobs/unitedhealth-group/palliative-nurse-practitioner-np-part-time?utm_source=github&utm_medium=np-jobs-list) | Hackensack, NJ |  | Dec 31 |
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Denville Township and Brick Township, NJ |  | Dec 30 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Princeton, NJ](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-princeton-nj?utm_source=github&utm_medium=np-jobs-list) | Princeton, NJ |  | Dec 10 |
 | Optigy Group | [Nurse Practitioner Opportunity in Newark, NJ making $140k + Bonus - Newark, NJ](https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-opportunity-in-newark-nj-making-140k-bonus-newark-nj?utm_source=github&utm_medium=np-jobs-list) | Newark, NJ | $120k - $140k/year | Dec 20 |
 | CompHealth | [Bilingual Cardiology NP Needed In Northern New Jersey! 30 minutes from NYC! Perm Position! - Teaneck, NJ](https://nursingjobs.now/jobs/comphealth/bilingual-cardiology-np-needed-in-northern-new-jersey-30-minutes-from-nyc-perm-position?utm_source=github&utm_medium=np-jobs-list) | Teaneck Township, NJ | $120000-$140000/yr | Jul 28 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Plainsboro Township and North Cape May, NJ |  | Dec 31 |
+| Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - New Hampshire](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-hampshire?utm_source=github&utm_medium=np-jobs-list) | Manchester Township, NJ | $180K - $215K | Dec 31 |
 
 ### New Mexico
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $78,331-$224,952/yr | Dec 29 |
-| Prairie Band, LLC & Subsidiaries | [Family Nurse Practitioner](https://nursingjobs.now/jobs/prairie-band-llc-and-subsidiaries/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Taos, NM |  | Dec 9 |
 | MedSource Consultants | [Gastroenterology Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/gastroenterology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Los Alamos, NM |  | Dec 29 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Job Opportunity in New Mexico - Albuquerque, NM](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-opportunity-in-new-mexico?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $105 - $120/hour | Nov 25 |
 | CompHealth | [Pediatric NP - Clinic & Hospital/Rural SW New Mexico - Perm w/Perks - Deming, NM](https://nursingjobs.now/jobs/comphealth/pediatric-np-clinic-hospital-rural-sw-new-mexico-perm-w-perks-deming-nm?utm_source=github&utm_medium=np-jobs-list) | Deming, NM |  | Jul 10 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Rio Rancho, Albuquerque and 1 more, NM |  | Dec 31 |
 
 ### New York
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Far Rockway and Brooklyn, NY |  | Dec 30 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Syracuse, NY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-syracuse-ny?utm_source=github&utm_medium=np-jobs-list) | Syracuse, NY |  | Feb 23, 2026 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Job Opportunity in New York - New York, NY](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-opportunity-in-new-york-new?utm_source=github&utm_medium=np-jobs-list) | New York, NY | $105 - $138/hour | Nov 18 |
 | CompHealth | [Temp to Perm IM, FP, or Adult Medicine Nurse Practitioner Needed in New York - Brooklyn, NY](https://nursingjobs.now/jobs/comphealth/temp-to-perm-im-fp-or-adult-medicine-nurse-practitioner-needed-in-new-york-brooklyn-ny?utm_source=github&utm_medium=np-jobs-list) | Brooklyn, NY | $70-$95/hr | Sep 14 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Ithaca, NY |  | Dec 31 |
+| Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - New York](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-york?utm_source=github&utm_medium=np-jobs-list) | Buffalo, NY | $180K - $215K | Dec 31 |
 
 ### North Carolina
 
@@ -485,9 +488,9 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Cincinnati, Dayton and 2 more, OH |  | Dec 30 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Columbus, OH](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-columbus-oh?utm_source=github&utm_medium=np-jobs-list) | Columbus, OH |  | Dec 14 |
 | Optigy Group | [Nurse Practitioner / Cleveland/ 100% Outpatient / Low patient volume - Cleveland, OH](https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-cleveland-100-outpatient-low-patient-volume-cleveland-oh?utm_source=github&utm_medium=np-jobs-list) | Cleveland, OH |  | Dec 23 |
-| Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Job in Ohio - Elyria, OH](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-in-ohio-elyria-oh?utm_source=github&utm_medium=np-jobs-list) | Elyria, OH |  | Dec 23 |
+| Weatherby Healthcare | [Locums NP - Family Practice Job Opportunity in Ohio - Mentor, OH](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-family-practice-job-opportunity-in-ohio-mentor-oh?utm_source=github&utm_medium=np-jobs-list) | Mentor, OH |  | Dec 17 |
+| CompHealth | [Locums NP - Critical Care/Intensive Care Job in Ohio - Toledo, OH](https://nursingjobs.now/jobs/comphealth/locums-np-critical-care-intensive-care-job-in-ohio-toledo-oh?utm_source=github&utm_medium=np-jobs-list) | Toledo, OH | $80-$115/hr | Oct 7 |
 | PrimeCare Medical | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/primecare-medical/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Delaware, OH |  | Dec 31 |
 
 ### Oklahoma
@@ -504,19 +507,19 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Prairie Band, LLC & Subsidiaries | [Nurse Practitioner NP](https://nursingjobs.now/jobs/prairie-band-llc-and-subsidiaries/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Warm Springs, OR |  | Dec 3 |
 | Weatherby Healthcare | [Locums NP - Emergency Medicine Opportunity in Oregon - La Grande, OR](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-opportunity-in-oregon-la-grande-or?utm_source=github&utm_medium=np-jobs-list) | La Grande, OR |  | Dec 21 |
 | CompHealth | [Locums NP - Urology Opportunity in Oregon - The Dalles, OR](https://nursingjobs.now/jobs/comphealth/locums-np-urology-opportunity-in-oregon-the-dalles-or?utm_source=github&utm_medium=np-jobs-list) | The Dalles, OR | $75-$100/hr | Dec 7 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Eugene, OR |  | Dec 31 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Oregon](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-oregon?utm_source=github&utm_medium=np-jobs-list) | Eugene, OR | $180K - $215K | Dec 31 |
+| Compassus | [Palliative Care Nurse Practitioner](https://nursingjobs.now/jobs/compassus/palliative-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Portland, OR |  | Dec 31 |
 
 ### Pennsylvania
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Nurse Practitioner - NP](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Mount Lebanon Township, McKees Rocks and 1 more, PA | $37.66-$90.13/hr | Dec 31 |
+| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Philadelphia, Harrisburg and 1 more, PA | $78,331-$224,952/yr | Dec 29 |
 | Optigy Group | [Nurse Practitioner Opportunity in the Harrisburg, PA making $140k + Bonus - Harrisburg, PA](https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-opportunity-in-the-harrisburg-pa-making-140k-bonus-harrisburg-pa?utm_source=github&utm_medium=np-jobs-list) | Harrisburg, PA | $120k - $140k/year | Dec 20 |
-| Weatherby Healthcare | [Locum Tenens NP - Neonatology Opportunity in Pennsylvania - Hershey, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-opportunity-in-pennsylvania-hershey-pa?utm_source=github&utm_medium=np-jobs-list) | Hershey, PA |  | Dec 17 |
+| Weatherby Healthcare | [Locums NP - Pediatric Hospitalist Job Opportunity in Pennsylvania - Philadelphia, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-pediatric-hospitalist-job-opportunity-in-pennsylvania-philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) | Philadelphia, PA | $70 - $90/hour | Dec 2 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Johnstown, Lewisburg and 1 more, PA |  | Dec 31 |
 | PrimeCare Medical | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/primecare-medical/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | West Chester, PA |  | Dec 31 |
 
@@ -535,10 +538,10 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | West Columbia and Charleston, SC | $78,331-$224,952/yr | Dec 29 |
-| Novant Health | [Gastroenterology Nurse Practitioner](https://nursingjobs.now/jobs/novant-health/gastroenterology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Hardeeville, SC |  | Oct 5 |
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | North Augusta, SC |  | Sep 22 |
 | Optigy Group | [Nurse Practitioner Opportunity in Greenville, SC making $140k + Bonus - Greenville, SC](https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-opportunity-in-greenville-sc-making-140k-bonus-greenville-sc?utm_source=github&utm_medium=np-jobs-list) | Greenville, SC | $120k - $140k/year | Dec 23 |
 | Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in South Carolina - Beaufort, SC](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-south-carolina-beaufort-sc?utm_source=github&utm_medium=np-jobs-list) | Beaufort, SC | $75 - $100/hour | Nov 11 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Cheraw, SC |  | Dec 31 |
 
 ### South Dakota
 
@@ -555,20 +558,20 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Baptist Memorial Health Care | [RN-Nurse Practitioner Stroke](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner-stroke?utm_source=github&utm_medium=np-jobs-list) | Memphis, TN |  | Sep 30 |
+| Complete Health Partners | [Nurse Practitioner (M-F only)](https://nursingjobs.now/jobs/complete-health-partners/nurse-practitioner-m-f-only?utm_source=github&utm_medium=np-jobs-list) | Nashville, TN |  | Sep 14 |
 | Weatherby Healthcare | [Locums NP - Obstetrics - Gynecology Position in Tennessee - Knoxville, TN](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-obstetrics-gynecology-position-in-tennessee-knoxville-tn?utm_source=github&utm_medium=np-jobs-list) | Knoxville, TN |  | Dec 2 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Greeneville, Elizabethton and 1 more, TN |  | Dec 31 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Memphis and Knoxville, TN |  | Dec 31 |
-| UnitedHealth Group | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Kingsport, TN | $41.16-$69/hr | Dec 30 |
 
 ### Texas
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Fort Sam Houston, Houston and 1 more, TX | $78,331-$224,952/yr | Dec 29 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Lufkin, TX](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-lufkin-tx?utm_source=github&utm_medium=np-jobs-list) | Lufkin, TX |  | Dec 14 |
 | University Health System - San Antonio | [Nurse Practitioner - Cardiovascular ICU](https://nursingjobs.now/jobs/university-health-system-san-antonio/nurse-practitioner-cardiovascular-icu?utm_source=github&utm_medium=np-jobs-list) | San Antonio, TX | $52.88-$79.33/hr | Dec 2 |
 | Methodist Health System (Dallas) | [Nurse Practitioner](https://nursingjobs.now/jobs/methodist-health-system-dallas/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Dallas, TX |  | Oct 14 |
 | Memorial Hermann Health System | [Supplemental Nurse Practitioner, Memorial City](https://nursingjobs.now/jobs/memorial-hermann/supplemental-nurse-practitioner-memorial-city?utm_source=github&utm_medium=np-jobs-list) | Houston, TX |  | Aug 17 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Midland, TX](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-midland-tx?utm_source=github&utm_medium=np-jobs-list) | Midland, TX |  | Mar 17 |
 
 ### Utah
 
@@ -594,9 +597,9 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Charlottesville, Richmond and 2 more, VA |  | Dec 30 |
+| CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Richmond and Norfolk, VA | $78,331-$224,952/yr | Dec 29 |
 | Valor Healthcare | [Nurse Practitioner - Occupational Health](https://nursingjobs.now/jobs/valor-healthcare/nurse-practitioner-occupational-health?utm_source=github&utm_medium=np-jobs-list) | Blackstone, VA |  | Jun 16 |
-| Weatherby Healthcare | [Locums NP - Cardiology Job Opportunity in Virginia - Fredericksburg, VA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiology-job-opportunity-in-virginia-fredericksburg-va?utm_source=github&utm_medium=np-jobs-list) | Fredericksburg, VA |  | Dec 18 |
+| Weatherby Healthcare | [Locum Tenens NP - Family Practice Job in Virginia - Fredericksburg, VA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-family-practice-job-in-virginia-fredericksburg-va?utm_source=github&utm_medium=np-jobs-list) | Fredericksburg, VA | $70 - $90/hour | Dec 2 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Alexandria, Newport News and 4 more, VA |  | Dec 31 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Virginia](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-virginia?utm_source=github&utm_medium=np-jobs-list) | Chesapeake, VA | $180K - $215K | Dec 31 |
 
@@ -605,8 +608,8 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Port Angeles, Kennewick and 1 more, WA |  | Sep 22 |
-| CompHealth | [Locum Tenens OB-GYN, Family Medicine, or Women's Health Nurse Practitioner Job Opportunity - Seattle, WA](https://nursingjobs.now/jobs/comphealth/locum-tenens-ob-gyn-family-medicine-or-women-s-health-nurse-practitioner-job-opportunity?utm_source=github&utm_medium=np-jobs-list) | Seattle, WA | $70-$95/hr | Dec 17 |
-| Weatherby Healthcare | [Locums NP - General Surgery Position in Washington - Bellingham, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-general-surgery-position-in-washington-bellingham-wa?utm_source=github&utm_medium=np-jobs-list) | Bellingham, WA |  | Dec 10 |
+| Weatherby Healthcare | [Locum Tenens NP - Urgent Care Opportunity in Washington - Grand Coulee, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-urgent-care-opportunity-in-washington-grand-coulee-wa?utm_source=github&utm_medium=np-jobs-list) | Grand Coulee, WA |  | Dec 29 |
+| CompHealth | [Experienced Podiatry Nurse Practitioner needed off the coast of Seattle, WA - Sign-On Bonus - Coupeville, WA](https://nursingjobs.now/jobs/comphealth/experienced-podiatry-nurse-practitioner-needed-off-the-coast-of-seattle-wa-sign-on-bonus?utm_source=github&utm_medium=np-jobs-list) | Coupeville, WA | $140000-$150000/yr | Nov 6 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Moses Lake and Kent, WA |  | Dec 31 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Seattle, WA |  | Dec 31 |
 
@@ -614,21 +617,21 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Martinsburg, WV](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-martinsburg-wv?utm_source=github&utm_medium=np-jobs-list) | Martinsburg, WV |  | Mar 30 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Beckley and Martinsburg, WV |  | Dec 31 |
 | Ascension Recovery Services | [Nurse Practitioner](https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Morgantown, WV |  | Dec 31 |
 | UnitedHealth Group | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) | Princeton, WV | $41.16-$69/hr | Dec 30 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | West Virginia |  | Dec 28 |
+| CareMed | [Part Time / PRN Wound Care Nurse Practitioner - Logan, WV](https://nursingjobs.now/jobs/caremed/part-time-prn-wound-care-nurse-practitioner-logan-wv?utm_source=github&utm_medium=np-jobs-list) | Logan, WV |  | Dec 24 |
 
 ### Wisconsin
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Spero Health | [Addiction Medicine Nurse Practitioner](https://nursingjobs.now/jobs/spero-health/addiction-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Janesville, WI |  | Dec 16 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Platteville,WI](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-platteville-wi?utm_source=github&utm_medium=np-jobs-list) | Platteville, WI |  | Sep 23, 2025 |
 | CompHealth | [Neonatal NP Opening in Central WI - Perm Position - New Grads Welcome - Relocation & 25K Bonus! - Marshfield, WI](https://nursingjobs.now/jobs/comphealth/neonatal-np-opening-in-central-wi-perm-position-new-grads-welcome-relocation-25k-bonus?utm_source=github&utm_medium=np-jobs-list) | Marshfield, WI |  | Dec 3 |
 | Weatherby Healthcare | [Locums NP - Emergency Medicine Opportunity in Wisconsin - Medford, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-opportunity-in-wisconsin-medford-wi?utm_source=github&utm_medium=np-jobs-list) | Medford, WI | $75 - $121/hour | Nov 9 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Wisconsin](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-wisconsin?utm_source=github&utm_medium=np-jobs-list) | Madison, WI | $180K - $215K | Dec 31 |
+| Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Minocqua, WI | $75-$100/hr | Dec 31 |
 
 ### Wyoming
 

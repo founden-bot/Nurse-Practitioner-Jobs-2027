@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Pennsylvania (2027)"
-description: "259 open nurse practitioner jobs in Pennsylvania, at Temple Health, Vitae Health Systems, Allegheny Health Network and others, with the pay each posting states. Updated every day."
+description: "259 open nurse practitioner jobs in Pennsylvania, at Allegheny Health Network, CVS Health, Jefferson Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Pennsylvania (2027)
@@ -11,7 +11,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New nurse practitioner jobs in Pennsylvania by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=PA&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Philadelphia](../cities/philadelphia-pa.md) (9)
+By city: [Philadelphia](../cities/philadelphia-pa.md) (10)
 
 Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) (112), [Harrisburg, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/harrisburg-pa?utm_source=github&utm_medium=np-jobs-list) (65), [Pittsburgh, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/pittsburgh-pa?utm_source=github&utm_medium=np-jobs-list) (37), [Scranton, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/scranton-pa?utm_source=github&utm_medium=np-jobs-list) (22), [Allentown, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/allentown-pa?utm_source=github&utm_medium=np-jobs-list) (17), [Lancaster, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/lancaster-pa?utm_source=github&utm_medium=np-jobs-list) (8).
 
@@ -19,12 +19,10 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Nurse Practitioner - NP](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Mount Lebanon Township, McKees Rocks and 1 more, PA | $37.66-$90.13/hr | Dec 31 |
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Pittsburgh, PA |  | Dec 30 |
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Philadelphia, Harrisburg and 1 more, PA | $78,331-$224,952/yr | Dec 29 |
 | Optigy Group | [Nurse Practitioner Opportunity in the Harrisburg, PA making $140k + Bonus - Harrisburg, PA](https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-opportunity-in-the-harrisburg-pa-making-140k-bonus-harrisburg-pa?utm_source=github&utm_medium=np-jobs-list) | Harrisburg, PA | $120k - $140k/year | Dec 20 |
-| Weatherby Healthcare | [Locum Tenens NP - Neonatology Opportunity in Pennsylvania - Hershey, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-opportunity-in-pennsylvania-hershey-pa?utm_source=github&utm_medium=np-jobs-list) | Hershey, PA |  | Dec 17 |
 | Weatherby Healthcare | [Locums NP - Pediatric Hospitalist Job Opportunity in Pennsylvania - Philadelphia, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-pediatric-hospitalist-job-opportunity-in-pennsylvania-philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) | Philadelphia, PA | $70 - $90/hour | Dec 2 |
+| Weatherby Healthcare | [Locums NP - Cardiovascular - Cardiothoracic Surgery Opportunity in Pennsylvania - Philadelphia, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiovascular-cardiothoracic-surgery-opportunity-in-pennsylvania-philadelphia?utm_source=github&utm_medium=np-jobs-list) | Philadelphia, PA | $105 - $138/hour | Oct 30 |
 | Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Opportunity in Pennsylvania - Scranton, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-opportunity-in-pennsylvania-scranton-pa?utm_source=github&utm_medium=np-jobs-list) | Scranton, PA | $80 - $115/hour | Oct 14 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Johnstown, Lewisburg and 1 more, PA |  | Dec 31 |
 | PrimeCare Medical | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/primecare-medical/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | West Chester, PA |  | Dec 31 |
@@ -32,6 +30,7 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Bloomsburg, Philipsburg and 2 more, PA | $75-$100/hr | Dec 31 |
 | Carease Health - PA | [Nurse Practitioner](https://nursingjobs.now/jobs/carease-health-pa/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | New Wilmington and New Castle, PA | $12,000-$30,000/yr | Dec 31 |
 | Children's Hospital of Philadelphia | [Nurse Practitioner - Neonatal Follow Up](https://nursingjobs.now/jobs/childrens-hospital-of-philadelphia/nurse-practitioner-neonatal-follow-up?utm_source=github&utm_medium=np-jobs-list) | Philadelphia, PA |  | Dec 31 |
+| CVS Health | [Nurse Practitioner - NP](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Mount Lebanon Township, McKees Rocks and 1 more, PA | $37.66-$90.13/hr | Dec 31 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Chesterbrook, PA |  | Dec 31 |
 | The MedServ Group | [Dermatology Nurse Practitioner](https://nursingjobs.now/jobs/the-medserv-group/dermatology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Philadelphia and Mechanicsburg, PA |  | Dec 31 |
 | Vitae Health Systems | [Nurse Practitioner (Skilled-Nursing/Weekends)](https://nursingjobs.now/jobs/vitae-health-systems/nurse-practitioner-skilled-nursing-weekends?utm_source=github&utm_medium=np-jobs-list) | New Castle, New Wilmington and 2 more, PA | $35,000 - $55,000/year | Dec 31 |
@@ -39,6 +38,7 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | Astrya Global | [Locum Advanced Practice - Surgical Nurse Practitioner (SNP)](https://nursingjobs.now/jobs/astrya-global/locum-advanced-practice-surgical-nurse-practitioner-snp?utm_source=github&utm_medium=np-jobs-list) | Lebanon, PA |  | Dec 30 |
 | TinkBird Healthcare Staffing | [Nurse Practitioner - Family Practice](https://nursingjobs.now/jobs/tinkbird-healthcare-staffing/nurse-practitioner-family-practice?utm_source=github&utm_medium=np-jobs-list) | Reading, PA |  | Dec 30 |
 | Temple Health | [Nurse Practitioner, OB Triage ( FT, 36hrs / Rotating) - Temple Physician Inc](https://nursingjobs.now/jobs/temple-health/nurse-practitioner-ob-triage-ft-36hrs-rotating-temple-physician-inc?utm_source=github&utm_medium=np-jobs-list) | Philadelphia, PA |  | Dec 30 |
+| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Pittsburgh, PA |  | Dec 30 |
 | GHR Healthcare | [NP Critical Care - Scranton, PA](https://nursingjobs.now/jobs/ghr-healthcare-llc/np-critical-care-scranton-pa?utm_source=github&utm_medium=np-jobs-list) | Scranton, PA | $3260-$3870/wk | Dec 30 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | East Swiftwater, PA |  | Dec 30 |
 | Thriveworks | [Part Time Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Bensalem Township, Bethlehem and 4 more, PA | $65,000-$106,000/yr | Dec 30 |

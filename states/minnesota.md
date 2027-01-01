@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Minnesota (2027)"
-description: "65 open nurse practitioner jobs in Minnesota, at Fairview Health Services, HealthPartners, Vohra Wound Physicians and others, with the pay each posting states. Updated every day."
+description: "65 open nurse practitioner jobs in Minnesota, at Allina Health, Children's Minnesota, Fairview Health Services and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Minnesota (2027)
@@ -20,8 +20,6 @@ Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locum Tenens NP - Neurosurgery Job in Minnesota - Duluth, MN](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neurosurgery-job-in-minnesota-duluth-mn?utm_source=github&utm_medium=np-jobs-list) | Duluth, MN | $90 - $119/hour | Oct 7 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Sleepy Eye, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-sleepy-eye-mn?utm_source=github&utm_medium=np-jobs-list) | Sleepy Eye, MN |  | Sep 25 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Worthington, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-worthington-mn?utm_source=github&utm_medium=np-jobs-list) | Worthington, MN |  | Aug 10 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Duluth, MN |  | Dec 31 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Minnesota](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-minnesota?utm_source=github&utm_medium=np-jobs-list) | Rochester, MN | $180K - $215K | Dec 31 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | St. Paul, MN |  | Dec 31 |
@@ -55,8 +53,10 @@ Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](
 | MedElite Group | [Travel Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/medelite-group/travel-psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | St. Cloud, MN |  | Oct 8 |
 | CentraCare | [Nurse Practitioner – Pediatrics – St. Cloud, MN](https://nursingjobs.now/jobs/centracare/nurse-practitioner-pediatrics-st-cloud-mn?utm_source=github&utm_medium=np-jobs-list) | St. Cloud, MN | $104720.51-$141419.82/yr | Oct 7 |
 | ARC Health Partners | [High Earning Potential / PMHNP / Remote and/or Onsite Opportunities – Minnesota](https://nursingjobs.now/jobs/arc-health-partners/high-earning-potential-pmhnp-remote-and-or-onsite-opportunities-minnesota?utm_source=github&utm_medium=np-jobs-list) | Minnesota |  | Sep 30 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Sleepy Eye, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-sleepy-eye-mn?utm_source=github&utm_medium=np-jobs-list) | Sleepy Eye, MN |  | Sep 25 |
 | Sanford Health | [APP - Nurse Practitioner / Dermatology / Thief River Falls](https://nursingjobs.now/jobs/sanford-health/app-nurse-practitioner-dermatology-thief-river-falls?utm_source=github&utm_medium=np-jobs-list) | Thief River Falls, MN |  | Sep 15 |
 | DaVita | [Nurse Practitioner- Minneapolis/St Paul, MN- Hybrid Remote](https://nursingjobs.now/jobs/davita/nurse-practitioner-minneapolis-st-paul-mn-hybrid-remote?utm_source=github&utm_medium=np-jobs-list) | Minneapolis, MN | $118000-$160000/yr | Sep 14 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Worthington, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-worthington-mn?utm_source=github&utm_medium=np-jobs-list) | Worthington, MN |  | Aug 10 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Jackson, MN](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-jackson-mn?utm_source=github&utm_medium=np-jobs-list) | Jackson, MN |  | Aug 10 |
 | Weatherby Healthcare | [Locums NP - Cardiovascular - Cardiothoracic Surgery Job Opportunity in Minnesota - Duluth, MN](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiovascular-cardiothoracic-surgery-job-opportunity-in-minnesota-duluth-mn?utm_source=github&utm_medium=np-jobs-list) | Duluth, MN | $110 - $125/hour | Jul 29 |
 

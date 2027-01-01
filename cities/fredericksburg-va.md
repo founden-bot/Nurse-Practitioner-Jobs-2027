@@ -13,8 +13,8 @@ description: "5 open nurse practitioner jobs in Fredericksburg, Virginia, with t
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Weatherby Healthcare | [Locums NP - Cardiology Job Opportunity in Virginia - Fredericksburg, VA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiology-job-opportunity-in-virginia-fredericksburg-va?utm_source=github&utm_medium=np-jobs-list) |  | Dec 18 |
 | Weatherby Healthcare | [Locum Tenens NP - Family Practice Job in Virginia - Fredericksburg, VA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-family-practice-job-in-virginia-fredericksburg-va?utm_source=github&utm_medium=np-jobs-list) | $70 - $90/hour | Dec 2 |
 | Compassus | [Nurse Practitioner - PPV](https://nursingjobs.now/jobs/compassus/nurse-practitioner-ppv?utm_source=github&utm_medium=np-jobs-list) |  | Dec 28 |
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Cardiology - Fredericksburg, VA](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-cardiology-fredericksburg-va?utm_source=github&utm_medium=np-jobs-list) |  | Dec 21 |
+| Weatherby Healthcare | [Locums NP - Cardiology Job Opportunity in Virginia - Fredericksburg, VA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiology-job-opportunity-in-virginia-fredericksburg-va?utm_source=github&utm_medium=np-jobs-list) |  | Dec 18 |
 | GHR Healthcare | [Travel NP General- Fredericksburg, Virginia - Fredericksburg, VA](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-general-fredericksburg-virginia-fredericksburg-va?utm_source=github&utm_medium=np-jobs-list) | $3620-$4280/wk | Dec 17 |

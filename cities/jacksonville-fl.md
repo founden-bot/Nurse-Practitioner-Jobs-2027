@@ -13,8 +13,8 @@ description: "5 open nurse practitioner jobs in Jacksonville, Florida, with the 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| CVS Health | [Nurse Practitioner - NP](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | $37.66-$90.13/hr | Dec 31 |
 | Optigy Group | [Nurse Practitioner / Jacksonville, FL / 100% Outpatient / Low patient volume - Jacksonville, FL](https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-jacksonville-fl-100-outpatient-low-patient-volume-jacksonville-fl?utm_source=github&utm_medium=np-jobs-list) |  | Dec 23 |
+| CVS Health | [Nurse Practitioner - NP](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | $37.66-$90.13/hr | Dec 31 |
 | CHE Behavioral | [PMHNP in Jacksonville, FL](https://nursingjobs.now/jobs/che-behavioral/pmhnp-in-jacksonville-fl?utm_source=github&utm_medium=np-jobs-list) |  | Dec 30 |
 | ArchWell Health | [Physicians - Nurse Practitioner](https://nursingjobs.now/jobs/archwell-health/physicians-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 28 |
 | Aviata Health Group | [Nurse Practitioner (Skilled Nursing) Aviata at Jacksonville](https://nursingjobs.now/jobs/aviata-health-group/nurse-practitioner-skilled-nursing-aviata-at-jacksonville?utm_source=github&utm_medium=np-jobs-list) | $105000-$120000/yr | Dec 23 |

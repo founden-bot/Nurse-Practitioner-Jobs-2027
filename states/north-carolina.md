@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in North Carolina (2027)"
-description: "174 open nurse practitioner jobs in North Carolina, at CompHealth, Weatherby Healthcare, TinkBird Healthcare Staffing and others, with the pay each posting states. Updated every day."
+description: "174 open nurse practitioner jobs in North Carolina, at Weatherby Healthcare, CompHealth, CarolinaEast Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in North Carolina (2027)
@@ -11,11 +11,11 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New nurse practitioner jobs in North Carolina by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NC&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Greensboro](../cities/greensboro-nc.md) (5), [Rocky Mount](../cities/rocky-mount-nc.md) (5)
+By city: [Fayetteville](../cities/fayetteville-nc.md) (5), [Greensboro](../cities/greensboro-nc.md) (5), [Rocky Mount](../cities/rocky-mount-nc.md) (5)
 
 Every open job by city area, with pay and employers: [Charlotte, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/charlotte-nc?utm_source=github&utm_medium=np-jobs-list) (38), [Virginia Beach, VA](https://nursingjobs.now/occupations/nurse-practitioner/in/virginia-beach-va?utm_source=github&utm_medium=np-jobs-list) (38), [Greensboro, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/greensboro-nc?utm_source=github&utm_medium=np-jobs-list) (18), [Hickory, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/hickory-nc?utm_source=github&utm_medium=np-jobs-list) (16), [Raleigh, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/raleigh-nc?utm_source=github&utm_medium=np-jobs-list) (13), [Durham, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/durham-nc?utm_source=github&utm_medium=np-jobs-list) (8), [Asheville, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/asheville-nc?utm_source=github&utm_medium=np-jobs-list) (7).
 
-**174 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $65.38 and $93.75, with $85.00 in the middle. The 50 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/north-carolina?utm_source=github&utm_medium=np-jobs-list).
+**174 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $65.38 and $93.75, with $85.00 in the middle. The 53 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/north-carolina?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -28,9 +28,12 @@ Every open job by city area, with pay and employers: [Charlotte, NC](https://nur
 | Weatherby Healthcare | [Locums NP - Urgent Care Job Opportunity in North Carolina - Rocky Mount, NC](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-urgent-care-job-opportunity-in-north-carolina-rocky-mount-nc?utm_source=github&utm_medium=np-jobs-list) | Rocky Mount, NC | $75 - $95/hour | Nov 19 |
 | Weatherby Healthcare | [Locum Tenens NP - Emergency Medicine Position in North Carolina - Nags Head, NC](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-emergency-medicine-position-in-north-carolina-nags-head-nc?utm_source=github&utm_medium=np-jobs-list) | Nags Head, NC | $75 - $121/hour | Nov 11 |
 | CompHealth | [Locums NP - Hospitalist Job Opportunity - Nags Head, NC](https://nursingjobs.now/jobs/comphealth/locums-np-hospitalist-job-opportunity-nags-head-nc?utm_source=github&utm_medium=np-jobs-list) | Nags Head, NC | $75-$100/hr | Nov 10 |
+| Weatherby Healthcare | [Locums NP - Neurosurgery Job in North Carolina - Pinehurst, NC](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neurosurgery-job-in-north-carolina-pinehurst-nc?utm_source=github&utm_medium=np-jobs-list) | Pinehurst, NC | $90 - $119/hour | Nov 6 |
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Louisburg, NC |  | Sep 22 |
 | CompHealth | [Permanent Neonatal NP Needed in North Carolina - Relo/Sign-on! - Fayetteville, NC](https://nursingjobs.now/jobs/comphealth/permanent-neonatal-np-needed-in-north-carolina-relo-sign-on-fayetteville-nc?utm_source=github&utm_medium=np-jobs-list) | Fayetteville, NC |  | Jul 17 |
 | CompHealth | [Permanent Neonatal NP Needed in Asheville, NC- New grads welcome! - Asheville, NC](https://nursingjobs.now/jobs/comphealth/permanent-neonatal-np-needed-in-asheville-nc-new-grads-welcome-asheville-nc?utm_source=github&utm_medium=np-jobs-list) | Asheville, NC |  | Jul 14 |
+| Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in North Carolina - Oxford, NC](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-north-carolina-oxford-nc?utm_source=github&utm_medium=np-jobs-list) | Oxford, NC | $75 - $100/hour | Jul 13 |
+| CompHealth | [Nocturnist NPs/PAs Wanted in North Carolina - 7 On 7 Off Schedule - Fayetteville, NC](https://nursingjobs.now/jobs/comphealth/nocturnist-nps-pas-wanted-in-north-carolina-7-on-7-off-schedule-fayetteville-nc?utm_source=github&utm_medium=np-jobs-list) | Fayetteville, NC |  | Jan 22, 2026 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Fayetteville, New Bern and 1 more, NC |  | Dec 31 |
 | Duke Health | [Nurse Practitioner- VAD COORDINATOR](https://nursingjobs.now/jobs/duke-health/nurse-practitioner-vad-coordinator?utm_source=github&utm_medium=np-jobs-list) | Durham, NC |  | Dec 31 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Hamlet and Hendersonville, NC |  | Dec 31 |

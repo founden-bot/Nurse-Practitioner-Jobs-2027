@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Massachusetts (2027)"
-description: "241 open nurse practitioner jobs in Massachusetts, at MedSource Consultants, Mass General Brigham, Beth Israel Lahey Health and others, with the pay each posting states. Updated every day."
+description: "241 open nurse practitioner jobs in Massachusetts, at Beth Israel Lahey Health, Boston Children's Hospital, Mass General Brigham and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Massachusetts (2027)
@@ -19,8 +19,6 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Uxbridge, Medway and 1 more, MA |  | Dec 30 |
-| CVS Health | [Family Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Medford and Hanover, MA | $46.03-$108.15/hr | Dec 22 |
 | Hebrew SeniorLife | [Nurse Practitioner- FT](https://nursingjobs.now/jobs/hebrew-seniorlife/nurse-practitioner-ft?utm_source=github&utm_medium=np-jobs-list) | Dedham, MA | $114,658.36 - $171,987.53/year | Dec 17 |
 | CompHealth | [Locums NP - Emergency Medicine Job in Massachusetts - Boston, MA](https://nursingjobs.now/jobs/comphealth/locums-np-emergency-medicine-job-in-massachusetts-boston-ma?utm_source=github&utm_medium=np-jobs-list) | Boston, MA | $75-$121/hr | Dec 1 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Worcester, East Longmeadow and 1 more, MA |  | Dec 31 |
@@ -30,6 +28,7 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Astrya Global | [Locum Advanced Practice - Surgical Nurse Practitioner (SNP)](https://nursingjobs.now/jobs/astrya-global/locum-advanced-practice-surgical-nurse-practitioner-snp?utm_source=github&utm_medium=np-jobs-list) | Boston, MA |  | Dec 30 |
 | LifeStance Health | [Psychiatric Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Danvers, Wellesley and 6 more, MA |  | Dec 30 |
 | Boston Children's Hospital | [Nurse Practitioner – Fetal Care and Surgery Center (Flex)](https://nursingjobs.now/jobs/boston-childrens-hospital/nurse-practitioner-fetal-care-and-surgery-center-flex?utm_source=github&utm_medium=np-jobs-list) | Boston, MA | $124800-$200262.4/yr | Dec 30 |
+| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Uxbridge, Medway and 1 more, MA |  | Dec 30 |
 | Thriveworks | [Part Time Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Worcester, Attleboro and 7 more, MA | $65,000-$106,000/yr | Dec 30 |
 | Thriveworks | [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://nursingjobs.now/jobs/thriveworks/part-time-remote-psychiatric-nurse-practitioner-fee-for-service?utm_source=github&utm_medium=np-jobs-list) | Massachusetts | $61,000-$123,000/yr | Dec 30 |
 | Tufts Medicine | [Palliative Care and Hospice Nurse Practitioner](https://nursingjobs.now/jobs/tufts-medicine/palliative-care-and-hospice-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Lowell, MA | $124,800.00 - $187,200.00/year | Dec 30 |
@@ -51,6 +50,7 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | MedSource Consultants | [Nurse Practitioner - Family](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner-family?utm_source=github&utm_medium=np-jobs-list) | Milford, MA |  | Dec 22 |
 | MedElite Group | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/medelite-group/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Swansea, Stoughton and 2 more, MA |  | Dec 22 |
 | North Shore Community Health | [Part-Time - School-Based Nurse Practitioner](https://nursingjobs.now/jobs/north-shore-community-health/part-time-school-based-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Salem, MA | $58400-$63500/yr | Dec 22 |
+| CVS Health | [Family Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Medford and Hanover, MA | $46.03-$108.15/hr | Dec 22 |
 | Sound Physicians | [Hospitalist Acute Care Nurse Practitioner (Nocturnist)](https://nursingjobs.now/jobs/sound-physicians/hospitalist-acute-care-nurse-practitioner-nocturnist?utm_source=github&utm_medium=np-jobs-list) | Brockton, MA |  | Dec 22 |
 | Sturdy Health | [Family Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sturdy-health/family-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Plainville, MA | $109,280.04 - $171,079.79/year | Dec 22 |
 | Berkshire Health Systems | [Nurse Practitioner- Neurosurgery](https://nursingjobs.now/jobs/berkshire-health-systems/nurse-practitioner-neurosurgery?utm_source=github&utm_medium=np-jobs-list) | Pittsfield, MA | $54.81-$74.42/hr | Dec 21 |

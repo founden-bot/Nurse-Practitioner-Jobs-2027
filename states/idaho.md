@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Idaho (2027)"
-description: "24 open nurse practitioner jobs in Idaho, at Ardent Health, Kaniksu Community Health, Comprehensive Rehab Consultants and others, with the pay each posting states. Updated every day."
+description: "24 open nurse practitioner jobs in Idaho, at Ardent Health, Advantmed, Comprehensive Rehab Consultants and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Idaho (2027)

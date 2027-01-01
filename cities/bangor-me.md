@@ -13,9 +13,9 @@ description: "6 open nurse practitioner jobs in Bangor, Maine, with the pay each
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| CompHealth | [Emergency Medicine NP Nurse Practitioner/Central Maine--Sign-on/Relo/Loan Repay - Bangor, ME](https://nursingjobs.now/jobs/comphealth/emergency-medicine-np-nurse-practitioner-central-maine-sign-on-relo-loan-repay-bangor-me?utm_source=github&utm_medium=np-jobs-list) |  | Jul 29 |
 | ConvenientMD | [New Grad - Family Nurse Practitioner (FNP) - Urgent Care](https://nursingjobs.now/jobs/convenientmd/new-grad-family-nurse-practitioner-fnp-urgent-care?utm_source=github&utm_medium=np-jobs-list) |  | Dec 28 |
 | Northern Light Health | [NP- Occupational Health](https://nursingjobs.now/jobs/northern-light-health/np-occupational-health?utm_source=github&utm_medium=np-jobs-list) |  | Dec 24 |
 | CompHealth | [Locum Tenens NP - Emergency Medicine Job Opportunity - Bangor, ME](https://nursingjobs.now/jobs/comphealth/locum-tenens-np-emergency-medicine-job-opportunity-bangor-me?utm_source=github&utm_medium=np-jobs-list) | $75-$121/hr | Dec 21 |
 | ConvenientMD | [Lead Family Nurse Practitioner (FNP) - Urgent Care](https://nursingjobs.now/jobs/convenientmd/lead-family-nurse-practitioner-fnp-urgent-care?utm_source=github&utm_medium=np-jobs-list) |  | Dec 15 |
 | Northern Light Health | [Inpatient PMHNP - Night Shift, 32 hours/Week](https://nursingjobs.now/jobs/northern-light-health/inpatient-pmhnp-night-shift-32-hours-week?utm_source=github&utm_medium=np-jobs-list) | $132,000 - $136,800/year | Dec 8 |
-| CompHealth | [Emergency Medicine NP Nurse Practitioner/Central Maine--Sign-on/Relo/Loan Repay - Bangor, ME](https://nursingjobs.now/jobs/comphealth/emergency-medicine-np-nurse-practitioner-central-maine-sign-on-relo-loan-repay-bangor-me?utm_source=github&utm_medium=np-jobs-list) |  | Jul 29 |

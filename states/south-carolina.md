@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in South Carolina (2027)"
-description: "72 open nurse practitioner jobs in South Carolina, at PruittHealth, Agape Care Group, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "72 open nurse practitioner jobs in South Carolina, at Agape Care Group, PruittHealth, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in South Carolina (2027)
@@ -15,15 +15,13 @@ By city: [Spartanburg](../cities/spartanburg-sc.md) (5)
 
 Every open job by city area, with pay and employers: [Charlotte, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/charlotte-nc?utm_source=github&utm_medium=np-jobs-list) (38), [Greenville, SC](https://nursingjobs.now/occupations/nurse-practitioner/in/greenville-sc?utm_source=github&utm_medium=np-jobs-list) (13), [Charleston, SC](https://nursingjobs.now/occupations/nurse-practitioner/in/charleston-sc?utm_source=github&utm_medium=np-jobs-list) (9), [Augusta, GA](https://nursingjobs.now/occupations/nurse-practitioner/in/augusta-ga?utm_source=github&utm_medium=np-jobs-list) (8), [Columbia, SC](https://nursingjobs.now/occupations/nurse-practitioner/in/columbia-sc?utm_source=github&utm_medium=np-jobs-list) (8), [Hilton Head Island, SC](https://nursingjobs.now/occupations/nurse-practitioner/in/hilton-head-island-sc?utm_source=github&utm_medium=np-jobs-list) (8), [Myrtle Beach, SC](https://nursingjobs.now/occupations/nurse-practitioner/in/myrtle-beach-sc?utm_source=github&utm_medium=np-jobs-list) (6).
 
-**72 open in South Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $59.32 and $81.75, with $72.50 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/south-carolina?utm_source=github&utm_medium=np-jobs-list).
+**72 open in South Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $59.32 and $81.75, with $72.50 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/south-carolina?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | West Columbia and Charleston, SC | $78,331-$224,952/yr | Dec 29 |
 | Optigy Group | [Nurse Practitioner Opportunity in Greenville, SC making $140k + Bonus - Greenville, SC](https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-opportunity-in-greenville-sc-making-140k-bonus-greenville-sc?utm_source=github&utm_medium=np-jobs-list) | Greenville, SC | $120k - $140k/year | Dec 23 |
 | Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in South Carolina - Beaufort, SC](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-south-carolina-beaufort-sc?utm_source=github&utm_medium=np-jobs-list) | Beaufort, SC | $75 - $100/hour | Nov 11 |
-| Weatherby Healthcare | [Locum Tenens NP - Emergency Medicine Job Opportunity in South Carolina - Beaufort, SC](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-emergency-medicine-job-opportunity-in-south-carolina-beaufort-sc?utm_source=github&utm_medium=np-jobs-list) | Beaufort, SC |  | Oct 28 |
-| Novant Health | [Gastroenterology Nurse Practitioner](https://nursingjobs.now/jobs/novant-health/gastroenterology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Hardeeville, SC |  | Oct 5 |
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | North Augusta, SC |  | Sep 22 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Cheraw, SC |  | Dec 31 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Bamberg, SC |  | Dec 31 |

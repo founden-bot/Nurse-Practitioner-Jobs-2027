@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Arizona (2027)"
-description: "143 open nurse practitioner jobs in Arizona, at Allara Health, Tucson Medical Center, HealthCare Support and others, with the pay each posting states. Updated every day."
+description: "143 open nurse practitioner jobs in Arizona, at Allara Health, CVS Health, HealthCare Support and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Arizona (2027)

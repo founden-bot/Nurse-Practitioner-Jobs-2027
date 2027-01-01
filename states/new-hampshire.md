@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New Hampshire (2027)"
-description: "52 open nurse practitioner jobs in New Hampshire, at CompHealth, CHE Behavioral, ConvenientMD and others, with the pay each posting states. Updated every day."
+description: "52 open nurse practitioner jobs in New Hampshire, at CHE Behavioral, CompHealth, ConvenientMD and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New Hampshire (2027)
@@ -20,6 +20,7 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CompHealth | [Locum Tenens NP - Neonatology Position in New Hampshire - Peterborough, NH](https://nursingjobs.now/jobs/comphealth/locum-tenens-np-neonatology-position-in-new-hampshire-peterborough-nh?utm_source=github&utm_medium=np-jobs-list) | Peterborough, NH | $80-$105/hr | Nov 16 |
+| CompHealth | [Perm Primary Care Nurse Practitioner needed in New Hampshire - Work/Life Balance! - Littleton, NH](https://nursingjobs.now/jobs/comphealth/perm-primary-care-nurse-practitioner-needed-in-new-hampshire-work-life-balance-littleton?utm_source=github&utm_medium=np-jobs-list) | Littleton, NH |  | Oct 12 |
 | CompHealth | [Family Nurse Practitioner --Scenic Small-town New Hampshire/NH--Loan Repay & Relo - Jaffrey, NH](https://nursingjobs.now/jobs/comphealth/family-nurse-practitioner-scenic-small-town-new-hampshire-nh-loan-repay-relo-jaffrey-nh?utm_source=github&utm_medium=np-jobs-list) | Jaffrey, NH |  | Aug 4 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Lebanon and Concord, NH |  | Dec 31 |
 | LifeStance Health | [Psychiatric Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Exeter, Concord and 8 more, NH |  | Dec 30 |
@@ -49,7 +50,6 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Concord Hospital | [APRN - Pulmonary / Critical Care Nights (Laconia)](https://nursingjobs.now/jobs/concord-hospital/aprn-pulmonary-critical-care-nights-laconia?utm_source=github&utm_medium=np-jobs-list) | Laconia, NH |  | Nov 12 |
 | North Country Healthcare | [Psychiatric Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/north-country-healthcare/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Littleton, NH |  | Nov 6 |
 | Martin's Point Health Care | [Nurse Practitioner - Primary Care](https://nursingjobs.now/jobs/martins-point-health-care/nurse-practitioner-primary-care?utm_source=github&utm_medium=np-jobs-list) | Portsmouth, NH | $135,000 - $160,000/year | Nov 6 |
-| CompHealth | [Perm Primary Care Nurse Practitioner needed in New Hampshire - Work/Life Balance! - Littleton, NH](https://nursingjobs.now/jobs/comphealth/perm-primary-care-nurse-practitioner-needed-in-new-hampshire-work-life-balance-littleton?utm_source=github&utm_medium=np-jobs-list) | Littleton, NH |  | Oct 12 |
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Urgent Care - Hudson, NH](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-urgent-care-hudson-nh?utm_source=github&utm_medium=np-jobs-list) | Hudson, NH |  | Oct 1 |
 | Weatherby Healthcare | [Locum Tenens Cardiology or Invasive Cardiology Nurse Practitioner Job Opportunity in New Hampshire - Manchester, NH](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-cardiology-or-invasive-cardiology-nurse-practitioner-job-opportunity-in-new?utm_source=github&utm_medium=np-jobs-list) | Manchester, NH | $85 - $110/hour | Sep 21 |
 | Covenant Health (New England) | [Women's Health Nurse Practitioner](https://nursingjobs.now/jobs/covenant-health-new-england/women-s-health-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Nashua, NH |  | Sep 9 |

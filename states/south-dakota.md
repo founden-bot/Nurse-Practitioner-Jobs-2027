@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in South Dakota (2027)"
-description: "13 open nurse practitioner jobs in South Dakota, at Avera Health, Sanford Health, CompHealth and others, with the pay each posting states. Updated every day."
+description: "13 open nurse practitioner jobs in South Dakota, at Avera Health, Sanford Health, Caliber Healthcare Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in South Dakota (2027)

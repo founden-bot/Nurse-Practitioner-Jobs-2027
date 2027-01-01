@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Illinois (2027)"
-description: "192 open nurse practitioner jobs in Illinois, at Vohra Wound Physicians, CVS Health, MedSource Consultants and others, with the pay each posting states. Updated every day."
+description: "192 open nurse practitioner jobs in Illinois, at CVS Health, MedSource Consultants, Midwest Express Clinic and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Illinois (2027)
@@ -11,24 +11,20 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New nurse practitioner jobs in Illinois by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=IL&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chicago](../cities/chicago-il.md) (13)
+By city: [Chicago](../cities/chicago-il.md) (12)
 
 Every open job by city area, with pay and employers: [Chicago, IL](https://nursingjobs.now/occupations/nurse-practitioner/in/chicago-il?utm_source=github&utm_medium=np-jobs-list) (117), [St. Louis, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/st-louis-mo?utm_source=github&utm_medium=np-jobs-list) (81), [Rockford, IL](https://nursingjobs.now/occupations/nurse-practitioner/in/rockford-il?utm_source=github&utm_medium=np-jobs-list) (18), [Davenport, IA](https://nursingjobs.now/occupations/nurse-practitioner/in/davenport-ia?utm_source=github&utm_medium=np-jobs-list) (11), [Cape Girardeau, MO](https://nursingjobs.now/occupations/nurse-practitioner/in/cape-girardeau-mo?utm_source=github&utm_medium=np-jobs-list) (5).
 
-**192 open in Illinois. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $63.29 and $71.95, with $67.50 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/illinois?utm_source=github&utm_medium=np-jobs-list).
+**192 open in Illinois. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $63.29 and $71.95, with $67.50 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/illinois?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Chicago and Peoria, IL |  | Dec 30 |
 | CVS Health | [Nurse Practitioner (Spanish Required)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-spanish-required?utm_source=github&utm_medium=np-jobs-list) | Joliet and Chicago, IL | $78,331-$224,952/yr | Dec 28 |
 | CVS Health | [Nurse Practitioner (Cantonese Required)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-cantonese-required?utm_source=github&utm_medium=np-jobs-list) | Chicago, IL | $95,738.00 - $206,206.00/year | Dec 17 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Chicago, IL](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-chicago-il?utm_source=github&utm_medium=np-jobs-list) | Chicago, IL |  | Oct 6 |
 | CVS Health | [Nurse Practitioner - (Polish Required)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-polish-required?utm_source=github&utm_medium=np-jobs-list) | Chicago, IL | $95,738.00 - $206,206.00/year | Jul 27 |
 | CompHealth | [Walk In Clinic NP Nurse Practitioner -Central Illinois - Perm/$10,000 bonus - Mattoon, IL](https://nursingjobs.now/jobs/comphealth/walk-in-clinic-np-nurse-practitioner-central-illinois-perm-10-000-bonus-mattoon-il?utm_source=github&utm_medium=np-jobs-list) | Mattoon, IL | $115000-$120000/yr | Jul 15 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Springfield, IL](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-springfield-il?utm_source=github&utm_medium=np-jobs-list) | Springfield, IL |  | Feb 6, 2026 |
 | CompHealth | [Emergency Medicine Nurse Practitioner Needed in Central Illinois - Normal, IL](https://nursingjobs.now/jobs/comphealth/emergency-medicine-nurse-practitioner-needed-in-central-illinois-normal-il?utm_source=github&utm_medium=np-jobs-list) | Normal, IL | $62-$81/hr | Oct 1, 2025 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Rockford,IL](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-rockford-il?utm_source=github&utm_medium=np-jobs-list) | Rockford, IL |  | Sep 23, 2025 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Sterling, IL](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-sterling-il?utm_source=github&utm_medium=np-jobs-list) | Sterling, IL |  | Sep 23, 2025 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Belleville, IL](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-belleville-il?utm_source=github&utm_medium=np-jobs-list) | Belleville, IL |  | Sep 23, 2025 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | East Moline, IL |  | Dec 31 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Alton and Chicago, IL |  | Dec 31 |

@@ -13,10 +13,10 @@ description: "7 open nurse practitioner jobs in Morgantown, West Virginia, with 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Morgantown,WV](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-morgantown-wv?utm_source=github&utm_medium=np-jobs-list) |  | Sep 23, 2025 |
 | Ascension Recovery Services | [Nurse Practitioner](https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 31 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | $75-$100/hr | Dec 31 |
 | Ascension Recovery Services | [Nurse Practitioner PRN](https://nursingjobs.now/jobs/ascension-recovery-services/nurse-practitioner-prn?utm_source=github&utm_medium=np-jobs-list) |  | Dec 23 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Position - Morgantown, WV](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-position-morgantown-wv?utm_source=github&utm_medium=np-jobs-list) |  | Dec 10 |
 | CompHealth | [Locum Tenens NP - Neonatology Job in West Virginia - Morgantown, WV](https://nursingjobs.now/jobs/comphealth/locum-tenens-np-neonatology-job-in-west-virginia-morgantown-wv?utm_source=github&utm_medium=np-jobs-list) | $80-$105/hr | Dec 8 |
 | Weatherby Healthcare | [Locums NP - Cardiovascular - Cardiothoracic Surgery Job in West Virginia - Morgantown, WV](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiovascular-cardiothoracic-surgery-job-in-west-virginia-morgantown-wv?utm_source=github&utm_medium=np-jobs-list) | $105 - $138/hour | Nov 30 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Morgantown,WV](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-morgantown-wv?utm_source=github&utm_medium=np-jobs-list) |  | Sep 23, 2025 |

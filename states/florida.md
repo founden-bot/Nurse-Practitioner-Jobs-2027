@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Florida (2027)"
-description: "343 open nurse practitioner jobs in Florida, at University of Miami, Optigy Group, MedSource Consultants and others, with the pay each posting states. Updated every day."
+description: "343 open nurse practitioner jobs in Florida, at Optigy Group, University of Miami, Ascension and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Florida (2027)
@@ -19,17 +19,17 @@ Every open job by city area, with pay and employers: [Miami-Fort Lauderdale, FL]
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Nurse Practitioner - NP](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Gainesville, Jacksonville and 13 more, FL | $37.66-$90.13/hr | Dec 31 |
 | Optigy Group | [NEW Nurse Practitioner / Naples, FL / Primary Care - Low Patient Volume / NO CALL - Naples, FL](https://nursingjobs.now/jobs/optigy-group/new-nurse-practitioner-naples-fl-primary-care-low-patient-volume-no-call-naples-fl?utm_source=github&utm_medium=np-jobs-list) | Naples, FL |  | Dec 30 |
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Port St. Lucie, Boca Raton and 3 more, FL |  | Dec 30 |
 | Optigy Group | [Nurse Practitioner / Jacksonville, FL / 100% Outpatient / Low patient volume - Jacksonville, FL](https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-jacksonville-fl-100-outpatient-low-patient-volume-jacksonville-fl?utm_source=github&utm_medium=np-jobs-list) | Jacksonville, FL |  | Dec 23 |
 | CompHealth | [SPANISH Gastroenterology NP in Miami, FL - Miami, FL](https://nursingjobs.now/jobs/comphealth/spanish-gastroenterology-np-in-miami-fl-miami-fl?utm_source=github&utm_medium=np-jobs-list) | Miami, FL |  | Dec 9 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | St. Petersburg, Starke and 1 more, FL |  | Dec 31 |
+| CVS Health | [Nurse Practitioner - NP](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Gainesville, Jacksonville and 13 more, FL | $37.66-$90.13/hr | Dec 31 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Brandon, Leesburg and 3 more, FL |  | Dec 31 |
 | The MedServ Group | [Dermatology Nurse Practitioner](https://nursingjobs.now/jobs/the-medserv-group/dermatology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Tallahassee, Petersburg and 1 more, FL |  | Dec 31 |
 | Vitae Health Systems | [Nurse Practitioner (Skilled-Nursing/Weekends)](https://nursingjobs.now/jobs/vitae-health-systems/nurse-practitioner-skilled-nursing-weekends?utm_source=github&utm_medium=np-jobs-list) | Pinellas Park, Miami and 1 more, FL | $35,000 - $55,000/year | Dec 31 |
 | Optigy Group | [Nurse Practitioner / Dundee / Primary Care - Dundee, FL](https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-dundee-primary-care-dundee-fl?utm_source=github&utm_medium=np-jobs-list) | Dundee, FL |  | Dec 30 |
 | CHE Behavioral | [PMHNP in Jacksonville, FL](https://nursingjobs.now/jobs/che-behavioral/pmhnp-in-jacksonville-fl?utm_source=github&utm_medium=np-jobs-list) | Jacksonville, FL |  | Dec 30 |
+| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Port St. Lucie, Boca Raton and 3 more, FL |  | Dec 30 |
 | Marathon Health | [Family Nurse Practitioner - Taveres, FL](https://nursingjobs.now/jobs/marathon-health/family-nurse-practitioner-taveres-fl?utm_source=github&utm_medium=np-jobs-list) | Tavares, FL | $125,000 - $160,000/yr | Dec 30 |
 | Memorial Healthcare System (South Florida) | [APRN - Outpatient - Primary Care - FT - Days - MPC - Plantation](https://nursingjobs.now/jobs/memorial-healthcare-system/aprn-outpatient-primary-care-ft-days-mpc-plantation?utm_source=github&utm_medium=np-jobs-list) | Florida |  | Dec 30 |
 | University of Miami | [Advanced Practice Registered Nurse - Inpatient Medical Oncology - Full Time](https://nursingjobs.now/jobs/university-of-miami/advanced-practice-registered-nurse-inpatient-medical-oncology-full-time?utm_source=github&utm_medium=np-jobs-list) | Miami, FL |  | Dec 30 |

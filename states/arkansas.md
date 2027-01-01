@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Arkansas (2027)"
-description: "81 open nurse practitioner jobs in Arkansas, at Saint Bernards Medical Center, Baptist Health (Arkansas), Mercy and others, with the pay each posting states. Updated every day."
+description: "81 open nurse practitioner jobs in Arkansas, at Advantmed, Baptist Health (Arkansas), Baxter Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Arkansas (2027)

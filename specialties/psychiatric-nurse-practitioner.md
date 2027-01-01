@@ -15,9 +15,9 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Headlight Health | [Psychiatric Mental Health Nurse Practitioner - Hybrid SIGN ON BONUS](https://nursingjobs.now/jobs/headlight-health/psychiatric-mental-health-nurse-practitioner-hybrid-sign-on-bonus?utm_source=github&utm_medium=np-jobs-list) | Palm Desert, CA | $145000-203800 per year | Dec 31 |
 | Weatherby Healthcare | [Locums NP - Psychiatry Position in Washington - Auburn, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-psychiatry-position-in-washington-auburn-wa?utm_source=github&utm_medium=np-jobs-list) | Auburn, WA | $80 - $100/hour | Nov 30 |
 | Headlight Health | [Psychiatric Mental Health Nurse Practitioner - Campbell](https://nursingjobs.now/jobs/headlight-health/psychiatric-mental-health-nurse-practitioner-campbell?utm_source=github&utm_medium=np-jobs-list) | Campbell, CA | $145000-203800 per year | Dec 31 |
+| Headlight Health | [Psychiatric Mental Health Nurse Practitioner - Hybrid SIGN ON BONUS](https://nursingjobs.now/jobs/headlight-health/psychiatric-mental-health-nurse-practitioner-hybrid-sign-on-bonus?utm_source=github&utm_medium=np-jobs-list) | Palm Desert, CA | $145000-203800 per year | Dec 31 |
 | PrimeCare Medical | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/primecare-medical/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Delaware, OH |  | Dec 31 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - California](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-california?utm_source=github&utm_medium=np-jobs-list) | Santa Rosa, CA | $180K - $215K | Dec 31 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Connecticut](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-connecticut?utm_source=github&utm_medium=np-jobs-list) | Bridgeport, CT | $180K - $215K | Dec 31 |

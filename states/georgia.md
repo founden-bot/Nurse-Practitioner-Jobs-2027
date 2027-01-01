@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Georgia (2027)"
-description: "110 open nurse practitioner jobs in Georgia, at Comprehensive Rehab Consultants, CHE Behavioral, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "110 open nurse practitioner jobs in Georgia, at CHE Behavioral, Comprehensive Rehab Consultants, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Georgia (2027)

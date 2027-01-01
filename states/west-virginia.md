@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in West Virginia (2027)"
-description: "46 open nurse practitioner jobs in West Virginia, at Vohra Wound Physicians, Comprehensive Rehab Consultants, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
+description: "46 open nurse practitioner jobs in West Virginia, at CommuniCare Health Services, Comprehensive Rehab Consultants, Marshall Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in West Virginia (2027)
@@ -19,8 +19,6 @@ Every open job by city area, with pay and employers: [Washington, DC](https://nu
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Martinsburg, WV](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-martinsburg-wv?utm_source=github&utm_medium=np-jobs-list) | Martinsburg, WV |  | Mar 30 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Morgantown,WV](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-morgantown-wv?utm_source=github&utm_medium=np-jobs-list) | Morgantown, WV |  | Sep 23, 2025 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Beckley and Martinsburg, WV |  | Dec 31 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Morgantown, WV | $75-$100/hr | Dec 31 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner - 4x8](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-4x8?utm_source=github&utm_medium=np-jobs-list) | St. Albans, WV | $96,000-$130,000/yr | Dec 31 |
@@ -50,6 +48,8 @@ Every open job by city area, with pay and employers: [Washington, DC](https://nu
 | CVS Health | [In-Home Health - Nurse Practitioner (Full Time) -- Elkins, WV](https://nursingjobs.now/jobs/cvs-health/in-home-health-nurse-practitioner-full-time-elkins-wv?utm_source=github&utm_medium=np-jobs-list) | West Virginia | $78,331.00 - $168,714.00/year | Aug 19 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - West Virginia](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-west-virginia?utm_source=github&utm_medium=np-jobs-list) | Charleston, WV | $180K - $215K | Jul 8 |
 | Marshall Health | [Nurse Practitioner - Marshall Neurology](https://nursingjobs.now/jobs/marshall-health/nurse-practitioner-marshall-neurology?utm_source=github&utm_medium=np-jobs-list) | Huntington, WV |  | May 14 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Martinsburg, WV](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-martinsburg-wv?utm_source=github&utm_medium=np-jobs-list) | Martinsburg, WV |  | Mar 30 |
+| Vohra Wound Physicians | [Nurse Practitioner (NP) - Morgantown,WV](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-morgantown-wv?utm_source=github&utm_medium=np-jobs-list) | Morgantown, WV |  | Sep 23, 2025 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Charleston,WV](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-charleston-wv?utm_source=github&utm_medium=np-jobs-list) | Charleston, WV |  | Sep 23, 2025 |
 | Caliber Healthcare Solutions | [WV Large Hospital Network Opportunity - Urgent Care NP - Beckley, WV](https://nursingjobs.now/jobs/caliber-health/wv-large-hospital-network-opportunity-urgent-care-np-beckley-wv?utm_source=github&utm_medium=np-jobs-list) | Beckley, WV |  | Aug 21, 2025 |
 | Summit BHC | [PMHNP - Child/Adolescent experience required](https://nursingjobs.now/jobs/summit-bhc/pmhnp-child-adolescent-experience-required?utm_source=github&utm_medium=np-jobs-list) | Charleston, WV |  | Nov 25, 2024 |

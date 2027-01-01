@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Colorado (2027)"
-description: "91 open nurse practitioner jobs in Colorado, at Allara Health, CompHealth, Marathon Health and others, with the pay each posting states. Updated every day."
+description: "91 open nurse practitioner jobs in Colorado, at Allara Health, CareMed, CompHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Colorado (2027)
@@ -19,7 +19,6 @@ Every open job by city area, with pay and employers: [Denver, CO](https://nursin
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Weatherby Healthcare | [Locum Tenens NP - Gastroenterology Opportunity in Colorado - Greeley, CO](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-gastroenterology-opportunity-in-colorado-greeley-co?utm_source=github&utm_medium=np-jobs-list) | Greeley, CO |  | Dec 23 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiology Job Opportunity in Colorado - Glenwood Springs, CO](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiology-job-opportunity-in-colorado-glenwood-springs-co?utm_source=github&utm_medium=np-jobs-list) | Glenwood Springs, CO |  | Dec 18 |
 | CompHealth | [Locums NP - Orthopedic Surgery Position in Colorado - Meeker, CO](https://nursingjobs.now/jobs/comphealth/locums-np-orthopedic-surgery-position-in-colorado-meeker-co?utm_source=github&utm_medium=np-jobs-list) | Meeker, CO | $85-$113/hr | Dec 17 |
 | CompHealth | [Locums NP - Orthopedic Surgery Job Opportunity - Meeker, CO](https://nursingjobs.now/jobs/comphealth/locums-np-orthopedic-surgery-job-opportunity-meeker-co?utm_source=github&utm_medium=np-jobs-list) | Meeker, CO | $85-$113/hr | Nov 5 |
@@ -34,6 +33,7 @@ Every open job by city area, with pay and employers: [Denver, CO](https://nursin
 | Supplemental Health Care | [Travel Corrections Nurse Practitioner - Correctional Setting - Canon City, CO](https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-canon-city-co?utm_source=github&utm_medium=np-jobs-list) | Cañon City, CO | $3108-$3279/wk | Dec 26 |
 | Avenues Recovery | [Nurse Practitioner-FNP, PMHNP](https://nursingjobs.now/jobs/avenues-recovery/nurse-practitioner-fnp-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Fort Collins, CO | $125000-$155000/yr | Dec 24 |
 | Avenues Recovery | [Psychiatric Nurse Practitioner (PMHNP) – Addiction Medicine](https://nursingjobs.now/jobs/avenues-recovery/psychiatric-nurse-practitioner-pmhnp-addiction-medicine?utm_source=github&utm_medium=np-jobs-list) | Denver, CO | $130000-$155000/yr | Dec 24 |
+| Weatherby Healthcare | [Locum Tenens NP - Gastroenterology Opportunity in Colorado - Greeley, CO](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-gastroenterology-opportunity-in-colorado-greeley-co?utm_source=github&utm_medium=np-jobs-list) | Greeley, CO |  | Dec 23 |
 | Weatherby Healthcare | [Locums NP - Gastroenterology Position - Greeley, CO](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-gastroenterology-position-greeley-co?utm_source=github&utm_medium=np-jobs-list) | Greeley, CO |  | Dec 23 |
 | MedSource Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Loveland and Colorado Springs, CO |  | Dec 21 |
 | CompHealth | [Locum Tenens NP - Emergency Medicine Job - Glenwood Springs, CO](https://nursingjobs.now/jobs/comphealth/locum-tenens-np-emergency-medicine-job-glenwood-springs-co?utm_source=github&utm_medium=np-jobs-list) | Glenwood Springs, CO | $75-$121/hr | Dec 17 |

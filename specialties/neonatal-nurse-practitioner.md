@@ -1,11 +1,11 @@
 ---
 title: "Neonatal Nurse Practitioner (NNP) Jobs (2027)"
-description: "58 open jobs whose title says neonatal nurse practitioner (NNP), with the place and the pay each posting states. Updated every day."
+description: "57 open jobs whose title says neonatal nurse practitioner (NNP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Neonatal Nurse Practitioner (NNP) Jobs (2027)
 
-**58 open jobs whose title names this work, in 23 states. Updated Jan 1, 2027.**
+**57 open jobs whose title names this work, in 23 states. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -15,7 +15,6 @@ Every open job by city area, with pay and employers: [Tucson, AZ](https://nursin
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Weatherby Healthcare | [Locum Tenens NP - Neonatology Opportunity in Pennsylvania - Hershey, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-opportunity-in-pennsylvania-hershey-pa?utm_source=github&utm_medium=np-jobs-list) | Hershey, PA |  | Dec 17 |
 | Weatherby Healthcare | [Locum Tenens NP - Neonatology Job in Nevada - Reno, NV](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-job-in-nevada-reno-nv?utm_source=github&utm_medium=np-jobs-list) | Reno, NV | $80 - $90/hour | Dec 7 |
 | CompHealth | [Neonatal NP Opening in Central WI - Perm Position - New Grads Welcome - Relocation & 25K Bonus! - Marshfield, WI](https://nursingjobs.now/jobs/comphealth/neonatal-np-opening-in-central-wi-perm-position-new-grads-welcome-relocation-25k-bonus?utm_source=github&utm_medium=np-jobs-list) | Marshfield, WI |  | Dec 3 |
 | CompHealth | [Locums NP - Neonatology Job Opportunity in Texas - Corpus Christi, TX](https://nursingjobs.now/jobs/comphealth/locums-np-neonatology-job-opportunity-in-texas-corpus-christi-tx?utm_source=github&utm_medium=np-jobs-list) | Corpus Christi, TX | $80-$105/hr | Dec 1 |

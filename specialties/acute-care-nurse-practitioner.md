@@ -1,11 +1,11 @@
 ---
 title: "Acute Care Nurse Practitioner (ACNP) Jobs (2027)"
-description: "70 open jobs whose title says acute care nurse practitioner (ACNP), with the place and the pay each posting states. Updated every day."
+description: "74 open jobs whose title says acute care nurse practitioner (ACNP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Acute Care Nurse Practitioner (ACNP) Jobs (2027)
 
-**70 open jobs whose title names this work, in 38 states and Washington, DC. Updated Jan 1, 2027.**
+**74 open jobs whose title names this work, in 38 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -15,6 +15,7 @@ Every open job by city area, with pay and employers: [Houston, TX](https://nursi
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CompHealth | [Locums NP - Critical Care/Intensive Care Position - Billings, MT](https://nursingjobs.now/jobs/comphealth/locums-np-critical-care-intensive-care-position-billings-mt?utm_source=github&utm_medium=np-jobs-list) | Billings, MT | $80-$115/hr | Dec 17 |
 | CompHealth | [Locums NP - Critical Care/Intensive Care Job Opportunity in Montana - Billings, MT](https://nursingjobs.now/jobs/comphealth/locums-np-critical-care-intensive-care-job-opportunity-in-montana-billings-mt?utm_source=github&utm_medium=np-jobs-list) | Billings, MT | $80-$115/hr | Dec 16 |
 | Weatherby Healthcare | [Locums NP - Critical Care/Intensive Care Position in Montana - Billings, MT](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-critical-care-intensive-care-position-in-montana-billings-mt?utm_source=github&utm_medium=np-jobs-list) | Billings, MT |  | Dec 16 |
 | Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in Oregon - Astoria, OR](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-oregon-astoria-or?utm_source=github&utm_medium=np-jobs-list) | Astoria, OR |  | Dec 16 |
@@ -24,9 +25,14 @@ Every open job by city area, with pay and employers: [Houston, TX](https://nursi
 | Weatherby Healthcare | [Locum Tenens NP - Hospitalist Position in Virginia - Lexington, VA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-hospitalist-position-in-virginia-lexington-va?utm_source=github&utm_medium=np-jobs-list) | Lexington, VA | $75 - $100/hour | Nov 19 |
 | Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in South Carolina - Beaufort, SC](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-south-carolina-beaufort-sc?utm_source=github&utm_medium=np-jobs-list) | Beaufort, SC | $75 - $100/hour | Nov 11 |
 | CompHealth | [Locums NP - Hospitalist Job Opportunity - Nags Head, NC](https://nursingjobs.now/jobs/comphealth/locums-np-hospitalist-job-opportunity-nags-head-nc?utm_source=github&utm_medium=np-jobs-list) | Nags Head, NC | $75-$100/hr | Nov 10 |
+| Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Job in New York - White Plains, NY](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-job-in-new-york-white-plains-ny?utm_source=github&utm_medium=np-jobs-list) | White Plains, NY | $80 - $115/hour | Nov 4 |
 | Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Opportunity in Pennsylvania - Scranton, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-opportunity-in-pennsylvania-scranton-pa?utm_source=github&utm_medium=np-jobs-list) | Scranton, PA | $80 - $115/hour | Oct 14 |
+| CompHealth | [Locums NP - Critical Care/Intensive Care Job in Ohio - Toledo, OH](https://nursingjobs.now/jobs/comphealth/locums-np-critical-care-intensive-care-job-in-ohio-toledo-oh?utm_source=github&utm_medium=np-jobs-list) | Toledo, OH | $80-$115/hr | Oct 7 |
 | Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Job in Connecticut - Middletown, CT](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-job-in-connecticut-middletown-ct?utm_source=github&utm_medium=np-jobs-list) | Middletown, CT | $80 - $115/hour | Oct 7 |
+| Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in Iowa - Sioux City, IA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-iowa-sioux-city-ia?utm_source=github&utm_medium=np-jobs-list) | Sioux City, IA |  | Oct 2 |
 | Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Job in Delaware - Lewes, DE](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-job-in-delaware-lewes-de?utm_source=github&utm_medium=np-jobs-list) | Lewes, DE | $80 - $115/hour | Aug 11 |
+| Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in North Carolina - Oxford, NC](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-north-carolina-oxford-nc?utm_source=github&utm_medium=np-jobs-list) | Oxford, NC | $75 - $100/hour | Jul 13 |
+| Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in Montana - Great Falls, MT](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-montana-great-falls-mt?utm_source=github&utm_medium=np-jobs-list) | Great Falls, MT |  | Jul 7 |
 | Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in Kentucky - Owensboro, KY](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-kentucky-owensboro-ky?utm_source=github&utm_medium=np-jobs-list) | Owensboro, KY |  | Jan 29, 2026 |
 | CompHealth | [Experienced Acute Care Nurse Practitioner Needed In New Jersey! Per Diem! - Teaneck, NJ](https://nursingjobs.now/jobs/comphealth/experienced-acute-care-nurse-practitioner-needed-in-new-jersey-per-diem-teaneck-nj?utm_source=github&utm_medium=np-jobs-list) | Teaneck Township, NJ | $80-$95/hr | Dec 3, 2025 |
 | Houston Methodist | [Nurse Practitioner Acute Care - Pulmonary (Sugar Land) - Houston, TX](https://nursingjobs.now/jobs/houston-methodist/nurse-practitioner-acute-care-pulmonary-sugar-land-houston-tx?utm_source=github&utm_medium=np-jobs-list) | Houston, TX |  | Dec 31 |
@@ -58,7 +64,6 @@ Every open job by city area, with pay and employers: [Houston, TX](https://nursi
 | RWJBarnabas Health | [Nurse Practitioner (FT) Nights - Hospitalist - Hamilton, NJ](https://nursingjobs.now/jobs/rwjbarnabas-health/nurse-practitioner-ft-nights-hospitalist-hamilton-nj?utm_source=github&utm_medium=np-jobs-list) | Hamilton Township, NJ | $125000-$195000/yr | Dec 18 |
 | Sound Physicians | [Hospitalist Acute Care Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/hospitalist-acute-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Washington, DC |  | Dec 18 |
 | Tucson Medical Center | [Acute Care Nurse Practitioner (ACNP) - Inpatient Neurosurgery - TMC (Part Time) - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/acute-care-nurse-practitioner-acnp-inpatient-neurosurgery-tmc-part-time-tucson-az?utm_source=github&utm_medium=np-jobs-list) | Tucson, AZ |  | Dec 18 |
-| CompHealth | [Locums NP - Critical Care/Intensive Care Position - Billings, MT](https://nursingjobs.now/jobs/comphealth/locums-np-critical-care-intensive-care-position-billings-mt?utm_source=github&utm_medium=np-jobs-list) | Billings, MT | $80-$115/hr | Dec 17 |
 | GHR Healthcare | [Travel NP Critical Care- Cumberland, Maryland - Cumberland, MD](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-critical-care-cumberland-maryland-cumberland-md?utm_source=github&utm_medium=np-jobs-list) | Cumberland, MD |  | Dec 17 |
 | Fairview Health Services | [Nurse Practitioner - SOC Triage Hospitalist](https://nursingjobs.now/jobs/fairview-health-services/nurse-practitioner-soc-triage-hospitalist?utm_source=github&utm_medium=np-jobs-list) | St. Paul, MN | $127670.4-$184433.6/yr | Dec 15 |
 | Ardent Health | [CVT Surgery ACNP in Tulsa, OK](https://nursingjobs.now/jobs/ardent-health/cvt-surgery-acnp-in-tulsa-ok?utm_source=github&utm_medium=np-jobs-list) | Tulsa, OK |  | Dec 14 |
@@ -80,7 +85,6 @@ Every open job by city area, with pay and employers: [Houston, TX](https://nursi
 | Trinity Health | [Nurse Practitioner – Hospitalist – Newton - $10,000 Starting Bonus!](https://nursingjobs.now/jobs/trinity-health/nurse-practitioner-hospitalist-newton-10-000-starting-bonus?utm_source=github&utm_medium=np-jobs-list) | Des Moines, IA |  | Nov 10 |
 | CompHealth | [Locum Tenens NP - Critical Care/Intensive Care Opportunity in Idaho - Boise, ID](https://nursingjobs.now/jobs/comphealth/locum-tenens-np-critical-care-intensive-care-opportunity-in-idaho-boise-id?utm_source=github&utm_medium=np-jobs-list) | Boise, ID | $80-$115/hr | Nov 5 |
 | Sound Physicians | [Critical Care Acute Care Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/critical-care-acute-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Great Falls, MT |  | Sep 18 |
-| Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in Montana - Great Falls, MT](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-montana-great-falls-mt?utm_source=github&utm_medium=np-jobs-list) | Great Falls, MT |  | Jul 7 |
 | Southeast Health | [Nurse Practitioner: Critical Care Intensivist](https://nursingjobs.now/jobs/southeast-health/nurse-practitioner-critical-care-intensivist?utm_source=github&utm_medium=np-jobs-list) | Alabama |  | May 12 |
 | Alaska Native Tribal Health Consortium | [Nurse Practitioner - Hospitalist - $15,000 Sign On Bonus](https://nursingjobs.now/jobs/alaska-native-tribal-health-consortium/nurse-practitioner-hospitalist-15-000-sign-on-bonus?utm_source=github&utm_medium=np-jobs-list) | Anchorage, AK |  | Feb 19, 2026 |
 | Caliber Healthcare Solutions | [MT Community Hospital Opportunity - Hospitalist NP - Billings, MT](https://nursingjobs.now/jobs/caliber-health/mt-community-hospital-opportunity-hospitalist-np-billings-mt?utm_source=github&utm_medium=np-jobs-list) | Billings, MT |  | Nov 24, 2025 |

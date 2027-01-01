@@ -13,9 +13,9 @@ description: "10 open nurse practitioner jobs in Richmond, Virginia, with the pa
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 30 |
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | $78,331-$224,952/yr | Dec 29 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 31 |
+| CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 30 |
 | Thriveworks | [Fee For Service Part Time Psychiatric Nurse Practitioner - Transcranial Magnetic Stimulation (TMS)](https://nursingjobs.now/jobs/thriveworks/fee-for-service-part-time-psychiatric-nurse-practitioner-transcranial-magnetic?utm_source=github&utm_medium=np-jobs-list) | $65,000-$102,000/yr | Dec 30 |
 | ChenMed | [Nurse Practitioner](https://nursingjobs.now/jobs/chenmed/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | $107,903-$161,946/yr | Dec 23 |
 | MedSource Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 21 |

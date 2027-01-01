@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Washington (2027)"
-description: "187 open nurse practitioner jobs in Washington, at Weatherby Healthcare, MedSource Consultants, MultiCare Health System and others, with the pay each posting states. Updated every day."
+description: "187 open nurse practitioner jobs in Washington, at Weatherby Healthcare, CompHealth, MedSource Consultants and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Washington (2027)
@@ -19,7 +19,7 @@ Every open job by city area, with pay and employers: [Seattle, WA](https://nursi
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CompHealth | [Locum Tenens OB-GYN, Family Medicine, or Women's Health Nurse Practitioner Job Opportunity - Seattle, WA](https://nursingjobs.now/jobs/comphealth/locum-tenens-ob-gyn-family-medicine-or-women-s-health-nurse-practitioner-job-opportunity?utm_source=github&utm_medium=np-jobs-list) | Seattle, WA | $70-$95/hr | Dec 17 |
+| Weatherby Healthcare | [Locum Tenens NP - Urgent Care Opportunity in Washington - Grand Coulee, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-urgent-care-opportunity-in-washington-grand-coulee-wa?utm_source=github&utm_medium=np-jobs-list) | Grand Coulee, WA |  | Dec 29 |
 | Weatherby Healthcare | [Locums NP - General Surgery Position in Washington - Bellingham, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-general-surgery-position-in-washington-bellingham-wa?utm_source=github&utm_medium=np-jobs-list) | Bellingham, WA |  | Dec 10 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiology Job in Washington - Bellingham, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiology-job-in-washington-bellingham-wa?utm_source=github&utm_medium=np-jobs-list) | Bellingham, WA | $85 - $110/hour | Nov 30 |
 | Weatherby Healthcare | [Locums NP - Psychiatry Position in Washington - Auburn, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-psychiatry-position-in-washington-auburn-wa?utm_source=github&utm_medium=np-jobs-list) | Auburn, WA | $80 - $100/hour | Nov 30 |
@@ -37,7 +37,6 @@ Every open job by city area, with pay and employers: [Seattle, WA](https://nursi
 | MedSource Consultants | [Gastroenterology Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/gastroenterology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Pasco, WA |  | Dec 29 |
 | Clarvida | [Psychiatric Nurse Practitioner - Part Time](https://nursingjobs.now/jobs/clarvida/psychiatric-nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Everett, WA | $70-$80/hour | Dec 29 |
 | EvergreenHealth | [Inpatient Weekend Coverage Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/evergreenhealth/inpatient-weekend-coverage-psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Kirkland, WA | $83.33/hour | Dec 29 |
-| Weatherby Healthcare | [Locum Tenens NP - Urgent Care Opportunity in Washington - Grand Coulee, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-urgent-care-opportunity-in-washington-grand-coulee-wa?utm_source=github&utm_medium=np-jobs-list) | Grand Coulee, WA |  | Dec 29 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Washington |  | Dec 28 |
 | Weatherby Healthcare | [Locum Tenens NP - Hematology Oncology Position - Puyallup, WA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-hematology-oncology-position-puyallup-wa?utm_source=github&utm_medium=np-jobs-list) | Puyallup, WA |  | Dec 28 |
 | State of Washington (Veterans Homes & State Hospitals) | [DSHS Maple Lane Advanced Registered Nurse Practitioner Lead](https://nursingjobs.now/jobs/washington-state-nursing/dshs-maple-lane-advanced-registered-nurse-practitioner-lead?utm_source=github&utm_medium=np-jobs-list) | Grand Mound, WA | $136,092-$223,020/yr | Dec 25 |
@@ -65,4 +64,5 @@ Every open job by city area, with pay and employers: [Seattle, WA](https://nursi
 | King County Public Health (Seattle) | [Advanced Registered Nurse Practitioner - Jail Health Services](https://nursingjobs.now/jobs/king-county-public-health/advanced-registered-nurse-practitioner-jail-health-services?utm_source=github&utm_medium=np-jobs-list) | King County Correctional Facility and Kent, WA | $61.66-$86.80/hr | Dec 17 |
 | State of Washington (Veterans Homes & State Hospitals) | [Advanced Registered Nurse Practitioner (ARNP) - Chehalis](https://nursingjobs.now/jobs/washington-state-nursing/advanced-registered-nurse-practitioner-arnp-chehalis?utm_source=github&utm_medium=np-jobs-list) | Lewis County – Chehalis, WA | $59.27-$97.14/hr | Dec 17 |
 | Clarvida | [Nurse Practitioner Part Time](https://nursingjobs.now/jobs/clarvida/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Tri-Cities, WA | $70-$80/hour | Dec 17 |
+| CompHealth | [Locum Tenens OB-GYN, Family Medicine, or Women's Health Nurse Practitioner Job Opportunity - Seattle, WA](https://nursingjobs.now/jobs/comphealth/locum-tenens-ob-gyn-family-medicine-or-women-s-health-nurse-practitioner-job-opportunity?utm_source=github&utm_medium=np-jobs-list) | Seattle, WA | $70-$95/hr | Dec 17 |
 

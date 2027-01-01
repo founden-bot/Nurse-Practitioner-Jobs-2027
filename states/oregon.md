@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Oregon (2027)"
-description: "93 open nurse practitioner jobs in Oregon, at GHR Healthcare, CompHealth, Legacy Health and others, with the pay each posting states. Updated every day."
+description: "93 open nurse practitioner jobs in Oregon, at GHR Healthcare, Chapters Health System, CompHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Oregon (2027)
@@ -15,14 +15,13 @@ By city: [Portland](../cities/portland-or.md) (12), [Salem](../cities/salem-or.m
 
 Every open job by city area, with pay and employers: [Portland, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/portland-or?utm_source=github&utm_medium=np-jobs-list) (60), [Salem, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/salem-or?utm_source=github&utm_medium=np-jobs-list) (11), [Eugene, OR](https://nursingjobs.now/occupations/nurse-practitioner/in/eugene-or?utm_source=github&utm_medium=np-jobs-list) (9).
 
-**93 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $74.31 and $89.38, with $85.42 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/oregon?utm_source=github&utm_medium=np-jobs-list).
+**93 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $74.31 and $89.38, with $85.42 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/oregon?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locums NP - Emergency Medicine Opportunity in Oregon - La Grande, OR](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-opportunity-in-oregon-la-grande-or?utm_source=github&utm_medium=np-jobs-list) | La Grande, OR |  | Dec 21 |
 | Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in Oregon - Astoria, OR](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-oregon-astoria-or?utm_source=github&utm_medium=np-jobs-list) | Astoria, OR |  | Dec 16 |
 | CompHealth | [Locums NP - Urology Opportunity in Oregon - The Dalles, OR](https://nursingjobs.now/jobs/comphealth/locums-np-urology-opportunity-in-oregon-the-dalles-or?utm_source=github&utm_medium=np-jobs-list) | The Dalles, OR | $75-$100/hr | Dec 7 |
-| Prairie Band, LLC & Subsidiaries | [Nurse Practitioner NP](https://nursingjobs.now/jobs/prairie-band-llc-and-subsidiaries/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Warm Springs, OR |  | Dec 3 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Eugene, OR |  | Dec 31 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Oregon](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-oregon?utm_source=github&utm_medium=np-jobs-list) | Eugene, OR | $180K - $215K | Dec 31 |
 | Compassus | [Palliative Care Nurse Practitioner](https://nursingjobs.now/jobs/compassus/palliative-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Portland, OR |  | Dec 31 |

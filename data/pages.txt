@@ -23,6 +23,7 @@ https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/dover-de.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/duluth-mn.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/fargo-nd.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/farmington-ct.html
+https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/fayetteville-nc.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/fort-smith-ar.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/frederick-md.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/fredericksburg-va.html
@@ -40,12 +41,14 @@ https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/lincoln-ne.htm
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/little-rock-ar.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/littleton-nh.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/louisville-ky.html
+https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/lynchburg-va.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/manchester-nh.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/memphis-tn.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/miami-fl.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/minneapolis-mn.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/montgomery-al.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/morgantown-wv.html
+https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/nashville-tn.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/new-orleans-la.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/new-york-ny.html
 https://founden-bot.github.io/Nurse-Practitioner-Jobs-2027/cities/newark-de.html

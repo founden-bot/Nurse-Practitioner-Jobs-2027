@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Alabama (2027)"
-description: "67 open nurse practitioner jobs in Alabama, at UAB Medicine, ALLY Psychiatry, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "67 open nurse practitioner jobs in Alabama, at ALLY Psychiatry, Baptist Health Montgomery, Infirmary Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Alabama (2027)

@@ -1,11 +1,11 @@
 ---
 title: "Nurse Practitioner Jobs in Chicago, IL (2027)"
-description: "13 open nurse practitioner jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
+description: "12 open nurse practitioner jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Chicago, IL (2027)
 
-**13 open nurse practitioner jobs in Chicago, IL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 117 nurse practitioner jobs in the Chicago, IL area](https://nursingjobs.now/occupations/nurse-practitioner/in/chicago-il?utm_source=github&utm_medium=np-jobs-list).
+**12 open nurse practitioner jobs in Chicago, IL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 117 nurse practitioner jobs in the Chicago, IL area](https://nursingjobs.now/occupations/nurse-practitioner/in/chicago-il?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -16,7 +16,6 @@ description: "13 open nurse practitioner jobs in Chicago, Illinois, with the pay
 | CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 30 |
 | CVS Health | [Nurse Practitioner (Spanish Required)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-spanish-required?utm_source=github&utm_medium=np-jobs-list) | $78,331-$224,952/yr | Dec 28 |
 | CVS Health | [Nurse Practitioner (Cantonese Required)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-cantonese-required?utm_source=github&utm_medium=np-jobs-list) | $95,738.00 - $206,206.00/year | Dec 17 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Chicago, IL](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-chicago-il?utm_source=github&utm_medium=np-jobs-list) |  | Oct 6 |
 | CVS Health | [Nurse Practitioner - (Polish Required)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-polish-required?utm_source=github&utm_medium=np-jobs-list) | $95,738.00 - $206,206.00/year | Jul 27 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 31 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 30 |

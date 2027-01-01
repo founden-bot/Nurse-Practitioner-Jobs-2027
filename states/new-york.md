@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New York (2027)"
-description: "327 open nurse practitioner jobs in New York, at CVS Health, Vohra Wound Physicians, NewYork-Presbyterian and others, with the pay each posting states. Updated every day."
+description: "327 open nurse practitioner jobs in New York, at CVS Health, Mount Sinai Health System, NYU Langone Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New York (2027)
@@ -11,25 +11,22 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New nurse practitioner jobs in New York by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=NY&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Brooklyn](../cities/brooklyn-ny.md) (12), [New York](../cities/new-york-ny.md) (8)
+By city: [Brooklyn](../cities/brooklyn-ny.md) (11), [New York](../cities/new-york-ny.md) (8)
 
 Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/new-york-ny?utm_source=github&utm_medium=np-jobs-list) (292), [Rochester, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/rochester-ny?utm_source=github&utm_medium=np-jobs-list) (35), [Syracuse, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/syracuse-ny?utm_source=github&utm_medium=np-jobs-list) (14), [Albany, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/albany-ny?utm_source=github&utm_medium=np-jobs-list) (12), [Utica, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/utica-ny?utm_source=github&utm_medium=np-jobs-list) (11), [Buffalo, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/buffalo-ny?utm_source=github&utm_medium=np-jobs-list) (10).
 
-**327 open in New York. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $75.00 and $94.50, with $85.00 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-york?utm_source=github&utm_medium=np-jobs-list).
+**327 open in New York. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $75.00 and $94.50, with $85.00 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-york?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Far Rockway and Brooklyn, NY |  | Dec 30 |
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Bronx, NY | $78,331-$224,952/yr | Dec 29 |
 | CVS Health | [Nurse Practitioner (Spanish Required)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-spanish-required?utm_source=github&utm_medium=np-jobs-list) | New York and Queens, NY | $78,331-$224,952/yr | Dec 28 |
-| CVS Health | [Family Nurse Practitioner FNP](https://nursingjobs.now/jobs/cvs-health/family-nurse-practitioner-fnp?utm_source=github&utm_medium=np-jobs-list) | Brooklyn, NY | $50.22 - $108.15/hour | Dec 9 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Job Opportunity in New York - New York, NY](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-opportunity-in-new-york-new?utm_source=github&utm_medium=np-jobs-list) | New York, NY | $105 - $138/hour | Nov 18 |
+| Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Job in New York - White Plains, NY](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-job-in-new-york-white-plains-ny?utm_source=github&utm_medium=np-jobs-list) | White Plains, NY | $80 - $115/hour | Nov 4 |
+| Weatherby Healthcare | [Locums NP - Cardiology Job in New York - Buffalo, NY](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiology-job-in-new-york-buffalo-ny?utm_source=github&utm_medium=np-jobs-list) | Buffalo, NY | $85 - $110/hour | Oct 13 |
 | CompHealth | [Temp to Perm IM, FP, or Adult Medicine Nurse Practitioner Needed in New York - Brooklyn, NY](https://nursingjobs.now/jobs/comphealth/temp-to-perm-im-fp-or-adult-medicine-nurse-practitioner-needed-in-new-york-brooklyn-ny?utm_source=github&utm_medium=np-jobs-list) | Brooklyn, NY | $70-$95/hr | Sep 14 |
 | CVS Health | [Nurse Practitioner (Spanish Preferred)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-spanish-preferred?utm_source=github&utm_medium=np-jobs-list) | Brooklyn, NY | $104,442.00 - $224,952.00/year | Aug 25 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Syracuse, NY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-syracuse-ny?utm_source=github&utm_medium=np-jobs-list) | Syracuse, NY |  | Feb 23, 2026 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Rome, NY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-rome-ny?utm_source=github&utm_medium=np-jobs-list) | Rome, NY |  | Dec 18, 2025 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Cooperstown,NY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-cooperstown-ny?utm_source=github&utm_medium=np-jobs-list) | Cooperstown, NY |  | Sep 23, 2025 |
-| Vohra Wound Physicians | [Nurse Practitioner (NP) - Utica,NY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-utica-ny?utm_source=github&utm_medium=np-jobs-list) | Utica, NY |  | Sep 23, 2025 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Ithaca, NY |  | Dec 31 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - New York](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-new-york?utm_source=github&utm_medium=np-jobs-list) | Buffalo, NY | $180K - $215K | Dec 31 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Staten Island, Carthage and 1 more, NY | $75-$100/hr | Dec 31 |

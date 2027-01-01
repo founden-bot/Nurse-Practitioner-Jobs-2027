@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Maine (2027)"
-description: "49 open nurse practitioner jobs in Maine, at MaineGeneral Health, CompHealth, Covenant Health (New England) and others, with the pay each posting states. Updated every day."
+description: "49 open nurse practitioner jobs in Maine, at CompHealth, ConvenientMD, Covenant Health (New England) and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Maine (2027)
@@ -20,6 +20,7 @@ Every open job by city area, with pay and employers: [Portland, ME](https://nurs
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CompHealth | [Primary Care Nurse Practitioner Needed in Southwestern Maine (Perm) - Bridgton, ME](https://nursingjobs.now/jobs/comphealth/primary-care-nurse-practitioner-needed-in-southwestern-maine-perm-bridgton-me?utm_source=github&utm_medium=np-jobs-list) | Bridgton, ME |  | Dec 16 |
+| CompHealth | [Emergency Medicine NP Nurse Practitioner/Central Maine--Sign-on/Relo/Loan Repay - Bangor, ME](https://nursingjobs.now/jobs/comphealth/emergency-medicine-np-nurse-practitioner-central-maine-sign-on-relo-loan-repay-bangor-me?utm_source=github&utm_medium=np-jobs-list) | Bangor, ME |  | Jul 29 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Waterville, ME |  | Dec 31 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Maine](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-maine?utm_source=github&utm_medium=np-jobs-list) | Portland, ME | $180K - $215K | Dec 31 |
 | Northern Light Health | [NP- Internal Medicine](https://nursingjobs.now/jobs/northern-light-health/np-internal-medicine?utm_source=github&utm_medium=np-jobs-list) | Portland, ME |  | Dec 31 |
@@ -51,6 +52,5 @@ Every open job by city area, with pay and employers: [Portland, ME](https://nurs
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Gastroenterology - Lewiston, ME](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-gastroenterology-lewiston-me?utm_source=github&utm_medium=np-jobs-list) | Lewiston, ME | $115-$125/hr | Oct 28 |
 | Covenant Health (New England) | [NURSE PRACTITIONER - Adult Psych](https://nursingjobs.now/jobs/covenant-health-new-england/nurse-practitioner-adult-psych?utm_source=github&utm_medium=np-jobs-list) | Lewiston, ME |  | Oct 27 |
 | Covenant Health (New England) | [Per Diem PMHNP - Call Coverage](https://nursingjobs.now/jobs/covenant-health-new-england/per-diem-pmhnp-call-coverage?utm_source=github&utm_medium=np-jobs-list) | Lewiston, ME |  | Oct 23 |
-| CompHealth | [Emergency Medicine NP Nurse Practitioner/Central Maine--Sign-on/Relo/Loan Repay - Bangor, ME](https://nursingjobs.now/jobs/comphealth/emergency-medicine-np-nurse-practitioner-central-maine-sign-on-relo-loan-repay-bangor-me?utm_source=github&utm_medium=np-jobs-list) | Bangor, ME |  | Jul 29 |
 | DOCS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/docs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Brunswick and Portland, ME |  | Apr 28 |
 

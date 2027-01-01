@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Tennessee (2027)"
-description: "115 open nurse practitioner jobs in Tennessee, at Segue Health, Erlanger Health, Marathon Health and others, with the pay each posting states. Updated every day."
+description: "115 open nurse practitioner jobs in Tennessee, at Erlanger Health, Marathon Health, Segue Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Tennessee (2027)
@@ -11,16 +11,17 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New nurse practitioner jobs in Tennessee by email, three times a week](https://nursingjobs.now/job-alerts?alert=nurse-practitioner%2Frole&state=TN&utm_source=github&utm_medium=np-jobs-list) · [All nurse practitioner jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Memphis](../cities/memphis-tn.md) (8), [Chattanooga](../cities/chattanooga-tn.md) (6)
+By city: [Memphis](../cities/memphis-tn.md) (8), [Chattanooga](../cities/chattanooga-tn.md) (6), [Nashville](../cities/nashville-tn.md) (5)
 
 Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/memphis-tn?utm_source=github&utm_medium=np-jobs-list) (38), [Nashville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/nashville-tn?utm_source=github&utm_medium=np-jobs-list) (29), [Knoxville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/knoxville-tn?utm_source=github&utm_medium=np-jobs-list) (13), [Chattanooga, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/chattanooga-tn?utm_source=github&utm_medium=np-jobs-list) (10), [Clarksville, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/clarksville-tn?utm_source=github&utm_medium=np-jobs-list) (9), [Jackson, TN](https://nursingjobs.now/occupations/nurse-practitioner/in/jackson-tn?utm_source=github&utm_medium=np-jobs-list) (6).
 
-**115 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $57.70 and $80.00, with $71.50 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/tennessee?utm_source=github&utm_medium=np-jobs-list).
+**115 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $57.70 and $80.00, with $71.50 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/tennessee?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locums NP - Obstetrics - Gynecology Position in Tennessee - Knoxville, TN](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-obstetrics-gynecology-position-in-tennessee-knoxville-tn?utm_source=github&utm_medium=np-jobs-list) | Knoxville, TN |  | Dec 2 |
 | Baptist Memorial Health Care | [RN-Nurse Practitioner Stroke](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nurse-practitioner-stroke?utm_source=github&utm_medium=np-jobs-list) | Memphis, TN |  | Sep 30 |
+| Complete Health Partners | [Nurse Practitioner (M-F only)](https://nursingjobs.now/jobs/complete-health-partners/nurse-practitioner-m-f-only?utm_source=github&utm_medium=np-jobs-list) | Nashville, TN |  | Sep 14 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Greeneville, Elizabethton and 1 more, TN |  | Dec 31 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner (part-time)](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Sweetwater, TN | $75-$100/hr | Dec 31 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Memphis and Knoxville, TN |  | Dec 31 |

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Indiana (2027)"
-description: "174 open nurse practitioner jobs in Indiana, at CVS Health, Parkview Health, Deaconess Health System and others, with the pay each posting states. Updated every day."
+description: "174 open nurse practitioner jobs in Indiana, at CVS Health, Deaconess Health System, Parkview Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Indiana (2027)
@@ -15,20 +15,15 @@ By city: [Indianapolis](../cities/indianapolis-in.md) (5)
 
 Every open job by city area, with pay and employers: [Chicago, IL](https://nursingjobs.now/occupations/nurse-practitioner/in/chicago-il?utm_source=github&utm_medium=np-jobs-list) (117), [Indianapolis, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/indianapolis-in?utm_source=github&utm_medium=np-jobs-list) (42), [Cincinnati, OH](https://nursingjobs.now/occupations/nurse-practitioner/in/cincinnati-oh?utm_source=github&utm_medium=np-jobs-list) (40), [Fort Wayne, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/fort-wayne-in?utm_source=github&utm_medium=np-jobs-list) (35), [Louisville, KY](https://nursingjobs.now/occupations/nurse-practitioner/in/louisville-ky?utm_source=github&utm_medium=np-jobs-list) (32), [Evansville, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/evansville-in?utm_source=github&utm_medium=np-jobs-list) (22), [South Bend, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/south-bend-in?utm_source=github&utm_medium=np-jobs-list) (13), [Lafayette, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/lafayette-in?utm_source=github&utm_medium=np-jobs-list) (10), [Terre Haute, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/terre-haute-in?utm_source=github&utm_medium=np-jobs-list) (8), [Bloomington, IN](https://nursingjobs.now/occupations/nurse-practitioner/in/bloomington-in?utm_source=github&utm_medium=np-jobs-list) (7).
 
-**174 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $64.50 and $80.00, with $65.87 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/indiana?utm_source=github&utm_medium=np-jobs-list).
+**174 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $64.50 and $80.00, with $65.87 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/indiana?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Nurse Practitioner - NP](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Valparaiso, West Lafayette and 8 more, IN | $37.66-$90.13/hr | Dec 31 |
 | CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Crown Point and Indianapolis, IN |  | Dec 30 |
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Indianapolis, IN | $78,331-$224,952/yr | Dec 29 |
 | Spero Health | [Addiction Medicine Nurse Practitioner](https://nursingjobs.now/jobs/spero-health/addiction-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Warsaw, Anderson and 5 more, IN |  | Dec 16 |
-| CVS Health | [Nurse Practitioner – NP Weekends](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np-weekends?utm_source=github&utm_medium=np-jobs-list) | Sellersburg and Bloomington, IN | $37.66 - $81.11/hour | Dec 14 |
-| CVS Health | [Nurse Practitioner - NP (Every Weekend)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np-every-weekend?utm_source=github&utm_medium=np-jobs-list) | Fishers, IN | $41.85 - $90.13/hour | Dec 11 |
-| CVS Health | [Nurse Practitioner - NP (P/T)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np-p-t?utm_source=github&utm_medium=np-jobs-list) | Greenfield, IN | $41.85 - $90.13/hour | Dec 11 |
 | CompHealth | [Locum Tenens Family Practice or Urgent Care Nurse Practitioner Opportunity in Indiana - Bloomington, IN](https://nursingjobs.now/jobs/comphealth/locum-tenens-family-practice-or-urgent-care-nurse-practitioner-opportunity-in-indiana?utm_source=github&utm_medium=np-jobs-list) | Bloomington, IN | $70-$90/hr | Dec 8 |
-| CVS Health | [NP - Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/np-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Columbus, IN | $37.66 - $81.11/hour | Dec 1 |
-| CVS Health | [Nurse Practitioner - NP (Part-Time)](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np-part-time?utm_source=github&utm_medium=np-jobs-list) | Fishers, IN | $41.85 - $90.13/hour | Nov 24 |
+| CVS Health | [Nurse Practitioner - NP](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-np?utm_source=github&utm_medium=np-jobs-list) | Valparaiso, West Lafayette and 8 more, IN | $37.66-$90.13/hr | Dec 31 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Plainfield, IN |  | Dec 31 |
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Urgent Care - Indianapolis, IN](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-urgent-care-indianapolis-in?utm_source=github&utm_medium=np-jobs-list) | Indianapolis, IN |  | Dec 30 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Lafayette, IN |  | Dec 30 |

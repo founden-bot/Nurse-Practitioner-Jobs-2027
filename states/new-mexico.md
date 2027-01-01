@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New Mexico (2027)"
-description: "96 open nurse practitioner jobs in New Mexico, at La Clinica de Familia, UNM Health, Thriveworks and others, with the pay each posting states. Updated every day."
+description: "96 open nurse practitioner jobs in New Mexico, at CompHealth, La Clinica de Familia, Thriveworks and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New Mexico (2027)
@@ -22,7 +22,6 @@ Every open job by city area, with pay and employers: [Albuquerque, NM](https://n
 | MedSource Consultants | [Gastroenterology Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/gastroenterology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Los Alamos, NM |  | Dec 29 |
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $78,331-$224,952/yr | Dec 29 |
 | CVS Health | [Part-Time Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/part-time-nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $87,035.00 - $187,460.00/year | Dec 18 |
-| Prairie Band, LLC & Subsidiaries | [Family Nurse Practitioner](https://nursingjobs.now/jobs/prairie-band-llc-and-subsidiaries/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Taos, NM |  | Dec 9 |
 | Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Job Opportunity in New Mexico - Albuquerque, NM](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-opportunity-in-new-mexico?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $105 - $120/hour | Nov 25 |
 | Weatherby Healthcare | [Locums NP - Neurosurgery Job in New Mexico - Albuquerque, NM](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neurosurgery-job-in-new-mexico-albuquerque-nm?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $85 - $115/hour | Jul 21 |
 | CompHealth | [Pediatric NP - Clinic & Hospital/Rural SW New Mexico - Perm w/Perks - Deming, NM](https://nursingjobs.now/jobs/comphealth/pediatric-np-clinic-hospital-rural-sw-new-mexico-perm-w-perks-deming-nm?utm_source=github&utm_medium=np-jobs-list) | Deming, NM |  | Jul 10 |
@@ -48,6 +47,7 @@ Every open job by city area, with pay and employers: [Albuquerque, NM](https://n
 | MedElite Group | [Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/medelite-group/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Roswell, NM | $90,000-$200,000/yr | Dec 14 |
 | Summit BHC | [Advanced Reg. Nurse Practitioner](https://nursingjobs.now/jobs/summit-bhc/advanced-reg-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Santa Teresa, NM |  | Dec 10 |
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Urgent Care - Pueblo of Acoma, NM](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-urgent-care-pueblo-of-acoma-nm?utm_source=github&utm_medium=np-jobs-list) | Pueblo of Acoma, NM |  | Dec 9 |
+| Prairie Band, LLC & Subsidiaries | [Family Nurse Practitioner](https://nursingjobs.now/jobs/prairie-band-llc-and-subsidiaries/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Taos, NM |  | Dec 9 |
 | Albuquerque Health Care for the Homeless | [Psychiatric Nurse Practitioner (Part Time)](https://nursingjobs.now/jobs/albuquerque-health-care-for-the-homeless/psychiatric-nurse-practitioner-part-time?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM | $64.9-$73.99/hr | Dec 8 |
 | UNM Health | [APRN Psych - Metropolitian Detention Center](https://nursingjobs.now/jobs/unm-health/aprn-psych-metropolitian-detention-center?utm_source=github&utm_medium=np-jobs-list) | Albuquerque, NM |  | Dec 8 |
 | Enhabit Home Health & Hospice | [Nurse Practitioner (NP) - Hospice - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/nurse-practitioner-np-hospice-prn?utm_source=github&utm_medium=np-jobs-list) | Las Cruces and Albuquerque, NM |  | Dec 4 |

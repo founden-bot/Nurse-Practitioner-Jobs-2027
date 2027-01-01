@@ -13,8 +13,8 @@ description: "5 open nurse practitioner jobs in Littleton, New Hampshire, with t
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| CompHealth | [Perm Primary Care Nurse Practitioner needed in New Hampshire - Work/Life Balance! - Littleton, NH](https://nursingjobs.now/jobs/comphealth/perm-primary-care-nurse-practitioner-needed-in-new-hampshire-work-life-balance-littleton?utm_source=github&utm_medium=np-jobs-list) |  | Oct 12 |
 | ConvenientMD | [Lead Family Nurse Practitioner (FNP) - Urgent Care](https://nursingjobs.now/jobs/convenientmd/lead-family-nurse-practitioner-fnp-urgent-care?utm_source=github&utm_medium=np-jobs-list) |  | Dec 15 |
 | Ammonoosuc Community Health Services | [Nurse Practitioner / APRN](https://nursingjobs.now/jobs/ammonoosuc-community-health-services/nurse-practitioner-aprn?utm_source=github&utm_medium=np-jobs-list) |  | Nov 23 |
 | North Country Healthcare | [Psychiatric Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/north-country-healthcare/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) |  | Nov 6 |
-| CompHealth | [Perm Primary Care Nurse Practitioner needed in New Hampshire - Work/Life Balance! - Littleton, NH](https://nursingjobs.now/jobs/comphealth/perm-primary-care-nurse-practitioner-needed-in-new-hampshire-work-life-balance-littleton?utm_source=github&utm_medium=np-jobs-list) |  | Oct 12 |
 | North Country Healthcare | [APRN (Per Diem)](https://nursingjobs.now/jobs/north-country-healthcare/aprn-per-diem?utm_source=github&utm_medium=np-jobs-list) |  | Sep 8 |
