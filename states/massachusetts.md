@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Massachusetts (2027)"
-description: "237 open nurse practitioner jobs in Massachusetts, at Beth Israel Lahey Health, MedSource Consultants, Mass General Brigham and others, with the pay each posting states. Updated every day."
+description: "237 open nurse practitioner jobs in Massachusetts, at MedSource Consultants, Boston Children's Hospital, Mass General Brigham and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Massachusetts (2027)

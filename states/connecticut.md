@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Connecticut (2027)"
-description: "58 open nurse practitioner jobs in Connecticut, at Allara Health, UConn Health Community Network Medical Group, Hartford HealthCare and others, with the pay each posting states. Updated every day."
+description: "58 open nurse practitioner jobs in Connecticut, at MedSource Consultants, UConn Health Community Network Medical Group, Allara Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Connecticut (2027)

@@ -1,11 +1,11 @@
 ---
 title: "Family Nurse Practitioner (FNP) Jobs (2027)"
-description: "80 open jobs whose title says family nurse practitioner (FNP), with the place and the pay each posting states. Updated every day."
+description: "79 open jobs whose title says family nurse practitioner (FNP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Family Nurse Practitioner (FNP) Jobs (2027)
 
-**80 open jobs whose title names this work, in 40 states and Washington, DC. Updated Dec 31, 2026.**
+**79 open jobs whose title names this work, in 40 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -24,7 +24,6 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Weatherby Healthcare | [Locum Tenens NP - Family Practice Position in California - Visalia, CA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-family-practice-position-in-california-visalia-ca?utm_source=github&utm_medium=np-jobs-list) | Visalia, CA |  | Dec 4 |
 | Weatherby Healthcare | [Locum Tenens NP - Family Practice Job in Virginia - Fredericksburg, VA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-family-practice-job-in-virginia-fredericksburg-va?utm_source=github&utm_medium=np-jobs-list) | Fredericksburg, VA | $70 - $90/hour | Dec 2 |
 | Weatherby Healthcare | [Locums NP - Family Practice Position in California - Porterville, CA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-family-practice-position-in-california-porterville-ca?utm_source=github&utm_medium=np-jobs-list) | Porterville, CA | $70 - $90/hour | Nov 17 |
-| Weatherby Healthcare | [Locums NP - Family Practice Opportunity in California - Ceres, CA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-family-practice-opportunity-in-california-ceres-ca?utm_source=github&utm_medium=np-jobs-list) | Ceres, CA | $70 - $90/hour | Oct 22 |
 | Weatherby Healthcare | [Locums NP - Family Practice Opportunity in California - Visalia, CA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-family-practice-opportunity-in-california-visalia-ca?utm_source=github&utm_medium=np-jobs-list) | Visalia, CA | $70 - $90/hour | Sep 23 |
 | Astrya Global | [Advanced Practice - Family Nurse Practitioner (FNP)](https://nursingjobs.now/jobs/astrya-global/advanced-practice-family-nurse-practitioner-fnp?utm_source=github&utm_medium=np-jobs-list) | California |  | Dec 30 |
 | Astrya Global | [Locum Advanced Practice - Family Nurse Practitioner (FNP)](https://nursingjobs.now/jobs/astrya-global/locum-advanced-practice-family-nurse-practitioner-fnp?utm_source=github&utm_medium=np-jobs-list) | San Marcos, CA |  | Dec 30 |

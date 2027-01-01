@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Kentucky (2027)"
-description: "96 open nurse practitioner jobs in Kentucky, at UnitedHealth Group, Fast Pace Health, Deaconess Health System and others, with the pay each posting states. Updated every day."
+description: "96 open nurse practitioner jobs in Kentucky, at UofL Health, Deaconess Health System, Fast Pace Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Kentucky (2027)

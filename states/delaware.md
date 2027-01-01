@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Delaware (2027)"
-description: "32 open nurse practitioner jobs in Delaware, at Allara Health, ChristianaCare, Bayhealth and others, with the pay each posting states. Updated every day."
+description: "32 open nurse practitioner jobs in Delaware, at Supportive Care, Allara Health, ChristianaCare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Delaware (2027)
@@ -19,6 +19,7 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Job in Delaware - Lewes, DE](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-job-in-delaware-lewes-de?utm_source=github&utm_medium=np-jobs-list) | Lewes, DE | $80 - $115/hour | Aug 11 |
 | ChristianaCare | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/christianacare/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Newark, DE | $125,361.00 - $161,327.00/year | Apr 21 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Dover, DE |  | Dec 30 |
 | Premise Health | [Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Selbyville, DE |  | Dec 30 |
@@ -44,6 +45,5 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | AccentCare | [Nurse Practitioner, Palliative Care Part-Time](https://nursingjobs.now/jobs/accentcare/nurse-practitioner-palliative-care-part-time?utm_source=github&utm_medium=np-jobs-list) | Newark, DE | $55.00 - $63.00/hour | Nov 25 |
 | Nemours Children's Health | [Pediatric Nurse Practitioner - Eisenberg Elementary](https://nursingjobs.now/jobs/nemours/pediatric-nurse-practitioner-eisenberg-elementary?utm_source=github&utm_medium=np-jobs-list) | Wilmington, DE |  | Nov 10 |
 | Westside Family Healthcare | [Family Nurse Practitioner](https://nursingjobs.now/jobs/westside-family-healthcare/family-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Wilmington and Dover, DE |  | Aug 25 |
-| Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Job in Delaware - Lewes, DE](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-job-in-delaware-lewes-de?utm_source=github&utm_medium=np-jobs-list) | Lewes, DE | $80 - $115/hour | Aug 11 |
 | Talkiatry | [Remote Psychiatric Nurse Practitioner (PMHNP) - Delaware](https://nursingjobs.now/jobs/talkiatry/remote-psychiatric-nurse-practitioner-pmhnp-delaware?utm_source=github&utm_medium=np-jobs-list) | Dover, DE | $180K - $215K | Mar 20 |
 

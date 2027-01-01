@@ -1,11 +1,11 @@
 ---
 title: "Acute Care Nurse Practitioner (ACNP) Jobs (2027)"
-description: "60 open jobs whose title says acute care nurse practitioner (ACNP), with the place and the pay each posting states. Updated every day."
+description: "61 open jobs whose title says acute care nurse practitioner (ACNP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Acute Care Nurse Practitioner (ACNP) Jobs (2027)
 
-**60 open jobs whose title names this work, in 37 states and Washington, DC. Updated Dec 31, 2026.**
+**61 open jobs whose title names this work, in 38 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -21,7 +21,9 @@ Every open job by city area, with pay and employers: [Houston, TX](https://nursi
 | University Health System - San Antonio | [Nurse Practitioner - Cardiovascular ICU](https://nursingjobs.now/jobs/university-health-system-san-antonio/nurse-practitioner-cardiovascular-icu?utm_source=github&utm_medium=np-jobs-list) | San Antonio, TX | $52.88-$79.33/hr | Dec 2 |
 | Weatherby Healthcare | [Locum Tenens NP - Hospitalist Position in Virginia - Lexington, VA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-hospitalist-position-in-virginia-lexington-va?utm_source=github&utm_medium=np-jobs-list) | Lexington, VA | $75 - $100/hour | Nov 19 |
 | Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in South Carolina - Beaufort, SC](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-south-carolina-beaufort-sc?utm_source=github&utm_medium=np-jobs-list) | Beaufort, SC | $75 - $100/hour | Nov 11 |
+| Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Opportunity in Pennsylvania - Scranton, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-opportunity-in-pennsylvania-scranton-pa?utm_source=github&utm_medium=np-jobs-list) | Scranton, PA | $80 - $115/hour | Oct 14 |
 | Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Job in Connecticut - Middletown, CT](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-job-in-connecticut-middletown-ct?utm_source=github&utm_medium=np-jobs-list) | Middletown, CT | $80 - $115/hour | Oct 7 |
+| Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Job in Delaware - Lewes, DE](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-job-in-delaware-lewes-de?utm_source=github&utm_medium=np-jobs-list) | Lewes, DE | $80 - $115/hour | Aug 11 |
 | Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in Kentucky - Owensboro, KY](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-kentucky-owensboro-ky?utm_source=github&utm_medium=np-jobs-list) | Owensboro, KY |  | Jan 29, 2026 |
 | Astrya Global | [Locum Advanced Practice - Acute Care Nurse Practitioner (ACNP)](https://nursingjobs.now/jobs/astrya-global/locum-advanced-practice-acute-care-nurse-practitioner-acnp?utm_source=github&utm_medium=np-jobs-list) | Fond du Lac, WI |  | Dec 30 |
 | Houston Methodist | [Lead Nurse Practitioner Acute Care - Lung Transplant (Medical Center) - Houston, TX](https://nursingjobs.now/jobs/houston-methodist/lead-nurse-practitioner-acute-care-lung-transplant-medical-center-houston-tx?utm_source=github&utm_medium=np-jobs-list) | Houston, TX |  | Dec 30 |
@@ -69,7 +71,6 @@ Every open job by city area, with pay and employers: [Houston, TX](https://nursi
 | Trinity Health | [Nurse Practitioner – Hospitalist – Newton - $10,000 Starting Bonus!](https://nursingjobs.now/jobs/trinity-health/nurse-practitioner-hospitalist-newton-10-000-starting-bonus?utm_source=github&utm_medium=np-jobs-list) | Des Moines, IA |  | Nov 10 |
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Hospital Medicine - Denver, CO](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-hospital-medicine-denver-co?utm_source=github&utm_medium=np-jobs-list) | Denver, CO | $90.00-$95.00 per hour | Nov 3 |
 | Sound Physicians | [Critical Care Acute Care Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/critical-care-acute-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Great Falls, MT |  | Sep 18 |
-| Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Job in Delaware - Lewes, DE](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-job-in-delaware-lewes-de?utm_source=github&utm_medium=np-jobs-list) | Lewes, DE | $80 - $115/hour | Aug 11 |
 | Weatherby Healthcare | [Locums NP - Hospitalist Opportunity in Montana - Great Falls, MT](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-hospitalist-opportunity-in-montana-great-falls-mt?utm_source=github&utm_medium=np-jobs-list) | Great Falls, MT |  | Jul 7 |
 | Medical Edge Recruitment | [Nurse Practitioner – Post Acute Care / Oklahoma City, OK / SNF Rounding - Oklahoma City, OK](https://nursingjobs.now/jobs/medical-edge-recruitment/nurse-practitioner-post-acute-care-oklahoma-city-ok-snf-rounding-oklahoma-city-ok?utm_source=github&utm_medium=np-jobs-list) | Oklahoma City, OK |  | Jun 3 |
 | Southeast Health | [Nurse Practitioner: Critical Care Intensivist](https://nursingjobs.now/jobs/southeast-health/nurse-practitioner-critical-care-intensivist?utm_source=github&utm_medium=np-jobs-list) | Alabama |  | May 12 |

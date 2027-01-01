@@ -1,11 +1,11 @@
 ---
 title: "Neonatal Nurse Practitioner (NNP) Jobs (2027)"
-description: "46 open jobs whose title says neonatal nurse practitioner (NNP), with the place and the pay each posting states. Updated every day."
+description: "47 open jobs whose title says neonatal nurse practitioner (NNP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Neonatal Nurse Practitioner (NNP) Jobs (2027)
 
-**46 open jobs whose title names this work, in 21 states. Updated Dec 31, 2026.**
+**47 open jobs whose title names this work, in 22 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -17,6 +17,7 @@ Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locum Tenens NP - Neonatology Opportunity in Pennsylvania - Hershey, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-opportunity-in-pennsylvania-hershey-pa?utm_source=github&utm_medium=np-jobs-list) | Hershey, PA |  | Dec 17 |
 | Weatherby Healthcare | [Locum Tenens NP - Neonatology Job in Nevada - Reno, NV](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-job-in-nevada-reno-nv?utm_source=github&utm_medium=np-jobs-list) | Reno, NV | $80 - $90/hour | Dec 7 |
+| Weatherby Healthcare | [Locum Tenens NP - Neonatology Position in Arizona - Tucson, AZ](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-position-in-arizona-tucson-az?utm_source=github&utm_medium=np-jobs-list) | Tucson, AZ | $80 - $105/hour | Oct 13 |
 | Cross Country Healthcare | [Locum Tenens Nurse Practitioner - Neonatal - Spartanburg, SC](https://nursingjobs.now/jobs/cross-country-healthcare/locum-tenens-nurse-practitioner-neonatal-spartanburg-sc?utm_source=github&utm_medium=np-jobs-list) | Spartanburg, SC |  | Dec 30 |
 | OneStaff Medical | [Travel Locum Tenens / Neonatology (NNP) - Fort Mill, SC](https://nursingjobs.now/jobs/onestaff-medical/travel-locum-tenens-neonatology-nnp-fort-mill-sc?utm_source=github&utm_medium=np-jobs-list) | Fort Mill, SC | $4094.65/wk | Dec 28 |
 | OneStaff Medical | [Travel Locum Tenens / Neonatology (NNP) - Spartanburg, SC](https://nursingjobs.now/jobs/onestaff-medical/travel-locum-tenens-neonatology-nnp-spartanburg-sc?utm_source=github&utm_medium=np-jobs-list) | Spartanburg, SC | $4487.85/wk | Dec 28 |

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in California (2027)"
-description: "337 open nurse practitioner jobs in California, at Weatherby Healthcare, LifeStance Health, TinkBird Healthcare Staffing and others, with the pay each posting states. Updated every day."
+description: "337 open nurse practitioner jobs in California, at Weatherby Healthcare, LifeStance Health, Astrya Global and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in California (2027)
@@ -13,7 +13,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Every open job by city area, with pay and employers: [Los Angeles, CA](https://nursingjobs.now/occupations/nurse-practitioner/in/los-angeles-ca?utm_source=github&utm_medium=np-jobs-list) (91), [San Francisco-Oakland, CA](https://nursingjobs.now/occupations/nurse-practitioner/in/san-francisco-oakland-ca?utm_source=github&utm_medium=np-jobs-list) (56), [Riverside, CA](https://nursingjobs.now/occupations/nurse-practitioner/in/riverside-ca?utm_source=github&utm_medium=np-jobs-list) (27), [Fresno, CA](https://nursingjobs.now/occupations/nurse-practitioner/in/fresno-ca?utm_source=github&utm_medium=np-jobs-list) (20), [San Diego, CA](https://nursingjobs.now/occupations/nurse-practitioner/in/san-diego-ca?utm_source=github&utm_medium=np-jobs-list) (19), [San Jose, CA](https://nursingjobs.now/occupations/nurse-practitioner/in/san-jose-ca?utm_source=github&utm_medium=np-jobs-list) (17), [Sacramento, CA](https://nursingjobs.now/occupations/nurse-practitioner/in/sacramento-ca?utm_source=github&utm_medium=np-jobs-list) (15), [Modesto, CA](https://nursingjobs.now/occupations/nurse-practitioner/in/modesto-ca?utm_source=github&utm_medium=np-jobs-list) (14), [Visalia, CA](https://nursingjobs.now/occupations/nurse-practitioner/in/visalia-ca?utm_source=github&utm_medium=np-jobs-list) (13), [Santa Cruz, CA](https://nursingjobs.now/occupations/nurse-practitioner/in/santa-cruz-ca?utm_source=github&utm_medium=np-jobs-list) (7).
 
-**337 open in California. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $82.50 and $113.89, with $98.95 in the middle. The 53 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/california?utm_source=github&utm_medium=np-jobs-list).
+**337 open in California. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $82.50 and $113.89, with $98.95 in the middle. The 51 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/california?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -26,8 +26,6 @@ Every open job by city area, with pay and employers: [Los Angeles, CA](https://n
 | Weatherby Healthcare | [Locum Tenens NP - Pediatrics Job in California - Visalia, CA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-pediatrics-job-in-california-visalia-ca?utm_source=github&utm_medium=np-jobs-list) | Visalia, CA |  | Dec 2 |
 | Weatherby Healthcare | [Locums NP - Endocrinology Opportunity in California - Greenbrae, CA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-endocrinology-opportunity-in-california-greenbrae-ca?utm_source=github&utm_medium=np-jobs-list) | Greenbrae, CA | $75 - $95/hour | Dec 1 |
 | Weatherby Healthcare | [Locums NP - Family Practice Position in California - Porterville, CA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-family-practice-position-in-california-porterville-ca?utm_source=github&utm_medium=np-jobs-list) | Porterville, CA | $70 - $90/hour | Nov 17 |
-| Weatherby Healthcare | [Locums NP - Family Practice Opportunity in California - Ceres, CA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-family-practice-opportunity-in-california-ceres-ca?utm_source=github&utm_medium=np-jobs-list) | Ceres, CA | $70 - $90/hour | Oct 22 |
-| Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Job in California - Berkeley, CA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-in-california-berkeley-ca?utm_source=github&utm_medium=np-jobs-list) | Berkeley, CA | $95 - $125/hour | Oct 16 |
 | Weatherby Healthcare | [Locums NP - Family Practice Opportunity in California - Visalia, CA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-family-practice-opportunity-in-california-visalia-ca?utm_source=github&utm_medium=np-jobs-list) | Visalia, CA | $70 - $90/hour | Sep 23 |
 | OneOncology | [Nurse Practitioner - Medical Oncology Associates of San Diego](https://nursingjobs.now/jobs/oneoncology/nurse-practitioner-medical-oncology-associates-of-san-diego?utm_source=github&utm_medium=np-jobs-list) | San Diego, CA | $140,000 - $145,000/year | Jun 26 |
 | Compassus | [Palliative Care Nurse Practitioner](https://nursingjobs.now/jobs/compassus/palliative-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Napa, CA |  | Dec 31 |

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Iowa (2027)"
-description: "55 open nurse practitioner jobs in Iowa, at Trinity Health, UnitedHealth Group, University of Iowa Health Care and others, with the pay each posting states. Updated every day."
+description: "55 open nurse practitioner jobs in Iowa, at UnitedHealth Group, Weatherby Healthcare, ChildServe and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Iowa (2027)

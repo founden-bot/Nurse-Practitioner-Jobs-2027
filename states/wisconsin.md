@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Wisconsin (2027)"
-description: "74 open nurse practitioner jobs in Wisconsin, at Weatherby Healthcare, Mercyhealth, Marathon Health and others, with the pay each posting states. Updated every day."
+description: "74 open nurse practitioner jobs in Wisconsin, at Weatherby Healthcare, Marathon Health, Mercyhealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Wisconsin (2027)
@@ -15,15 +15,14 @@ By city: [Milwaukee](../cities/milwaukee-wi.md) (5)
 
 Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/nurse-practitioner/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=np-jobs-list) (35), [Milwaukee, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/milwaukee-wi?utm_source=github&utm_medium=np-jobs-list) (19), [Janesville, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/janesville-wi?utm_source=github&utm_medium=np-jobs-list) (12), [Madison, WI](https://nursingjobs.now/occupations/nurse-practitioner/in/madison-wi?utm_source=github&utm_medium=np-jobs-list) (8).
 
-**74 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $63.83 and $85.63, with $74.50 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/wisconsin?utm_source=github&utm_medium=np-jobs-list).
+**74 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $63.83 and $85.63, with $74.50 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/wisconsin?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Spero Health | [Addiction Medicine Nurse Practitioner](https://nursingjobs.now/jobs/spero-health/addiction-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Janesville, WI |  | Dec 16 |
 | Weatherby Healthcare | [Locums NP - Emergency Medicine Opportunity in Wisconsin - Medford, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-opportunity-in-wisconsin-medford-wi?utm_source=github&utm_medium=np-jobs-list) | Medford, WI | $75 - $121/hour | Nov 9 |
-| Weatherby Healthcare | [Locums NP - Emergency Medicine Opportunity in Wisconsin - Rhinelander, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-opportunity-in-wisconsin-rhinelander-wi?utm_source=github&utm_medium=np-jobs-list) | Rhinelander, WI | $75 - $121/hour | Oct 22 |
-| Weatherby Healthcare | [Locums NP - Neurosurgery Position in Wisconsin - Wausau, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neurosurgery-position-in-wisconsin-wausau-wi?utm_source=github&utm_medium=np-jobs-list) | Wausau, WI | $90 - $119/hour | Oct 20 |
-| Weatherby Healthcare | [Locums NP - Urgent Care Job in Wisconsin - Rhinelander, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-urgent-care-job-in-wisconsin-rhinelander-wi?utm_source=github&utm_medium=np-jobs-list) | Rhinelander, WI | $75 - $95/hour | Feb 6, 2026 |
+| Weatherby Healthcare | [Locum Tenens NP - Urology Position in Wisconsin - Marshfield, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-urology-position-in-wisconsin-marshfield-wi?utm_source=github&utm_medium=np-jobs-list) | Marshfield, WI | $75 - $100/hour | Oct 13 |
+| Weatherby Healthcare | [Locums NP - Emergency Medicine Position in Wisconsin - Marshfield, WI](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-emergency-medicine-position-in-wisconsin-marshfield-wi?utm_source=github&utm_medium=np-jobs-list) | Marshfield, WI | $75 - $121/hour | Sep 2 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Platteville,WI](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-platteville-wi?utm_source=github&utm_medium=np-jobs-list) | Platteville, WI |  | Sep 23, 2025 |
 | Astrya Global | [Locum Advanced Practice - Acute Care Nurse Practitioner (ACNP)](https://nursingjobs.now/jobs/astrya-global/locum-advanced-practice-acute-care-nurse-practitioner-acnp?utm_source=github&utm_medium=np-jobs-list) | Fond du Lac, WI |  | Dec 30 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Mukwonago, WI | $118,000-$164,000/yr | Dec 30 |

@@ -13,6 +13,7 @@ description: "15 open nurse practitioner jobs in St. Louis, Missouri, with the p
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Mercy | [Advanced Nurse practitioner - Genetic Testing - Mercy St. Louis Pratt Cancer Center](https://nursingjobs.now/jobs/mercy/advanced-nurse-practitioner-genetic-testing-mercy-st-louis-pratt-cancer-center?utm_source=github&utm_medium=np-jobs-list) |  | Dec 10 |
 | Astrya Global | [Locum Advanced Practice - Surgical Nurse Practitioner (SNP)](https://nursingjobs.now/jobs/astrya-global/locum-advanced-practice-surgical-nurse-practitioner-snp?utm_source=github&utm_medium=np-jobs-list) |  | Dec 30 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | $118,000-$164,000/yr | Dec 30 |
 | UnitedHealth Group | [Telepsychiatry Behavioral Health Nurse Practitioner (PMHNP) - Missouri licensure required](https://nursingjobs.now/jobs/unitedhealth-group/telepsychiatry-behavioral-health-nurse-practitioner-pmhnp-missouri-licensure-required?utm_source=github&utm_medium=np-jobs-list) |  | Dec 29 |
@@ -27,4 +28,3 @@ description: "15 open nurse practitioner jobs in St. Louis, Missouri, with the p
 | Total Access Urgent Care | [Nurse Practitioner - St. Louis, MO / $5000 Sign On Bonus](https://nursingjobs.now/jobs/total-access-urgent-care/nurse-practitioner-st-louis-mo-5000-sign-on-bonus?utm_source=github&utm_medium=np-jobs-list) |  | Dec 14 |
 | Marathon Health | [Family Nurse Practitioner - St. Louis, MO](https://nursingjobs.now/jobs/marathon-health/family-nurse-practitioner-st-louis-mo?utm_source=github&utm_medium=np-jobs-list) | $0125,000 - $160,000/yr | Dec 11 |
 | Marathon Health | [PRN Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | $52-$77/hr | Dec 11 |
-| Mercy | [Advanced Nurse practitioner - Genetic Testing - Mercy St. Louis Pratt Cancer Center](https://nursingjobs.now/jobs/mercy/advanced-nurse-practitioner-genetic-testing-mercy-st-louis-pratt-cancer-center?utm_source=github&utm_medium=np-jobs-list) |  | Dec 10 |

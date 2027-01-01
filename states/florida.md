@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Florida (2027)"
-description: "335 open nurse practitioner jobs in Florida, at University of Miami, Aviata Health Group, Optigy Group and others, with the pay each posting states. Updated every day."
+description: "335 open nurse practitioner jobs in Florida, at Aviata Health Group, Optigy Group, University of Miami and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Florida (2027)

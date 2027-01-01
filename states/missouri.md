@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Missouri (2027)"
-description: "169 open nurse practitioner jobs in Missouri, at UnitedHealth Group, BJC HealthCare, Comprehensive Rehab Consultants and others, with the pay each posting states. Updated every day."
+description: "169 open nurse practitioner jobs in Missouri, at UnitedHealth Group, BJC HealthCare, CVS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Missouri (2027)
@@ -19,6 +19,7 @@ Every open job by city area, with pay and employers: [St. Louis, MO](https://nur
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [Advanced Nurse practitioner - Genetic Testing - Mercy St. Louis Pratt Cancer Center](https://nursingjobs.now/jobs/mercy/advanced-nurse-practitioner-genetic-testing-mercy-st-louis-pratt-cancer-center?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO |  | Dec 10 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Columbia, MO](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-columbia-mo?utm_source=github&utm_medium=np-jobs-list) | Columbia, MO |  | Nov 9 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Jefferson City, MO](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-jefferson-city-mo?utm_source=github&utm_medium=np-jobs-list) | Jefferson City, MO |  | Oct 7 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Blue Springs, Independence and 1 more, MO |  | Dec 30 |
@@ -60,5 +61,4 @@ Every open job by city area, with pay and employers: [St. Louis, MO](https://nur
 | Washington University in St. Louis | [Nurse Practitioner - Pediatric Allergy & Pulmonary Medicine](https://nursingjobs.now/jobs/washington-university-in-st-louis/nurse-practitioner-pediatric-allergy-pulmonary-medicine?utm_source=github&utm_medium=np-jobs-list) | Missouri | $97,000.00 - $174,600.00/year | Dec 14 |
 | Marathon Health | [Family Nurse Practitioner - St. Louis, MO](https://nursingjobs.now/jobs/marathon-health/family-nurse-practitioner-st-louis-mo?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO | $0125,000 - $160,000/yr | Dec 11 |
 | Marathon Health | [PRN Nurse Practitioner](https://nursingjobs.now/jobs/marathon-health/prn-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO | $52-$77/hr | Dec 11 |
-| Mercy | [Advanced Nurse practitioner - Genetic Testing - Mercy St. Louis Pratt Cancer Center](https://nursingjobs.now/jobs/mercy/advanced-nurse-practitioner-genetic-testing-mercy-st-louis-pratt-cancer-center?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO |  | Dec 10 |
 

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Pennsylvania (2027)"
-description: "247 open nurse practitioner jobs in Pennsylvania, at UnitedHealth Group, Allegheny Health Network, Jefferson Health and others, with the pay each posting states. Updated every day."
+description: "247 open nurse practitioner jobs in Pennsylvania, at CVS Health, Allegheny Health Network, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Pennsylvania (2027)
@@ -15,12 +15,13 @@ By city: [Philadelphia](../cities/philadelphia-pa.md) (9)
 
 Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) (110), [Harrisburg, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/harrisburg-pa?utm_source=github&utm_medium=np-jobs-list) (63), [Pittsburgh, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/pittsburgh-pa?utm_source=github&utm_medium=np-jobs-list) (36), [Scranton, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/scranton-pa?utm_source=github&utm_medium=np-jobs-list) (18), [Allentown, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/allentown-pa?utm_source=github&utm_medium=np-jobs-list) (17), [Lancaster, PA](https://nursingjobs.now/occupations/nurse-practitioner/in/lancaster-pa?utm_source=github&utm_medium=np-jobs-list) (8).
 
-**247 open in Pennsylvania. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $64.50 and $92.50, with $70.00 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/pennsylvania?utm_source=github&utm_medium=np-jobs-list).
+**247 open in Pennsylvania. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $64.50 and $92.50, with $70.00 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/pennsylvania?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locum Tenens NP - Neonatology Opportunity in Pennsylvania - Hershey, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-opportunity-in-pennsylvania-hershey-pa?utm_source=github&utm_medium=np-jobs-list) | Hershey, PA |  | Dec 17 |
 | Weatherby Healthcare | [Locums NP - Pediatric Hospitalist Job Opportunity in Pennsylvania - Philadelphia, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-pediatric-hospitalist-job-opportunity-in-pennsylvania-philadelphia-pa?utm_source=github&utm_medium=np-jobs-list) | Philadelphia, PA | $70 - $90/hour | Dec 2 |
+| Weatherby Healthcare | [Locum Tenens NP - Critical Care/Intensive Care Opportunity in Pennsylvania - Scranton, PA](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-critical-care-intensive-care-opportunity-in-pennsylvania-scranton-pa?utm_source=github&utm_medium=np-jobs-list) | Scranton, PA | $80 - $115/hour | Oct 14 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Johnstown, Lewisburg and 1 more, PA |  | Dec 30 |
 | Astrya Global | [Locum Advanced Practice - Surgical Nurse Practitioner (SNP)](https://nursingjobs.now/jobs/astrya-global/locum-advanced-practice-surgical-nurse-practitioner-snp?utm_source=github&utm_medium=np-jobs-list) | Lebanon, PA |  | Dec 30 |
 | TinkBird Healthcare Staffing | [Nurse Practitioner - Family Practice](https://nursingjobs.now/jobs/tinkbird-healthcare-staffing/nurse-practitioner-family-practice?utm_source=github&utm_medium=np-jobs-list) | Reading, PA |  | Dec 30 |

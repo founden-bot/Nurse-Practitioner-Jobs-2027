@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in North Carolina (2027)"
-description: "147 open nurse practitioner jobs in North Carolina, at Weatherby Healthcare, Thriveworks, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "147 open nurse practitioner jobs in North Carolina, at Weatherby Healthcare, UnitedHealth Group, MedSource Consultants and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in North Carolina (2027)
@@ -15,7 +15,7 @@ By city: [Rocky Mount](../cities/rocky-mount-nc.md) (5)
 
 Every open job by city area, with pay and employers: [Virginia Beach, VA](https://nursingjobs.now/occupations/nurse-practitioner/in/virginia-beach-va?utm_source=github&utm_medium=np-jobs-list) (38), [Charlotte, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/charlotte-nc?utm_source=github&utm_medium=np-jobs-list) (36), [Greensboro, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/greensboro-nc?utm_source=github&utm_medium=np-jobs-list) (17), [Hickory, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/hickory-nc?utm_source=github&utm_medium=np-jobs-list) (15), [Raleigh, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/raleigh-nc?utm_source=github&utm_medium=np-jobs-list) (13), [Durham, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/durham-nc?utm_source=github&utm_medium=np-jobs-list) (7), [Asheville, NC](https://nursingjobs.now/occupations/nurse-practitioner/in/asheville-nc?utm_source=github&utm_medium=np-jobs-list) (6).
 
-**147 open in North Carolina. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $63.75 and $88.75, with $82.50 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/north-carolina?utm_source=github&utm_medium=np-jobs-list).
+**147 open in North Carolina. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $63.75 and $88.75, with $82.50 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/north-carolina?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -23,7 +23,6 @@ Every open job by city area, with pay and employers: [Virginia Beach, VA](https:
 | Weatherby Healthcare | [Locum Tenens NP - Urgent Care Job Opportunity in North Carolina - Rocky Mount, NC](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-urgent-care-job-opportunity-in-north-carolina-rocky-mount-nc?utm_source=github&utm_medium=np-jobs-list) | Rocky Mount, NC | $75 - $95/hour | Nov 19 |
 | Weatherby Healthcare | [Locums NP - Urgent Care Job Opportunity in North Carolina - Rocky Mount, NC](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-urgent-care-job-opportunity-in-north-carolina-rocky-mount-nc?utm_source=github&utm_medium=np-jobs-list) | Rocky Mount, NC | $75 - $95/hour | Nov 19 |
 | Weatherby Healthcare | [Locum Tenens NP - Emergency Medicine Position in North Carolina - Nags Head, NC](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-emergency-medicine-position-in-north-carolina-nags-head-nc?utm_source=github&utm_medium=np-jobs-list) | Nags Head, NC | $75 - $121/hour | Nov 11 |
-| Weatherby Healthcare | [Locums NP - Neurosurgery Job in North Carolina - Pinehurst, NC](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-neurosurgery-job-in-north-carolina-pinehurst-nc?utm_source=github&utm_medium=np-jobs-list) | Pinehurst, NC | $90 - $119/hour | Nov 6 |
 | Sound Physicians | [Emergency Medicine Nurse Practitioner](https://nursingjobs.now/jobs/sound-physicians/emergency-medicine-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Louisburg, NC |  | Sep 22 |
 | Comprehensive Rehab Consultants | [Primary Care Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/primary-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Rocky Mount and Tarboro, NC | $120,000-$130,000/yr | Dec 30 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Fayetteville, New Bern and 1 more, NC |  | Dec 30 |

@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New Mexico (2027)"
-description: "89 open nurse practitioner jobs in New Mexico, at Thriveworks, La Clinica de Familia, UNM Health and others, with the pay each posting states. Updated every day."
+description: "89 open nurse practitioner jobs in New Mexico, at CorrHealth, Weatherby Healthcare, UNM Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New Mexico (2027)

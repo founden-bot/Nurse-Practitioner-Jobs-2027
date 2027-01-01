@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Nevada (2027)"
-description: "38 open nurse practitioner jobs in Nevada, at Allara Health, Premise Health, Universal Health Services and others, with the pay each posting states. Updated every day."
+description: "38 open nurse practitioner jobs in Nevada, at Keck Medicine of USC, Allara Health, Marathon Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Nevada (2027)

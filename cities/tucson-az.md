@@ -1,11 +1,11 @@
 ---
 title: "Nurse Practitioner Jobs in Tucson, AZ (2027)"
-description: "12 open nurse practitioner jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
+description: "13 open nurse practitioner jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Tucson, AZ (2027)
 
-**12 open nurse practitioner jobs in Tucson, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 68 nurse practitioner jobs in the Tucson, AZ area](https://nursingjobs.now/occupations/nurse-practitioner/in/tucson-az?utm_source=github&utm_medium=np-jobs-list).
+**13 open nurse practitioner jobs in Tucson, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 68 nurse practitioner jobs in the Tucson, AZ area](https://nursingjobs.now/occupations/nurse-practitioner/in/tucson-az?utm_source=github&utm_medium=np-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -14,6 +14,7 @@ description: "12 open nurse practitioner jobs in Tucson, Arizona, with the pay e
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Optigy Group | [Nurse Practitioner in Tucson, AZ Making over $140k - Tucson, AZ](https://nursingjobs.now/jobs/optigy-group/nurse-practitioner-in-tucson-az-making-over-140k-tucson-az?utm_source=github&utm_medium=np-jobs-list) |  | Dec 24 |
+| Weatherby Healthcare | [Locum Tenens NP - Neonatology Position in Arizona - Tucson, AZ](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-neonatology-position-in-arizona-tucson-az?utm_source=github&utm_medium=np-jobs-list) | $80 - $105/hour | Oct 13 |
 | CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) |  | Dec 30 |
 | DaVita | [Nurse Practitioner](https://nursingjobs.now/jobs/davita/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | $118,000-$164,000/yr | Dec 30 |
 | CVS Health | [Nurse Practitioner, Advanced Practice Provider](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner-advanced-practice-provider?utm_source=github&utm_medium=np-jobs-list) | $78,331-$224,952/yr | Dec 29 |

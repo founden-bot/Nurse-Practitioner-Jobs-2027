@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Mississippi (2027)"
-description: "65 open nurse practitioner jobs in Mississippi, at UnitedHealth Group, Singing River Health System, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
+description: "65 open nurse practitioner jobs in Mississippi, at UnitedHealth Group, University of Mississippi Medical Center, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Mississippi (2027)

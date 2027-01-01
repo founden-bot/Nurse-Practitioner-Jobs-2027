@@ -13,6 +13,7 @@ description: "Open nurse practitioner jobs at UnitedHealth Group, with the pay e
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Palliative Nurse Practitioner (NP) Part-Time](https://nursingjobs.now/jobs/unitedhealth-group/palliative-nurse-practitioner-np-part-time?utm_source=github&utm_medium=np-jobs-list) | Hackensack, NJ | $70 - $75 per hour | Dec 29 |
 | [Palliative Care Nurse Practitioner](https://nursingjobs.now/jobs/unitedhealth-group/palliative-care-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Alexandria and Opelousas, LA |  | Dec 15 |
 | [Full-time HouseCalls Nurse Practitioner - Bexar and Medina Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-bexar-and-medina-counties-tx?utm_source=github&utm_medium=np-jobs-list) | San Antonio, TX |  | Dec 30 |
 | [Full-time HouseCalls Nurse Practitioner - Dallas and Ellis Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-dallas-and-ellis-counties-tx?utm_source=github&utm_medium=np-jobs-list) | Dallas, TX |  | Dec 30 |
@@ -35,7 +36,6 @@ description: "Open nurse practitioner jobs at UnitedHealth Group, with the pay e
 | [HouseCalls - Nurse Practitioner - Crenshaw and Covington Counties-AL](https://nursingjobs.now/jobs/unitedhealth-group/housecalls-nurse-practitioner-crenshaw-and-covington-counties-al?utm_source=github&utm_medium=np-jobs-list) | Andalusia, AL |  | Dec 29 |
 | [HouseCalls - Part Time - Nurse Practitioner - Bell, Clay, and Harlan Counties-KY](https://nursingjobs.now/jobs/unitedhealth-group/housecalls-part-time-nurse-practitioner-bell-clay-and-harlan-counties-ky?utm_source=github&utm_medium=np-jobs-list) | Pineville, KY |  | Dec 29 |
 | [HouseCalls: Part Time: Nurse Practitioner - Harrison and Jackson Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/housecalls-part-time-nurse-practitioner-harrison-and-jackson-counties-ms?utm_source=github&utm_medium=np-jobs-list) | Biloxi, MS |  | Dec 29 |
-| [Palliative Nurse Practitioner (NP) Part-Time](https://nursingjobs.now/jobs/unitedhealth-group/palliative-nurse-practitioner-np-part-time?utm_source=github&utm_medium=np-jobs-list) | Hackensack, NJ | $70 - $75 per hour | Dec 29 |
 | [Part-Time Nurse Practitioner, HouseCalls - Grand Forks County, ND](https://nursingjobs.now/jobs/unitedhealth-group/part-time-nurse-practitioner-housecalls-grand-forks-county-nd?utm_source=github&utm_medium=np-jobs-list) | Grand Forks, ND |  | Dec 29 |
 | [Part-Time Nurse Practitioner, HouseCalls - Morton, Burleigh Counties ND](https://nursingjobs.now/jobs/unitedhealth-group/part-time-nurse-practitioner-housecalls-morton-burleigh-counties-nd?utm_source=github&utm_medium=np-jobs-list) | Mandan, ND |  | Dec 29 |
 | [Telepsychiatry Behavioral Health Nurse Practitioner (PMHNP) - Missouri licensure required](https://nursingjobs.now/jobs/unitedhealth-group/telepsychiatry-behavioral-health-nurse-practitioner-pmhnp-missouri-licensure-required?utm_source=github&utm_medium=np-jobs-list) | St. Louis, MO |  | Dec 29 |

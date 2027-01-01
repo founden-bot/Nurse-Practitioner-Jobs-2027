@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New York (2027)"
-description: "324 open nurse practitioner jobs in New York, at Vohra Wound Physicians, NewYork-Presbyterian, Stony Brook Southampton Hospital and others, with the pay each posting states. Updated every day."
+description: "324 open nurse practitioner jobs in New York, at Vohra Wound Physicians, CVS Health, NYU Langone Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New York (2027)
@@ -15,12 +15,11 @@ By city: [Brooklyn](../cities/brooklyn-ny.md) (8), [New York](../cities/new-york
 
 Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/new-york-ny?utm_source=github&utm_medium=np-jobs-list) (289), [Rochester, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/rochester-ny?utm_source=github&utm_medium=np-jobs-list) (35), [Syracuse, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/syracuse-ny?utm_source=github&utm_medium=np-jobs-list) (13), [Albany, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/albany-ny?utm_source=github&utm_medium=np-jobs-list) (12), [Utica, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/utica-ny?utm_source=github&utm_medium=np-jobs-list) (11), [Buffalo, NY](https://nursingjobs.now/occupations/nurse-practitioner/in/buffalo-ny?utm_source=github&utm_medium=np-jobs-list) (10).
 
-**324 open in New York. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $75.00 and $95.71, with $85.00 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-york?utm_source=github&utm_medium=np-jobs-list).
+**324 open in New York. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $75.00 and $95.71, with $85.00 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/nurse-practitioner/new-york?utm_source=github&utm_medium=np-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Weatherby Healthcare | [Locum Tenens NP - Cardiovascular - Cardiothoracic Surgery Job Opportunity in New York - New York, NY](https://nursingjobs.now/jobs/weatherby-healthcare/locum-tenens-np-cardiovascular-cardiothoracic-surgery-job-opportunity-in-new-york-new?utm_source=github&utm_medium=np-jobs-list) | New York, NY | $105 - $138/hour | Nov 18 |
-| Weatherby Healthcare | [Locums NP - Cardiology Job in New York - Buffalo, NY](https://nursingjobs.now/jobs/weatherby-healthcare/locums-np-cardiology-job-in-new-york-buffalo-ny?utm_source=github&utm_medium=np-jobs-list) | Buffalo, NY | $85 - $110/hour | Oct 13 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Syracuse, NY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-syracuse-ny?utm_source=github&utm_medium=np-jobs-list) | Syracuse, NY |  | Feb 23, 2026 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Rome, NY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-rome-ny?utm_source=github&utm_medium=np-jobs-list) | Rome, NY |  | Dec 18, 2025 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Cooperstown,NY](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-cooperstown-ny?utm_source=github&utm_medium=np-jobs-list) | Cooperstown, NY |  | Sep 23, 2025 |

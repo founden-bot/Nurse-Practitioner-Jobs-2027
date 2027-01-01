@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in South Carolina (2027)"
-description: "71 open nurse practitioner jobs in South Carolina, at Agape Care Group, UnitedHealth Group, PruittHealth and others, with the pay each posting states. Updated every day."
+description: "71 open nurse practitioner jobs in South Carolina, at UnitedHealth Group, PruittHealth, Weatherby Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in South Carolina (2027)

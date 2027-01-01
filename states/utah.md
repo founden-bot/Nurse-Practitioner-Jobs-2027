@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Utah (2027)"
-description: "20 open nurse practitioner jobs in Utah, at First Step House, LifeStance Health, Intermountain Health and others, with the pay each posting states. Updated every day."
+description: "20 open nurse practitioner jobs in Utah, at LifeStance Health, First Step House, GHR Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Utah (2027)

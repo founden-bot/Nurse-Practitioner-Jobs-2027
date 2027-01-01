@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Illinois (2027)"
-description: "181 open nurse practitioner jobs in Illinois, at Vohra Wound Physicians, Midwest Express Clinic, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "181 open nurse practitioner jobs in Illinois, at Vohra Wound Physicians, CVS Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Illinois (2027)

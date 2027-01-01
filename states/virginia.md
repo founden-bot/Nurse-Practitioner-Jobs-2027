@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Virginia (2027)"
-description: "138 open nurse practitioner jobs in Virginia, at Weatherby Healthcare, Thriveworks, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "138 open nurse practitioner jobs in Virginia, at Weatherby Healthcare, UnitedHealth Group, Thriveworks and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Virginia (2027)

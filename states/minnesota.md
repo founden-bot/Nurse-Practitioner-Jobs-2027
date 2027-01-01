@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Minnesota (2027)"
-description: "60 open nurse practitioner jobs in Minnesota, at Children's Minnesota, Allina Health, Fairview Health Services and others, with the pay each posting states. Updated every day."
+description: "60 open nurse practitioner jobs in Minnesota, at Children's Minnesota, Fairview Health Services, Vohra Wound Physicians and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Minnesota (2027)

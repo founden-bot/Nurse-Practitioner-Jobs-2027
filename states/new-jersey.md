@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in New Jersey (2027)"
-description: "170 open nurse practitioner jobs in New Jersey, at Thriveworks, UnitedHealth Group, MedSource Consultants and others, with the pay each posting states. Updated every day."
+description: "170 open nurse practitioner jobs in New Jersey, at UnitedHealth Group, Atlantic Health, MedSource Consultants and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in New Jersey (2027)
@@ -17,6 +17,7 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| UnitedHealth Group | [Palliative Nurse Practitioner (NP) Part-Time](https://nursingjobs.now/jobs/unitedhealth-group/palliative-nurse-practitioner-np-part-time?utm_source=github&utm_medium=np-jobs-list) | Hackensack, NJ | $70 - $75 per hour | Dec 29 |
 | Vohra Wound Physicians | [Nurse Practitioner (NP) - Princeton, NJ](https://nursingjobs.now/jobs/vohra-wound-physicians/nurse-practitioner-np-princeton-nj?utm_source=github&utm_medium=np-jobs-list) | Princeton, NJ |  | Dec 10 |
 | Comprehensive Rehab Consultants | [Nurse Practitioner](https://nursingjobs.now/jobs/comprehensive-rehab-consultants/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Plainsboro Township and North Cape May, NJ |  | Dec 30 |
 | CVS Health | [Nurse Practitioner](https://nursingjobs.now/jobs/cvs-health/nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Denville Township and Brick Township, NJ |  | Dec 30 |
@@ -28,7 +29,6 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | MedSource Consultants | [Adult Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/adult-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | East Orange, Shrewsbury and 9 more, NJ |  | Dec 29 |
 | MedSource Consultants | [Psychiatric Nurse Practitioner](https://nursingjobs.now/jobs/medsource-consultants/psychiatric-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | New Jersey |  | Dec 29 |
 | The MedServ Group | [Dermatology Nurse Practitioner](https://nursingjobs.now/jobs/the-medserv-group/dermatology-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | Hackensack, Emerson and 5 more, NJ |  | Dec 29 |
-| UnitedHealth Group | [Palliative Nurse Practitioner (NP) Part-Time](https://nursingjobs.now/jobs/unitedhealth-group/palliative-nurse-practitioner-np-part-time?utm_source=github&utm_medium=np-jobs-list) | Hackensack, NJ | $70 - $75 per hour | Dec 29 |
 | Compassus | [Nurse Practitioner - PPV](https://nursingjobs.now/jobs/compassus/nurse-practitioner-ppv?utm_source=github&utm_medium=np-jobs-list) | Willingboro Township, NJ |  | Dec 28 |
 | Skin Clique | [Aesthetic Nurse Practitioner](https://nursingjobs.now/jobs/skin-clique/aesthetic-nurse-practitioner?utm_source=github&utm_medium=np-jobs-list) | New Jersey |  | Dec 28 |
 | LifeStance Health | [Psychiatric Mental Health Nurse Practitioner (PMHNP)](https://nursingjobs.now/jobs/lifestance-health/psychiatric-mental-health-nurse-practitioner-pmhnp?utm_source=github&utm_medium=np-jobs-list) | Rutherford, Eatontown and 6 more, NJ |  | Dec 23 |

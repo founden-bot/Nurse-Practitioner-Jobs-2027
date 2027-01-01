@@ -1,6 +1,6 @@
 ---
 title: "Nurse Practitioner Jobs in Louisiana (2027)"
-description: "86 open nurse practitioner jobs in Louisiana, at UnitedHealth Group, Fast Pace Health, Advantmed and others, with the pay each posting states. Updated every day."
+description: "86 open nurse practitioner jobs in Louisiana, at UnitedHealth Group, Fast Pace Health, FMOL Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Nurse Practitioner Jobs in Louisiana (2027)
